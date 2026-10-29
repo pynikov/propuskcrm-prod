@@ -11,7 +11,7 @@ class DB {
                 PDO::ATTR_EMULATE_PREPARES   => false,
                 PDO::ATTR_TIMEOUT           => 5,
             ]);
-            // A per-connection offset works without installed MySQL named timezone tables.
+            // Смещение времени задаётся для подключения и работает без именованных часовых поясов MySQL.
             $offset = (new DateTimeImmutable('now', new DateTimeZone(TIMEZONE)))->format('P');
             $connection->exec('SET SESSION time_zone = ' . $connection->quote($offset));
             self::$instance = $connection;

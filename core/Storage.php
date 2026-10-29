@@ -1,5 +1,5 @@
 <?php
-/** Private hosting storage. Files containing PHP are parsed as data, never included. */
+/** Приватное хранилище хостинга. Файлы с PHP разбираются как данные и не подключаются. */
 final class PropuskStorage {
     private const DIRECTORIES=['attachments','logs','sessions','tmp'];
     private const DENY="Options -Indexes\n<IfModule mod_authz_core.c>\nRequire all denied\n</IfModule>\n<IfModule !mod_authz_core.c>\nOrder allow,deny\nDeny from all\n</IfModule>\n";
@@ -65,7 +65,7 @@ final class PropuskStorage {
             [$headers,$body]=explode("\r\n\r\n",$response,2);if(preg_match('/\r\nTransfer-Encoding\s*:/i',$headers))throw new RuntimeException('Неоднозначный HTTP-ответ проверки; выберите внешнюю папку.');return [(int)$m[1],$body];
         }finally{fclose($socket);}
     }
-    /** No secret data is written until all origin-pinned HTTP requests have passed. */
+    /** Секреты не записываются до успешной HTTP-проверки всех адресов на выбранном домене. */
     public static function verifyHttp(string $root,string $storage): string {
         if(!self::isInsidePath($root,$storage))throw new RuntimeException('Некорректный путь внутреннего хранилища.');self::guards($storage);$origin=self::origin();
         $document=realpath((string)($_SERVER['DOCUMENT_ROOT']??''));$actualRoot=realpath($root);

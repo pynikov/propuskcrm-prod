@@ -10,7 +10,7 @@ class AdminController {
             $error=business_text_error($fields[$field] ?? '',$label,$limit);
             if ($error!==null) throw new InvalidArgumentException($error);
         }
-        // MySQL TEXT is limited in bytes, including when a multibyte address fits HTML maxlength.
+        // MySQL TEXT ограничен байтами, даже когда многобайтовый адрес помещается в HTML maxlength.
         if (array_key_exists('address',$fields)) {
             $error=business_text_error($fields['address'],'Адрес');
             if ($error!==null) throw new InvalidArgumentException($error);
@@ -115,7 +115,7 @@ class AdminController {
             $name=trim($p['full_name'] ?? '');$email=trim($p['email'] ?? '');$phone=trim($p['phone'] ?? '');
             $position=trim($p['position'] ?? '');$department=trim($p['department'] ?? '');$number=trim($p['employee_number'] ?? '');
             $roleId=filter_var($p['role_id'] ?? 0,FILTER_VALIDATE_INT);$pass=$p['password'] ?? '';
-            // Keep the complete input map aligned with users VARCHAR columns before any write.
+            // До записи сверяем все входные поля с ограничениями столбцов VARCHAR таблицы пользователей.
             foreach (['ФИО'=>[$name,255], 'Email'=>[$email,100], 'Телефон'=>[$phone,50],
                 'Должность'=>[$position,150], 'Подразделение / отдел'=>[$department,180],
                 'Табельный / внутренний номер'=>[$number,60]] as $label=>[$value,$limit]) {
@@ -256,7 +256,7 @@ class AdminController {
         $total=(int)DB::fetch('SELECT COUNT(*) n'.$from,[$cid])['n'];
         ['perPage'=>$perPage,'page'=>$page,'offset'=>$offset]=table_page('abuildings',$total);
         $items=DB::fetchAll("SELECT bld.*,b.name branch_name,(SELECT COUNT(*) FROM rooms r WHERE r.building_id=bld.id AND r.is_active=1) room_count $from ORDER BY b.name,bld.name,bld.id LIMIT $perPage OFFSET $offset",[$cid]);
-        // Complete, narrow option sets are intentional: users can assign any permitted building.
+        // Полные наборы разрешённых вариантов нужны для выбора любого доступного здания.
         $all=DB::fetchAll('SELECT bld.id,bld.name,b.name branch_name'.$from.' ORDER BY b.name,bld.name,bld.id',[$cid]);
         $branches=DB::fetchAll('SELECT id,name FROM branches WHERE company_id=? AND is_active=1 ORDER BY name,id',[$cid]);
         $roomFrom=' FROM rooms r JOIN buildings bld ON bld.id=r.building_id WHERE bld.company_id=?';
@@ -315,7 +315,7 @@ class AdminController {
         $this->saveDirectory('visit_purposes',(int)($p['id']??0),$cid,['name'=>$name],'purpose','/admin/purposes');
         flash('success','Сохранено'); redirect(table_return('apurposes','/admin/purposes'));
     }
-    // ===== COMPANIES (global admin only) =====
+    // ===== КОМПАНИИ — ТОЛЬКО АДМИНИСТРАТОР ПЛАТФОРМЫ =====
     public function companies(): void {
         if(!Auth::isGlobalAdmin()){redirect('/dashboard');}
         $total=(int)DB::fetch('SELECT COUNT(*) n FROM companies')['n'];
@@ -367,7 +367,7 @@ class AdminController {
                 $cid=DB::insert("INSERT INTO companies (name,inn,address,phone,email) VALUES (?,?,?,?,?)",array_values($fields));
                 $templates=DB::fetchAll("SELECT id,code,name,is_system FROM roles WHERE company_id IS NULL AND is_system=1 AND code IN ('company_admin','initiator','approver','guard','senior_guard') ORDER BY id");
                 if(count($templates)!==5){
-                    // Existing1.1 installations keep their current role policy until migrated.
+                    // Установки 1.1 сохраняют текущие правила ролей до выполнения миграции.
                     $templates=DB::fetchAll("SELECT id,code,name,is_system FROM roles WHERE company_id=(SELECT MIN(company_id) FROM roles WHERE company_id IS NOT NULL) AND code IN ('company_admin','initiator','approver','guard','senior_guard') ORDER BY id");
                 }
                 if(count($templates)!==5)throw new RuntimeException('Не найдены пять системных шаблонов ролей. Проверьте установку.');

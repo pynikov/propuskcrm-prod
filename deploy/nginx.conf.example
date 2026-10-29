@@ -1,4 +1,4 @@
-# Replace domain, certificate, root and socket. Keep private paths inaccessible.
+# Замените домен, сертификат, папку сайта и сокет. Приватные пути должны оставаться закрытыми.
 server {
     listen 80;
     server_name passes.example.org;
@@ -18,9 +18,9 @@ server {
     location = /index.php {
         include fastcgi_params;
         fastcgi_param SCRIPT_FILENAME $document_root/index.php;
-        # Web installer uses config/installed.php to locate its private environment.
-        # For a manually configured installation only:
-        # fastcgi_param PROPUSK_ENV_FILE /etc/propuskcrm/app.env;
+        # Веб-мастер находит приватную конфигурацию через config/installed.php.
+        # Только для установки с ручной настройкой:
+        # Пример параметра: fastcgi_param PROPUSK_ENV_FILE /etc/propuskcrm/app.env;
         fastcgi_pass unix:/run/php/propuskcrm.sock;
     }
     location = /install.php {
@@ -30,7 +30,7 @@ server {
         fastcgi_pass unix:/run/php/propuskcrm.sock;
     }
     location ~ \.php(?:/|$) { return 404; }
-    # This prefix must take priority over future static-file regex locations.
+    # Этот префикс должен иметь приоритет над будущими регулярными правилами статических файлов.
     location ^~ /config/ { return 404; }
     location ~ ^/(config|core|modules|views|bin|database|migrations|docs|tests|resources|deploy|logs|uploads)(/|$) { return 404; }
     location ~ /\. { return 404; }

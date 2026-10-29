@@ -7,8 +7,8 @@
   "protected_files": {
     "LICENSE": "58e7287c722adbfc48486fab2b11f8a3780bce686384437f61228e0ce5ba168b",
     "NOTICE": "288a35878dff89489003ccd8c35c9b341c65a8c42a7a24efa2e9382f3f773a47",
-    "core/Attribution.php": "6038997a687fd0df0f9a0319a757c259892831f7cd69285db4d39ea226824288",
-    "index.php": "a04c9b07f5ea143a8dd1b4ea5e4a6b05e345c539a8844d7d4abbaee3cc6a882f"
+    "core/Attribution.php": "b4cf6d8203cf2b82868e19f14f39fbcff5a77729bdd6f8ce03ca94f4ef082049",
+    "index.php": "76d0b7786d75f1527aa4d4db61ed89624bb9c6b5662b78958a38aa461a7bb922"
   },
   "schema": 1,
   "since": 2026

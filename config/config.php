@@ -2,7 +2,7 @@
 require_once __DIR__.'/env.php';
 $propuskEnvironmentFile=getenv('PROPUSK_ENV_FILE')?:propusk_installed_env_file();
 propusk_load_env($propuskEnvironmentFile);
-define('APP_VERSION','1.4.1');
+define('APP_VERSION','1.4.2');
 define('DEMO_MODE',in_array(strtolower(propusk_env('DEMO_MODE','0')),['1','true','yes'],true));
 define('APP_NAME',propusk_env('APP_NAME','PropuskCRM'));
 $url=rtrim(propusk_env('APP_URL'),'/');$parts=parse_url($url);

@@ -53,7 +53,7 @@ a[data-demo-blocked="true"] { opacity:.6; }
 }
 @media print { .public-attribution-container { display:block !important; } .demo-notice { display:none; } }
 
-/* Product introduction: live text alongside a transparent identity illustration. */
+/* Описание продукта: текст рядом с иллюстрацией на прозрачном фоне. */
 .public-login .brand-intro { display:flex; align-items:center; justify-content:center; gap:1.4rem; max-width:780px; margin:0 auto 1.65rem; text-align:left; }
 .brand-visual { flex:0 0 210px; width:210px; height:210px; position:relative; }
 .brand-visual::before { content:""; position:absolute; inset:12% 8%; border-radius:50%; background:radial-gradient(ellipse,rgba(30,174,172,.10),transparent 70%); z-index:-1; }

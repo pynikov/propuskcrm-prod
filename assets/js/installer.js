@@ -1,23 +1,6 @@
 (() => {
   'use strict';
 
-  const downloadButton = document.querySelector('[data-download-installer-key]');
-  if (downloadButton) downloadButton.addEventListener('click', () => {
-    const source = document.getElementById(downloadButton.dataset.downloadSource);
-    const status = document.querySelector('[data-download-status]');
-    if (!(source instanceof HTMLTextAreaElement) || !source.value) return;
-    const file = new Blob([source.value], { type: 'text/plain;charset=utf-8' });
-    const url = URL.createObjectURL(file);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'installer-key.php';
-    document.body.append(link);
-    link.click();
-    link.remove();
-    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-    if (status) status.textContent = 'Скачивание запрошено. Найдите installer-key.php в загрузках браузера и загрузите его в папку config на хостинге.';
-  });
-
   const storageChoices = document.querySelectorAll('input[name="storage_mode"]');
   const storagePath = document.getElementById('storage-dir');
   const storagePanel = document.querySelector('[data-storage-external]');
@@ -119,8 +102,8 @@
       if (button) button.setAttribute('aria-disabled', 'true');
       if (label) label.textContent = 'Устанавливаем…';
       if (status) status.textContent = 'Установка выполняется. Дождитесь результата и не закрывайте страницу.';
-      // Preserve successful form controls, including the action and submitter.
-      // Native disabled would remove controls from the submitted form data.
+      // Сохраняем передаваемые поля формы, включая действие и нажатую кнопку.
+      // Отключённые элементы браузер не включит в отправляемые данные.
     });
     if (button) button.addEventListener('click', (event) => {
       if (submitting) event.preventDefault();
@@ -133,7 +116,7 @@
     window.addEventListener('pageshow', reset);
   }
 
-  // Do not retain revealed secrets after back/forward cache restoration.
+  // Снова скрываем пароли после восстановления страницы из кеша переходов назад и вперёд.
   window.addEventListener('pageshow', (event) => {
     passwordButtons.forEach((button) => {
       const field = document.getElementById(button.dataset.togglePassword);

@@ -1,5 +1,5 @@
 <?php
-/** Shared fictional fixtures for a fresh owned installation or the guarded public CLI seeder. */
+/** Общие вымышленные примеры для новой установки и защищённого генератора публичной демонстрации. */
 final class PropuskInstallDemo {
     private static bool $publicDemo=false;
     private static ?string $publicHash=null;
@@ -120,7 +120,7 @@ private static function pdf(string $scenario): string {
             $sites[]=compact('branch','cp','secondCp','building','room');
         }
         foreach($people as $uid=>$person)foreach($sites as $siteIndex=>$site){
-            // Regular guard sees only one assigned checkpoint; senior guard sees both branches.
+            // Охранник видит один назначенный КПП; старший охраны — обе площадки.
             if($uid===$userIds['guard']&&$siteIndex!==0)continue;
             self::insert($pdo,'user_branch_access',['user_id'=>$uid,'branch_id'=>$site['branch']]);
             self::insert($pdo,'user_checkpoint_access',['user_id'=>$uid,'checkpoint_id'=>$site['cp']]);

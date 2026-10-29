@@ -81,6 +81,6 @@ $isGlobal = Auth::isGlobalAdmin();
     <i class="bi bi-shield-lock" aria-hidden="true"></i> Роли и права</a>
   <?php endif; ?>
 
-  <?php endif; /* end isGlobal */ ?>
+  <?php endif; /* Конец блока администратора платформы. */ ?>
 
 </nav>

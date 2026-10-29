@@ -23,7 +23,7 @@ function eh_rotate(): void {
     foreach ($archives as $i=>$file) if ($i>=ERROR_LOG_MAX_ARCHIVES || (int)@filemtime($file)<$cutoff) @unlink($file);
 }
 
-/** All PHP workers/sessions share the same bounded source/global error budget. */
+/** Все процессы и сессии PHP используют общий ограниченный бюджет ошибок по источнику и в целом. */
 function eh_client_rate_limit(string $source): bool {
     $path=dirname(ERROR_LOG_FILE).'/client_error_limits.json';
     $handle=@fopen($path,'c+');
@@ -68,7 +68,7 @@ function eh_file_path(string $file): string {
     return eh_clean_text($normalized, 1000);
 }
 
-/** Hosting PHP settings must never put login passwords or payloads into a stack trace. */
+/** Настройки PHP хостинга не должны допускать пароли и содержимое запросов в стеки исключений. */
 function eh_exception_trace(Throwable $error): string {
     $lines = [];
     foreach ($error->getTrace() as $index => $frame) {
@@ -141,7 +141,7 @@ function eh_read(array $filters = [], int $limit = 5000): array {
     return $items;
 }
 
-/** Stream the bounded current log; malformed lines never become UI records. */
+/** Текущий ограниченный журнал читается потоком; повреждённые строки не становятся записями интерфейса. */
 function eh_records(): Generator {
     if (!is_file(ERROR_LOG_FILE)) return;
     $handle = @fopen(ERROR_LOG_FILE, 'rb');
@@ -189,7 +189,7 @@ function eh_matches(array $item, array $filters): bool {
     return true;
 }
 
-/** Totals cover every valid current-log row, rather than the first 5000 matches. */
+/** Итоги учитывают все корректные строки текущего журнала, а не первые 5000 совпадений. */
 function eh_overview(array $filters = []): array {
     $filters = eh_normalize_filters($filters);
     $stats = ['total'=>0, 'php'=>0, 'javascript'=>0, 'today'=>0];
@@ -207,7 +207,7 @@ function eh_overview(array $filters = []): array {
     return ['total'=>$total, 'stats'=>$stats, 'types'=>$types];
 }
 
-/** Read at most one page into memory, preserving recent-first order. */
+/** В память загружается только одна страница; новые записи остаются первыми. */
 function eh_page(array $filters, int $offset, int $limit, int $total): array {
     $filters = eh_normalize_filters($filters);
     $limit = max(1, min(100, $limit)); $total = max(0, $total);

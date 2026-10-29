@@ -1,5 +1,5 @@
 <?php
-/** Public demo policy. The switch is server configuration, never request input. */
+/** Правила публичного демо включаются только серверной настройкой, а не параметром запроса. */
 final class Demo {
     public const DATASET = 'propusk-public-demo-1.2';
     public static function password(): string {
@@ -57,7 +57,7 @@ final class Demo {
         exit('Публичная демоверсия работает только для просмотра. Изменения отключены.');
     }
 
-    /** Extra protection if an operator accidentally gives demo credentials write grants. */
+    /** Дополнительная защита на случай ошибочно выданных демонстрационному пользователю прав записи. */
     public static function assertReadQuery(string $sql): void {
         if (!self::enabled()) return;
         if (!preg_match('/\A\s*SELECT\b/i', $sql) || str_contains($sql, ';')
@@ -66,7 +66,7 @@ final class Demo {
         }
     }
 
-    /** Static catalog is also used by the CLI seeder; it never contains real accounts. */
+    /** Статический каталог также используется генератором из командной строки и не содержит реальных аккаунтов. */
     public static function catalog(): array {
         $roles = ['company_admin'=>'Администратор компании', 'initiator'=>'Инициатор', 'approver'=>'Согласующий',
             'guard'=>'Охранник', 'senior_guard'=>'Старший охраны'];
@@ -90,7 +90,7 @@ final class Demo {
         return $accounts;
     }
 
-    /** Shared public accounts never get an account-wide lock. Limits follow the real TCP peer. */
+    /** Общие демонстрационные аккаунты не блокируются целиком. Лимит привязан к реальному TCP-источнику. */
     public static function reserveLoginAttempt(): int {
         self::ensureReady();
         return self::reserveBudget('login', 30, 600, 60);
@@ -98,7 +98,7 @@ final class Demo {
 
     public static function reserveTelemetryAttempt(): int { return self::reserveBudget('telemetry', 15, 120, 60); }
 
-    /** Public global demo admins see examples, never visitors' operational telemetry. */
+    /** Общий администратор демо видит примеры, а не служебные данные посетителей. */
     public static function errorSamples(array $filters = []): array {
         $items = [];
         foreach ([['php','DEMO_VALIDATION','DEMO: пример сообщения о некорректной дате.'],

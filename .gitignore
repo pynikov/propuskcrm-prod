@@ -1,4 +1,4 @@
-# Secrets and local operator state never belong in the public repository.
+# Секреты и локальные рабочие данные оператора не включаются в репозиторий.
 .env
 .env.*
 !.env.example

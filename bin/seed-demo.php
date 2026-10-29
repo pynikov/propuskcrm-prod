@@ -1,5 +1,5 @@
 <?php
-/** Create synthetic fixtures ONCE in an explicitly named empty demo database. Never resets data. */
+/** Однократно создаёт вымышленные примеры в явно указанной пустой демонстрационной базе. Данные не сбрасывает. */
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
 require_once __DIR__ . '/../config/config.php';
 require_once __DIR__ . '/../core/Demo.php';

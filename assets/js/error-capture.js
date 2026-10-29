@@ -31,7 +31,7 @@
     try {
       let body = new URLSearchParams();
       Object.keys(payload).forEach(k => body.set(k, text(payload[k], 16000)));
-      // keepalive bodies are limited by the browser; keep UTF-8 URL encoding within the shared budget.
+      // Браузер ограничивает размер фоновой отправки; учитываем объём UTF-8 после кодирования URL.
       if (body.toString().length > 60000) {
         body = new URLSearchParams();
         Object.keys(payload).forEach(k => body.set(k, text(payload[k], k === '_csrf' ? 64 : 1000)));

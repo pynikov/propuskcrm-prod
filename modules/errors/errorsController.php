@@ -56,7 +56,7 @@ class ErrorsController {
             exit;
         }
 
-        // A public shared administrator must not be able to read visitors' IP, UA or error payloads.
+        // Общий администратор публичного демо не должен читать IP-адреса, браузеры и сообщения ошибок посетителей.
         if ($demo) { http_response_code(204); exit; }
 
         $allowed = ['JS_ERROR', 'CONSOLE_ERROR', 'UNHANDLED_REJECTION', 'RESOURCE_ERROR'];

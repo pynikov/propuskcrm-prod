@@ -1,5 +1,5 @@
--- Idempotent shared login budgets. Apply before deploying the matching PHP source.
--- Existing users/passwords and business records are not modified.
+-- Повторно применимые общие лимиты входа. Выполните до развёртывания соответствующего PHP-кода.
+-- Существующие пользователи, пароли и рабочие записи не изменяются.
 CREATE TABLE IF NOT EXISTS auth_login_throttle (
     bucket_key CHAR(64) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,
     window_started BIGINT UNSIGNED NOT NULL,

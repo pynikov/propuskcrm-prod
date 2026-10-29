@@ -1,5 +1,5 @@
 <?php
-/** Run even on hosts that include argument values in PHP exception traces. */
+/** Проверка работает и на хостингах, включающих значения аргументов в стеки исключений PHP. */
 ini_set('zend.exception_ignore_args', '0');
 ini_set('zend.exception_string_param_max_len', '1000');
 $temporary = sys_get_temp_dir() . '/propusk-error-trace-' . bin2hex(random_bytes(8));

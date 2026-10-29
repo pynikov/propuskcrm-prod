@@ -40,7 +40,7 @@ window.addEventListener('resize', () => {
 });
 setSidebar(false);
 
-// Associate existing and dynamically added form controls without changing their values/names.
+// Связываем существующие и добавленные поля с формой, сохраняя их имена и значения.
 let accessibleFieldSequence=0;
 function uniqueFieldId() {
   let id;

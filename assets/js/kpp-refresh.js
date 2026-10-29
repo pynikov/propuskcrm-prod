@@ -53,7 +53,7 @@
       const page=new DOMParser().parseFromString(await response.text(),'text/html');
       const fresh=page.getElementById('kpp-results');
       if(!fresh)throw new Error('refresh_failed');
-      // A user may start editing or open a dialog while the GET request is in flight.
+      // Во время GET-запроса пользователь может начать редактирование или открыть диалог.
       const changed=pauseReason();
       if(changed){setStatus(changed);return;}
       results.replaceChildren(...[...fresh.childNodes].map(node=>document.importNode(node,true)));

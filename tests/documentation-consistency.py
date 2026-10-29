@@ -1,4 +1,4 @@
-"""Check the published documentation against the shipped application, using stdlib only."""
+"""Проверяет документацию по составу поставляемой системы средствами стандартной библиотеки."""
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
@@ -58,11 +58,11 @@ for name in docs:
   check('menu-16-links',len(re.findall(r'<td align="center" width="250">',text))==16)
   check('all-sections-have-return-link',len(re.findall(r'^## ',text,re.M))==text.count('href="#sections"'),sections=len(re.findall(r'^## ',text,re.M)))
   check('thirteen-main-sections',len(re.findall(r'^## ',text,re.M))==13)
-  check('version',"define('APP_VERSION','1.4.1')" in (ROOT/'config/config.php').read_text() and 'Версия 1.4.1' in text)
+  check('version',"define('APP_VERSION','1.4.2')" in (ROOT/'config/config.php').read_text() and 'Версия 1.4.2' in text)
   for email in ['global@demo.invalid']+[f'{role}@{company}.demo.invalid' for company in ['alpha','beta'] for role in ['company-admin','initiator','approver','guard','senior-guard']]:check('public-demo-account:'+email,email in text)
   check('public-demo-password','создаётся случайно' in text and 'случайные пароли' in text)
   check('product-and-owner-credit',all(x in text for x in ['Создание сайтов','WDSR.RU','5043091883','504301001','1255000092995']))
-  check('all-seven-history-versions',all('📦 '+v in text for v in ['1.4.1','1.4.0','1.3.0','1.2.2','1.2.1','1.2.0','1.1.0']))
+  check('all-eight-history-versions',all('📦 '+v in text for v in ['1.4.2','1.4.1','1.4.0','1.3.0','1.2.2','1.2.1','1.2.0','1.1.0']))
   check('directory-count-in-readme',f'{len(directories)} каталогов' in text)
   check('file-count-in-readme',f'{len(files)} отслеживаемых файлов' in text)
   check('no-unedited-long-copy-tokens',not re.search(r'[А-Яа-яЁё]{28,}',text))
@@ -79,7 +79,7 @@ for path,module,action in routes:check('route-catalog:'+path+':'+action,f'<code>
 views=list((ROOT/'views').rglob('*.php'));check('37-views',len(views)==37)
 ui=(ROOT/'docs/UI_MAP.md').read_text(encoding='utf-8')
 for p in views:check('view-catalog:'+p.name,p.relative_to(ROOT).as_posix() in ui)
-screens=list((ROOT/'screenshots/1.4.1').glob('*.jpg'));check('35-screenshots',len(screens)==35)
+screens=list((ROOT/'screenshots').rglob('*.jpg'));check('41-screenshots',len(screens)==41)
 screen_doc=(ROOT/'docs/SCREENSHOTS.md').read_text(encoding='utf-8')
 for p in screens:check('screenshot:'+p.name,p.stat().st_size>10000 and p.name in screen_doc and p.read_bytes().startswith(b'\xff\xd8'))
 for p in (ROOT/'docs/assets').rglob('*.svg'):

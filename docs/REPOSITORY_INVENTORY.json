@@ -1,10 +1,10 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "branch": "main",
-  "scope": "Все отслеживаемые файлы текущей редакции. Корень учтён отдельной строкой и не является дополнительным каталогом. Рабочие данные, секреты, логи и резервные копии исключены.",
-  "files_count": 189,
-  "directories_count": 48,
-  "directory_counts": "Число файлов и подкаталогов непосредственно в каталоге; не рекурсивное.",
+  "scope": "Все отслеживаемые файлы выпуска; рабочие данные, секреты и резервные копии исключены. Корень учтён отдельно.",
+  "files_count": 196,
+  "directories_count": 49,
+  "directory_counts": "Прямые количества файлов и подкаталогов.",
   "files": [
     ".env.example",
     ".gitattributes",
@@ -73,6 +73,7 @@
     "docs/INDEX.md",
     "docs/INSTALL.md",
     "docs/RELEASE-1.4.1.md",
+    "docs/RELEASE-1.4.2.md",
     "docs/REPOSITORY_INVENTORY.json",
     "docs/ROUTES.md",
     "docs/SCREENSHOTS.md",
@@ -152,6 +153,12 @@
     "screenshots/1.4.1/32-mobile-login.jpg",
     "screenshots/1.4.1/33-mobile-requests.jpg",
     "screenshots/1.4.1/34-installer-requirements.jpg",
+    "screenshots/1.4.2/00-installer-start.jpg",
+    "screenshots/1.4.2/01-installer-requirements.jpg",
+    "screenshots/1.4.2/02-installer-database.jpg",
+    "screenshots/1.4.2/03-installer-admin.jpg",
+    "screenshots/1.4.2/04-installer-review.jpg",
+    "screenshots/1.4.2/05-installer-success.jpg",
     "tests/attribution-regression.py",
     "tests/auth-session-policy.php",
     "tests/documentation-consistency.py",
@@ -284,7 +291,7 @@
     },
     {
       "directory": "docs",
-      "direct_files": 13,
+      "direct_files": 14,
       "direct_subdirectories": 1
     },
     {
@@ -365,11 +372,16 @@
     {
       "directory": "screenshots",
       "direct_files": 0,
-      "direct_subdirectories": 1
+      "direct_subdirectories": 2
     },
     {
       "directory": "screenshots/1.4.1",
       "direct_files": 35,
+      "direct_subdirectories": 0
+    },
+    {
+      "directory": "screenshots/1.4.2",
+      "direct_files": 6,
       "direct_subdirectories": 0
     },
     {

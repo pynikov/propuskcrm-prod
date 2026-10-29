@@ -1,5 +1,5 @@
--- PropuskCRM1.2.0 fresh-install baseline. No organisations, people, passwords or business records.
--- Installer refuses any nonempty database; this file contains no DROP/TRUNCATE.
+-- Чистая схема PropuskCRM: без организаций, людей, паролей и рабочих записей.
+-- Установщик не принимает непустую базу; команд DROP и TRUNCATE здесь нет.
 
 CREATE TABLE `companies` (
   `id` int NOT NULL AUTO_INCREMENT,
@@ -439,7 +439,7 @@ CREATE TABLE `pass_vehicles` (
   CONSTRAINT `pass_vehicles_ibfk_2` FOREIGN KEY (`vehicle_id`) REFERENCES `pass_request_vehicles` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Public system permissions and tenant-role templates (company_id=NULL).
+-- Общие системные разрешения и шаблоны ролей компаний (company_id=NULL).
 INSERT INTO `permissions` VALUES (1,'request.create','Создать заявку','requests'),(2,'request.edit_own','Редактировать свою заявку','requests'),(3,'request.submit','Отправить на согласование','requests'),(4,'request.view_all','Видеть все заявки','requests'),(5,'request.approve','Согласовать заявку','approvals'),(6,'request.reject','Отклонить заявку','approvals'),(7,'request.revise','Вернуть на доработку','approvals'),(8,'pass.view','Просматривать пропуска','passes'),(9,'pass.revoke','Аннулировать пропуск','passes'),(10,'kpp.view','КПП - просмотр списка','kpp'),(11,'kpp.mark_entry','КПП - отметить вход','kpp'),(12,'kpp.mark_exit','КПП - отметить выход','kpp'),(13,'kpp.mark_vehicle_entry','КПП - отметить въезд','kpp'),(14,'kpp.mark_vehicle_exit','КПП - отметить выезд','kpp'),(15,'journal.view','Просматривать журналы','journals'),(16,'journal.print','Печатать журналы','journals'),(17,'admin.users','Управление пользователями','admin'),(18,'admin.roles','Управление ролями','admin'),(19,'admin.directories','Управление справочниками','admin'),(20,'admin.audit','Просмотр журнала аудита','admin'),(21,'global.companies','Управление компаниями','global');
 INSERT INTO `roles` VALUES (1,NULL,'global_admin','Глобальный администратор',1),(2,NULL,'company_admin','Администратор компании',1),(3,NULL,'initiator','Инициатор',1),(4,NULL,'approver','Согласующий (ОБ)',1),(5,NULL,'guard','Охрана КПП',1),(6,NULL,'senior_guard','Старший смены',1);
 INSERT INTO `role_permissions` VALUES (1,1),(2,1),(3,1),(1,2),(2,2),(3,2),(1,3),(2,3),(3,3),(1,4),(2,4),(4,4),(1,5),(2,5),(4,5),(1,6),(2,6),(4,6),(1,7),(2,7),(4,7),(1,8),(2,8),(3,8),(4,8),(6,8),(1,9),(2,9),(4,9),(1,10),(2,10),(5,10),(6,10),(1,11),(2,11),(5,11),(6,11),(1,12),(2,12),(5,12),(6,12),(1,13),(2,13),(5,13),(6,13),(1,14),(2,14),(5,14),(6,14),(1,15),(2,15),(3,15),(4,15),(5,15),(6,15),(1,16),(2,16),(4,16),(5,16),(6,16),(1,17),(2,17),(1,18),(2,18),(1,19),(2,19),(1,20),(2,20),(1,21);

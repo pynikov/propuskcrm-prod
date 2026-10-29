@@ -1,12 +1,12 @@
 <?php
-/** Hosting installer: no shell, no public first-claim token, no automatic reset. */
+/** Установка свежей копии в браузере: CSRF сессии, пустая база и постоянные блокировки повторной установки. */
 final class PropuskInstaller {
     private string $root;
     private array $state=[];
     private array $errors=[];
     private array $info=[];
     private array $checks=[];
-    private const VERSION='1.4.1';
+    private const VERSION='1.4.2';
     private const TTL=1800;
 
     public function __construct(string $root){$this->root=rtrim(str_replace('\\','/',realpath($root)?:$root),'/');require_once $this->root.'/config/env.php';require_once $this->root.'/core/Storage.php';}
@@ -36,19 +36,10 @@ final class PropuskInstaller {
         if(!@session_start()){$this->errors[]='PHP не может сохранить сессию. Проверьте session.save_path и его права в панели хостинга.';return false;}
         $state=$_SESSION['propusk_installer']??null;
         if(!is_array($state)||($state['root']??'')!==hash('sha256',$this->root)||($state['expires']??0)<time()){
-            $state=['root'=>hash('sha256',$this->root),'step'=>'welcome','challenge'=>bin2hex(random_bytes(32)),'csrf'=>bin2hex(random_bytes(32)),
-                'expires'=>time()+self::TTL,'unlocked'=>false,'values'=>$this->defaults()];
+            $state=['root'=>hash('sha256',$this->root),'step'=>'welcome','csrf'=>bin2hex(random_bytes(32)),
+                'expires'=>time()+self::TTL,'started'=>false,'values'=>$this->defaults()];
         }
         $this->state=$state;return true;
-    }
-    private function key(): ?string {
-        $path=$this->root.'/config/installer-key.php';
-        if(!is_file($path)||is_link($path)||filesize($path)>512)return null;
-        $raw=@file_get_contents($path);
-        return is_string($raw)&&preg_match("~\\A\\s*<\\?php\\s+return\\s+(['\"])([a-f0-9]{64})\\1\\s*;\\s*(?:\\?>\\s*)?\\z~D",$raw,$match)?$match[2]:null;
-    }
-    private function owned(): bool {
-        $key=$this->key();return ($this->state['unlocked']??false)&&is_string($key)&&hash_equals($this->state['challenge'],$key);
     }
     private function rate(string $kind,int $limit): void {
         $directory=rtrim(sys_get_temp_dir(),'/\\').'/propusk-installer-'.substr(hash('sha256',$this->root),0,24);
@@ -93,7 +84,6 @@ final class PropuskInstaller {
         $handler=(string)ini_get('session.save_handler');$save=(string)ini_get('session.save_path');$sessionDir=$save!==''?substr($save,strrpos(';'.$save,';')):sys_get_temp_dir();
         $this->add('Хранилище installer-сессии',session_status()===PHP_SESSION_ACTIVE&&($handler!=='files'||(is_dir($sessionDir)&&is_writable($sessionDir))),$handler==='files'?$sessionDir:$handler,'Каталоги',true,'Проверьте session.save_path/session.save_handler в панели PHP.');
         try{require_once $this->root.'/core/Attribution.php';Attribution::verify();$ok=true;}catch(Throwable){$ok=false;}$this->add('Подпись сборки',$ok,$ok?'Проверена':'Не подтверждена','Сборка',true,'Загрузите неизменённые LICENSE, NOTICE, index.php, core/Attribution.php и resources из официальной сборки.');
-        $keyFile=$this->root.'/config/installer-key.php';if(is_file($keyFile)&&PHP_OS_FAMILY!=='Windows')$this->add('Права файла подтверждения',(fileperms($keyFile)&0007)===0,'Рекомендуются 0600/0640; PHP-файл не исполняется установщиком.','Каталоги',false,'Ограничьте чтение installer-key.php через файловый менеджер, затем удалите его после установки.');
         return $this->checksPass();
     }
     private function checksPass(): bool {foreach($this->checks as $check)if($check['required']&&!$check['ok'])return false;return true;}
@@ -128,21 +118,24 @@ final class PropuskInstaller {
         $password=$this->scalar('db_pass');if($password!==''||!array_key_exists('db_password',$this->state))$this->state['db_password']=$password;
     }
     private function selectStorage(bool $install=false): void {
-        $v=$this->state['values'];$mode=$v['storage_mode']??'auto';
+        $v=$this->state['values'];$mode=$v['storage_mode']??'auto';$automaticInside=false;
         if(!in_array($mode,['auto','external','inside'],true))throw new InvalidArgumentException('Выберите один из предложенных вариантов хранения файлов.');
+        if($mode!=='inside'){
+            $input=$mode==='auto'?$this->defaults()['storage_dir']:$v['storage_dir'];
+            try{$storage=$this->path($input);}
+            catch(InvalidArgumentException $error){if($mode!=='auto')throw $error;$mode='inside';$automaticInside=true;}
+        }
         if($mode==='inside'){
-            foreach(['stream_socket_client','stream_context_create','stream_set_timeout'] as $fn)$this->add('Внутренняя папка: '.$fn,function_exists($fn),function_exists($fn)?'Доступна':'Отключена','Защита хранилища',true,'Разрешите эту функцию PHP для проверки HTTP-защиты либо выберите внешнюю папку.');
-            if(!$this->checksPass())throw new RuntimeException('Для внутренней папки необходима фактическая HTTP-проверка. Исправьте отмеченные требования либо выберите автоматическую внешнюю папку.');
+            foreach(['stream_socket_client','stream_context_create','stream_set_timeout'] as $fn)$this->add('Защита файлов: '.$fn,function_exists($fn),function_exists($fn)?'Доступна':'Отключена','Защита хранилища',true,'Попросите поддержку хостинга разрешить HTTP-проверку защиты файлов или предоставить папку вне сайта.');
+            if(!$this->checksPass())throw new RuntimeException('Не удалось проверить защиту папки с документами. Передайте отмеченные сообщения поддержке хостинга. Данные подключения ещё не записаны.');
             $candidate=$this->state['inside_candidate']??null;$storage=PropuskStorage::prepare($this->root,is_string($candidate)?$candidate:null);$this->state['inside_candidate']=$storage;
             if(file_exists($storage.'/.install.lock')||is_link($storage.'/.install.lock'))throw new RuntimeException('В этой папке уже начата установка. Сохраните данные и используйте безопасное ручное восстановление.');
             $hash=PropuskStorage::verifyHttp($this->root,$storage);$this->state['inside_guard']=$hash;
-            $v['storage_http_verified']=true;$v['storage_notice']='Вы явно выбрали папку внутри сайта. HTTP-запреты проверены для документов, журналов, сессий и временных файлов. При переносе сайта или изменении веб-сервера защиту необходимо проверить снова.';
-            $this->add('HTTP-защита внутренней папки',true,'Публичный контроль 200; все приватные пробы 403/404; секреты до проверки не записывались.','Защита хранилища');
+            $v['storage_http_verified']=true;$v['storage_notice']=($automaticInside?'Хостинг ограничивает внешние папки. Установщик автоматически выбрал защищённую папку сайта. ':'').'HTTP-защита документов и настроек проверена. При переносе сайта защиту нужно проверить снова.';
+            $this->add('HTTP-защита папки с документами',true,'Публичный контроль 200; все приватные пробы 403/404; секреты до проверки не записывались.','Защита хранилища');
             $v['storage_selected_mode']='inside';
         }else{
-            $input=$mode==='auto'?$this->defaults()['storage_dir']:$v['storage_dir'];
-            try{$storage=$this->path($input);}catch(InvalidArgumentException $error){if($mode!=='auto')throw $error;throw new InvalidArgumentException('Не удалось автоматически создать папку вне сайта: проверьте разрешения хостинга или выберите вариант «Защищённая папка внутри сайта». Другой вариант — указать внешний путь в дополнительных настройках.');}
-            $v['storage_http_verified']=false;$v['storage_selected_mode']='external';$v['storage_notice']='Файлы будут храниться вне папки сайта. HTTP-проверка для этого варианта не требуется.';
+            $v['storage_http_verified']=false;$v['storage_selected_mode']='external';$v['storage_notice']='Документы и настройки будут храниться вне публичной папки сайта.';
         }
         $v['storage_dir']=$storage;$v['storage_selected_path']=$storage;$this->state['values']=$v;
     }
@@ -202,7 +195,7 @@ final class PropuskInstaller {
     private function install(): array {
         if(($this->state['step']??'')!=='review'||empty($this->state['database_validated'])||!isset($this->state['admin_hash'],$this->state['db_password']))throw new InvalidArgumentException('Сначала заполните параметры базы и администратора.');
         if(!$this->runtimeChecks())throw new RuntimeException('Исправьте обязательные требования перед установкой.');
-        $v=$this->state['values'];$v['seed_demo']=($_POST['seed_demo']??'')==='1';$v['delete_installer']=($_POST['delete_installer']??'')==='1';$this->state['values']=$v;$this->selectStorage(true);$v=$this->state['values'];
+        $v=$this->state['values'];$v['seed_demo']=($_POST['seed_demo']??'')==='1';$v['delete_installer']=true;$this->state['values']=$v;$this->selectStorage(true);$v=$this->state['values'];
         date_default_timezone_set($v['timezone']);
         $pdo=$this->connect();$name='propusk-install-'.substr(hash('sha256',strtolower($v['db_name'])),0,40);$stmt=$pdo->prepare('SELECT GET_LOCK(?,0)');$stmt->execute([$name]);
         if((int)$stmt->fetchColumn()!==1)throw new RuntimeException('Другой установщик работает с этой базой. Повторите проверку после его завершения.');
@@ -226,9 +219,9 @@ final class PropuskInstaller {
             else{$env='';foreach($settings as $key=>$value)$env.='PROPUSK_'.$key.'='.json_encode($value,JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR)."\n";$envFile=$storage.'/app.env';}
             $this->publish($envFile,$env);$this->publish($this->root.'/config/installed.php',"<?php return 'base64:".base64_encode($envFile)."';\n");
             $lock['phase']='complete';$lock['completed_at']=gmdate('c');$this->durable($outside,$lock);$this->durable($local,$lock);
-            $deleted=false;$keyDeleted=false;if($v['delete_installer']){$file=$this->root.'/install.php';if(is_file($file)&&!is_link($file))$deleted=@unlink($file);$ownedKey=$this->key();if(is_string($ownedKey)&&hash_equals($this->state['challenge'],$ownedKey))$keyDeleted=@unlink($this->root.'/config/installer-key.php');}
+            $file=$this->root.'/install.php';$deleted=is_file($file)&&!is_link($file)&&@unlink($file);
             $result=['step'=>'success','csrf'=>'','errors'=>[],'checks'=>$this->checks,'info'=>[$v['seed_demo']?'Установка завершена. Сохраните пароли ролей сейчас: повторно они не показываются.':'Установка завершена. Войдите под созданной учётной записью администратора.'],'values'=>['admin_email'=>$v['admin_email'],'seed_demo'=>$v['seed_demo']],
-                'app_version'=>self::VERSION,'login_url'=>$v['app_url'].'/login','installer_deleted'=>$deleted,'key_deleted'=>$keyDeleted,'demo_credentials'=>$credentials,'installation_id'=>$id];
+                'app_version'=>self::VERSION,'login_url'=>$v['app_url'].'/login','installer_deleted'=>$deleted,'demo_credentials'=>$credentials,'installation_id'=>$id];
             unset($_SESSION['propusk_installer']);$this->state=[];session_regenerate_id(true);return $result;
         }catch(Throwable $error){
             if($pdo->inTransaction())$pdo->rollBack();
@@ -240,10 +233,8 @@ final class PropuskInstaller {
         }finally{foreach([$local,$outside] as $h)if(is_resource($h))fclose($h);try{$stmt=$pdo->prepare('SELECT RELEASE_LOCK(?)');$stmt->execute([$name]);}catch(Throwable){}}
     }
     private function view(?string $step=null): array {
-        $challenge=$this->state['challenge']??'';
         return ['step'=>$step??($this->state['step']??'requirements'),'csrf'=>$this->state['csrf']??'','errors'=>$this->errors,'info'=>$this->info,'checks'=>$this->checks,
-            'values'=>$this->state['values']??$this->defaults(),'app_version'=>self::VERSION,'key_file_content'=>$challenge!==''?"<?php return '".$challenge."';\n":'',
-            'setup_challenge'=>$challenge,'db_password_saved'=>array_key_exists('db_password',$this->state),'login_url'=>'','installer_deleted'=>false,'key_deleted'=>false,'demo_credentials'=>[],'installation_failed'=>$this->state['installation_failed']??false];
+            'values'=>$this->state['values']??$this->defaults(),'app_version'=>self::VERSION,'db_password_saved'=>array_key_exists('db_password',$this->state),'login_url'=>'','installer_deleted'=>false,'demo_credentials'=>[],'installation_failed'=>$this->state['installation_failed']??false];
     }
     public function handle(): array {
         header('Cache-Control: no-store, private');header('Referrer-Policy: no-referrer');
@@ -259,12 +250,10 @@ final class PropuskInstaller {
             if(($_SERVER['REQUEST_METHOD']??'GET')==='POST'){
                 $csrf=$_POST['csrf']??null;if(!is_string($csrf)||!hash_equals($this->state['csrf'],$csrf)){http_response_code(403);throw new RuntimeException('Форма устарела или не подтверждена. Обновите страницу и повторите действие.');}
                 $this->rate('post',60);$action=$this->scalar('action',32);
-                if($action==='unlock'){
-                    $this->rate('unlock',10);$key=$this->scalar('setup_key',128);$file=$this->key();
-                    if(!is_string($file)||!preg_match('/\A[a-f0-9]{64}\z/D',$key)||!hash_equals($this->state['challenge'],$key)||!hash_equals($file,$key)){http_response_code(403);throw new RuntimeException('Ключ не подтверждён. Создайте config/installer-key.php из кода именно этой сессии через FTP/файловый менеджер и введите его ключ.');}
-                    session_regenerate_id(true);$this->state['csrf']=bin2hex(random_bytes(32));$this->state['unlocked']=true;$this->state['expires']=time()+self::TTL;$this->state['step']='requirements';$this->runtimeChecks();
+                if($action==='begin'){
+                    session_regenerate_id(true);$this->state['csrf']=bin2hex(random_bytes(32));$this->state['started']=true;$this->state['expires']=time()+self::TTL;$this->state['step']='requirements';$this->runtimeChecks();
                 }else{
-                    if(!$this->owned()){http_response_code(403);throw new RuntimeException('Сначала подтвердите владение файлами сайта.');}
+                    if(empty($this->state['started'])){http_response_code(403);throw new RuntimeException('Нажмите «Начать установку», затем пройдите шаги мастера.');}
                     if($action==='check'){$this->state['step']=$this->runtimeChecks()?'database':'requirements';}
                     elseif($action==='database'){
                         $this->state['step']='database';$this->state['database_validated']=false;unset($this->state['admin_hash']);if(!$this->runtimeChecks())throw new RuntimeException('Исправьте обязательные требования PHP.');$this->dbValues();$pdo=$this->connect();if($this->databaseChecks($pdo)){$this->state['database_validated']=true;$this->state['step']='administrator';}

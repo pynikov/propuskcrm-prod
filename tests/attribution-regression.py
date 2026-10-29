@@ -1,4 +1,4 @@
-"""Local PHP/stdlib regression. Uses temporary copies; never edits the source under test."""
+"""Локальная проверка PHP на временных копиях. Исходники проверяемой системы не изменяются."""
 import argparse,tempfile,shutil,subprocess,json,base64
 from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--source',type=Path,default=Path(__file__).resolve().parents[1]);p.add_argument('--php',default='php');args=p.parse_args()

@@ -201,7 +201,7 @@ class KppController {
         $eventsTotal=(int)DB::fetch('SELECT COUNT(*) n FROM pass_events WHERE pass_id=?',[$id])['n'];
         ['perPage'=>$eventsPerPage,'page'=>$eventsPage,'offset'=>$eventsOffset]=table_page('kpp_events',$eventsTotal,10,'events_page','events_per_page');
         $events=DB::fetchAll("SELECT e.*,u.full_name guard_name FROM pass_events e LEFT JOIN users u ON e.guard_user_id=u.id WHERE e.pass_id=? ORDER BY e.event_time DESC,e.id DESC LIMIT $eventsPerPage OFFSET $eventsOffset",[$id]);
-        // Operational state must not depend on which history page the guard is viewing.
+        // Рабочее состояние пропуска не зависит от страницы истории, которую смотрит охранник.
         $visitorStates=[];$vehicleStates=[];
         foreach(['visitor','vehicle'] as $kind){
             $column=$kind.'_id';$types=$kind==='visitor'?"'visitor_entry','visitor_exit'":"'vehicle_entry','vehicle_exit'";

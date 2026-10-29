@@ -47,7 +47,7 @@ class Auth {
         return hash('sha256',json_encode([(int)$user['id'],(int)$user['is_active'],(int)($user['company_id'] ?? 0),
             (int)($user['role_id'] ?? 0),(int)$user['is_global_admin'],(string)$user['password_hash'],$user['permissions']],JSON_THROW_ON_ERROR));
     }
-    /** Reserve shared account/source budgets under row locks before checking a password. */
+    /** До проверки пароля резервируем общий лимит учётной записи и источника под блокировкой строк. */
     private static function reserveLoginAttempt(string $email): bool {
         $now=time();
         $keys=[hash('sha256','account:'.mb_strtolower($email,'UTF-8'))=>5,
@@ -91,7 +91,7 @@ class Auth {
             Demo::ensureReady();
             self::$retryAfter = Demo::reserveLoginAttempt();
             if (self::$retryAfter > 0) return false;
-            // Never authenticate an accidentally imported non-demo account with public demo mode.
+            // В публичном демо не разрешаем вход случайно импортированной рабочей учётной записи.
             if (!in_array($email, array_column(Demo::catalog(), 'email'), true)) return false;
         }
         $row=DB::fetch('SELECT id,email FROM users WHERE email=?',[$email]);

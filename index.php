@@ -1,5 +1,5 @@
 <?php
-// A fresh uploaded copy can be installed without SSH or pool environment changes.
+// Свежая загруженная копия открывает установщик без SSH и настройки переменных пула.
 if (PHP_SAPI !== 'cli'
     && in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true)
     && !getenv('PROPUSK_ENV_FILE') && !getenv('PROPUSK_DB_NAME')

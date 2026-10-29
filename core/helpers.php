@@ -46,7 +46,7 @@ function csrf_field(): string {
     return '<input type="hidden" name="_csrf" value="' . h(csrf_token()) . '">';
 }
 
-/** CSV quoting protects delimiters; spreadsheet formulas need an explicit text prefix. */
+/** Кавычки защищают разделители CSV; формулам электронных таблиц нужен отдельный текстовый префикс. */
 function security_csv_cell(mixed $value): string|int|float {
     if (is_int($value) || is_float($value)) return $value;
     $text=(string)($value ?? '');
@@ -145,7 +145,7 @@ function visitor_document_number(array $visitor): string {
     return trim((string)($visitor['passport_series'] ?? '') . ' ' . (string)($visitor['passport_number'] ?? ''));
 }
 
-/** Scalar, bounded query input. Malformed arrays never reach SQL or HTML. */
+/** Принимаем ограниченный скалярный параметр. Некорректные массивы не попадают в SQL и HTML. */
 function query_text(string $name, string $default = '', int $limit = 1000): string {
     $value = $_GET[$name] ?? $default;
     if (!is_string($value)) return $default;
@@ -166,7 +166,7 @@ function post_id(string $name, int $default = 0): int {
     return $result === false ? $default : $result;
 }
 
-/** Only flat query values are carried into links; every rendered URL is escaped. */
+/** В ссылки переносятся только простые параметры; каждый отображаемый URL экранируется. */
 function table_query_params(): array {
     $params = [];
     foreach ($_GET as $key => $value) {
@@ -187,7 +187,7 @@ function table_url(string $baseUrl, array $changes = []): string {
     return $baseUrl . ($params ? '?' . http_build_query($params, '', '&', PHP_QUERY_RFC3986) : '');
 }
 
-/** Page size is validated again when loaded from a session, separately per table. */
+/** Размер страницы повторно проверяется при чтении сессии отдельно для каждой таблицы. */
 function get_per_page(string $key = 'default', int $default = 25, string $parameter = 'per_page'): int {
     $allowed = [10, 25, 50, 100];
     if (!in_array($default, $allowed, true)) $default = 25;
@@ -200,7 +200,7 @@ function get_per_page(string $key = 'default', int $default = 25, string $parame
     return $current;
 }
 
-/** Clamp before OFFSET multiplication; filter/page-size changes start at page one. */
+/** Ограничиваем номер до умножения для OFFSET; смена фильтра или размера начинает список с первой страницы. */
 function table_page(string $key, int $total, int $default = 25, string $pageParameter = 'page', string $sizeParameter = 'per_page'): array {
     $oldSize = is_array($_SESSION['per_page'] ?? null) ? ($_SESSION['per_page'][$key] ?? null) : null;
     $perPage = get_per_page($key, $default, $sizeParameter);
@@ -228,7 +228,7 @@ function table_page(string $key, int $total, int $default = 25, string $pagePara
     return ['perPage' => $perPage, 'page' => $page, 'offset' => ($page - 1) * $perPage];
 }
 
-/** Return from a card/POST to the last list, never to a caller-supplied external URL. */
+/** Возврат из карточки или после POST ведёт к последнему списку, а не на внешний адрес из запроса. */
 function table_return(string $key, string $baseUrl): string {
     $locations = $_SESSION['table_locations'] ?? null;
     $value = is_array($locations) ? ($locations[$key] ?? null) : null;
@@ -238,7 +238,7 @@ function table_return(string $key, string $baseUrl): string {
     return $value;
 }
 
-/** A real select works inside existing filter forms without nested forms. */
+/** Обычный список выбора работает в существующей форме фильтров без вложенных форм. */
 function per_page_selector(string $key, string $baseUrl, string $pageParameter = 'page', string $sizeParameter = 'per_page'): string {
     $current = get_per_page($key, 25, $sizeParameter);
     $id = 'table-size-' . preg_replace('/[^a-zA-Z0-9_-]/', '-', $key);
@@ -253,7 +253,7 @@ function per_page_selector(string $key, string $baseUrl, string $pageParameter =
     return $out . '</span></noscript></div>';
 }
 
-/** Constant-size page window, including a summary for empty/single-page lists. */
+/** Окно номеров страниц имеет постоянный размер; итог выводится и для пустого списка, и для одной страницы. */
 function pagination(int $total, int $page, int $perPage, string $baseUrl, string $pageParameter = 'page'): string {
     $total = max(0, $total);$perPage = in_array($perPage,[10,25,50,100],true) ? $perPage : 25;
     $pages = max(1, intdiv($total, $perPage) + (int)($total % $perPage !== 0));
@@ -335,7 +335,7 @@ function accessible_checkpoint_ids(): array {
     );
 }
 
-// Strict calendar and clock validation shared by request approval and checkpoint entry.
+// Строгая проверка календаря и времени общая для согласования заявки и входа на КПП.
 function business_valid_date(mixed $value): bool {
     if (!is_string($value) || !preg_match('/^\d{4}-\d{2}-\d{2}$/D', $value)) return false;
     $date = DateTimeImmutable::createFromFormat('!Y-m-d', $value);
@@ -393,7 +393,7 @@ function request_form_rows(array $input, string $group): array {
     return array_values($rows);
 }
 
-/** Validate before SQL: VARCHAR limits count characters; MySQL TEXT is limited to 65535 bytes. */
+/** Проверяем до SQL: VARCHAR ограничен символами, а MySQL TEXT — 65535 байтами. */
 function business_text_error(mixed $value, string $label, ?int $maxCharacters=null): ?string {
     if(!is_scalar($value)&&$value!==null)return 'Некорректно заполнено поле «'.$label.'»';
     $text=(string)$value;
@@ -405,7 +405,7 @@ function business_text_error(mixed $value, string $label, ?int $maxCharacters=nu
 
 function request_form_remember(string $key, array $input): void {
     unset($input['_csrf']);
-    // Invalid transport bytes must not break the HTML of the validation-error form.
+    // Некорректные байты запроса не должны ломать HTML формы с сообщением проверки.
     array_walk_recursive($input,static function(&$value){if(is_string($value))$value=str_replace("\0",'',mb_scrub($value,'UTF-8'));});
     $_SESSION['request_form_old'][$key] = $input;
 }

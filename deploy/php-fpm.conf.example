@@ -1,4 +1,4 @@
-; Create a dedicated OS user/group and grant it private storage access first.
+; Сначала создайте отдельного пользователя и группу ОС и разрешите им доступ к приватному хранилищу.
 [propuskcrm]
 user = propuskcrm
 group = propuskcrm
@@ -13,16 +13,16 @@ pm.min_spare_servers = 1
 pm.max_spare_servers = 2
 pm.max_requests = 1000
 clear_env = yes
-; Web installer uses its private environment via config/installed.php.
-; For a manually configured installation only:
+; Веб-мастер использует приватную конфигурацию по указателю config/installed.php.
+; Только для установки с ручной настройкой:
 ; env[PROPUSK_ENV_FILE] = /etc/propuskcrm/app.env
 php_admin_flag[display_errors] = off
 php_admin_flag[log_errors] = on
 php_admin_flag[expose_php] = off
 php_admin_flag[session.use_strict_mode] = on
-; Keep the hosting system's writable session/upload temp paths for the wizard.
-; The application selects its private session/error paths after installation.
-; Operators may explicitly set these to already existing private directories:
+; Сохраните доступные хостингу временные папки сессий и загрузок для работы мастера.
+; После установки приложение выберет собственные приватные папки сессий и ошибок.
+; При необходимости оператор может указать уже существующие приватные каталоги:
 ; php_admin_value[session.save_path] = /var/lib/propuskcrm/sessions
 ; php_admin_value[upload_tmp_dir] = /var/lib/propuskcrm/tmp
 ; php_admin_value[error_log] = /var/lib/propuskcrm/logs/php_errors.log

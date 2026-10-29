@@ -277,7 +277,7 @@ $user = Auth::user();
     .list-group-flush .list-group-item { border-left: none; border-right: none; }
     .list-group-flush .list-group-item:first-child { border-top: none; }
 
-    /* ─── Dropdown ─── */
+    /* ─── Выпадающие меню ─── */
     .dropdown-menu {
       border: 1px solid var(--c-border); border-radius: 10px;
       box-shadow: var(--shadow-md); padding: .4rem;
@@ -322,7 +322,7 @@ $user = Auth::user();
     .empty-state i { font-size: 3rem; opacity: .3; display: block; margin-bottom: 1rem; }
     .empty-state p { font-size: .9rem; margin-bottom: 1rem; }
 
-    /* ─── Уведомление в topbar ─── */
+    /* ─── Уведомление в верхней панели ─── */
     .topbar-notif i { font-size: 1.15rem; }
 
     /* ─── Фильтр-панель ─── */
@@ -332,7 +332,7 @@ $user = Auth::user();
     .table td .btn { padding: .25rem .55rem; font-size: .75rem; border-radius: 6px; }
     td.actions { white-space: nowrap; }
 
-    /* ─── card-footer ─── */
+    /* ─── Подвал карточки ─── */
     .card-footer { background: #f8fafc; border-top: 1px solid var(--c-border); padding: .65rem 1rem; font-size: .8rem; }
 
     /* ─── Заголовок страницы ─── */
@@ -343,7 +343,7 @@ $user = Auth::user();
     .info-row .info-item .label { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--c-muted); }
     .info-row .info-item .value { font-size: .875rem; color: var(--c-text); font-weight: 500; margin-top: .1rem; }
 
-    /* ─── Вкладки-роли (select radio) ─── */
+    /* ─── Переключатели ролей ─── */
     .passtype-opt {
       border: 1.5px solid var(--c-border) !important;
       border-radius: 8px; padding: .6rem 1rem;
@@ -361,11 +361,11 @@ $user = Auth::user();
     .table a { color: var(--c-navy); text-decoration: none; font-weight: 600; }
     .table a:hover { color: var(--c-navy-2); text-decoration: underline; }
 
-    /* ─── Horizontal rule divider ─── */
+    /* Горизонтальный разделитель. */
     hr { border-color: var(--c-border); }
 
     /* ─── Адаптив ─── */
-    /* Unified compact light interface */
+    /* Единый компактный светлый интерфейс. */
     :root {
       --c-navy:#2563eb; --c-navy-2:#1d4ed8; --c-navy-3:#3b82f6;
       --c-gold:#2563eb; --c-gold-dark:#1d4ed8;
@@ -590,7 +590,7 @@ $user = Auth::user();
       border-color:#65bfc0; box-shadow:0 0 0 .2rem rgba(7,155,157,.12);
     }
 
-    /* Accessible controls and readable primary/action colours. */
+    /* Доступные элементы управления и читаемые цвета основных действий. */
     :root {
       --c-navy:#087f82; --c-navy-2:#066c6f; --c-gold:#087f82; --c-gold-dark:#066c6f;
       --c-success:#15803d; --c-warning:#b45309; --c-info:#0369a1;

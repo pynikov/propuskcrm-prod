@@ -1,5 +1,5 @@
 <?php
-/** Company branding is contextual; developer attribution is independent. */
+/** Оформление компании зависит от контекста; сведения разработчика сохраняются независимо от него. */
 function branding_company_name(): string {
     static $names = [];
     if (!Auth::check()) return '';

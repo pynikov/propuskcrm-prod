@@ -1,8 +1,8 @@
 <?php
-/* Standalone installer view: application configuration does not exist yet. */
+/* Самостоятельное представление установщика: конфигурация приложения ещё не создана. */
 $escape = static fn($value): string => htmlspecialchars(is_scalar($value) ? (string)$value : '', ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 $steps = [
-    'welcome' => 'Владелец сайта', 'requirements' => 'Проверка хостинга',
+    'welcome' => 'Начало', 'requirements' => 'Проверка хостинга',
     'database' => 'База и настройки', 'administrator' => 'Администратор',
     'review' => 'Подтверждение', 'success' => 'Готово',
 ];
@@ -13,18 +13,15 @@ $position = $position === false ? 0 : $position;
 $values = is_array($view['values'] ?? null) ? $view['values'] : [];
 $value = static fn(string $key, string $default = ''): string => is_scalar($values[$key] ?? null) ? (string)$values[$key] : $default;
 $csrf = $escape($view['csrf'] ?? '');
-$version = $escape($view['app_version'] ?? '1.3.0');
-$assetVersion = $escape(rawurlencode(is_scalar($view['app_version'] ?? null) ? (string)$view['app_version'] : '1.3.0'));
+$version = $escape($view['app_version'] ?? '1.4.2');
+$assetVersion = $escape(rawurlencode(is_scalar($view['app_version'] ?? null) ? (string)$view['app_version'] : '1.4.2'));
 $errors = is_array($view['errors'] ?? null) ? $view['errors'] : [];
 $checks = is_array($view['checks'] ?? null) ? $view['checks'] : [];
 $info = is_array($view['info'] ?? null) ? $view['info'] : [];
-$keyFile = is_string($view['key_file_content'] ?? null) ? $view['key_file_content'] : '';
-$challenge = is_string($view['setup_challenge'] ?? null) ? $view['setup_challenge'] : '';
-if ($challenge === '' && preg_match('/[a-f0-9]{64}/i', $keyFile, $match)) $challenge = $match[0];
 $loginUrl = is_string($view['login_url'] ?? null) ? $view['login_url'] : './login';
 if (!preg_match('~^(?:https?://[^\s]+|\.?\.?/[^\s]*|/[^/\s][^\s]*)$~i', $loginUrl)) $loginUrl = './login';
 $titles = [
-    'welcome' => 'Подтвердим, что сайт ваш',
+    'welcome' => 'Установим Пропуск.CRM',
     'requirements' => 'Подготовим хостинг к работе',
     'database' => 'Подключим базу данных',
     'administrator' => 'Создайте свой доступ',
@@ -33,7 +30,7 @@ $titles = [
     'locked' => 'Установщик закрыт',
 ];
 $descriptions = [
-    'welcome' => 'Скачайте готовый файл и загрузите его на хостинг. Так мы проверим, что установку запускает владелец сайта. Ключи и команды вводить не нужно.',
+    'welcome' => 'Файлы уже на месте. Осталось проверить хостинг, подключить базу и создать ваш доступ — всё на этой странице.',
     'requirements' => 'Проверим версию PHP, расширения и доступ к нужным папкам. Если что-то нужно изменить, рядом будет подсказка.',
     'database' => 'Сначала создайте пустую базу и пользователя в панели хостинга. Затем перенесите сюда выданные параметры подключения.',
     'administrator' => 'Вы получите полный доступ к настройкам и пользователям. Для входа используется электронная почта.',
@@ -187,21 +184,19 @@ $renderChecks = static function (array $checks) use ($escape): void {
 
       <?php if ($step === 'welcome'): ?>
       <ol class="ownership-instructions owner-simple">
-        <li><strong>Скачайте готовый файл</strong><p class="field-hint">Файл называется <code>installer-key.php</code>. Сохраните его как есть, без изменений.</p><button class="button button--primary" type="button" data-download-installer-key data-download-source="owner-key-file">Скачать installer-key.php <span aria-hidden="true">↓</span></button><p class="field-hint" role="status" aria-live="polite" data-download-status></p></li>
-        <li><strong>Загрузите его в папку config на хостинге</strong><p class="field-hint">Откройте файловый менеджер в панели хостинга → папку вашего сайта → <code>config</code> → «Загрузить». Выберите скачанный файл. Также можно использовать FTP.</p><p class="owner-destination">Должно получиться: <code>config/installer-key.php</code></p></li>
-        <li><strong>Вернитесь сюда и нажмите проверку</strong><p class="field-hint">Мы проверим файл. База и рабочие данные на этом шаге не изменяются.</p></li>
+        <li><strong>Проверим хостинг</strong><p class="field-hint">Мастер проверит PHP, необходимые расширения и папки. Если нужно что-то исправить, покажет понятную подсказку.</p></li>
+        <li><strong>Подключим базу</strong><p class="field-hint">Понадобятся имя пустой базы, пользователь и пароль из панели хостинга.</p></li>
+        <li><strong>Создадим администратора</strong><p class="field-hint">Вы зададите свой email и пароль. Можно начать с чистой системы или добавить учебные примеры.</p></li>
       </ol>
-      <form method="post" class="installer-form" autocomplete="off">
-        <input type="hidden" name="csrf" value="<?= $csrf ?>"><input type="hidden" name="action" value="unlock"><input type="hidden" name="setup_key" value="<?= $escape($challenge) ?>">
-        <div class="form-actions"><button type="submit" class="button button--primary">Файл загружен — проверить <span aria-hidden="true">→</span></button></div>
+      <p class="privacy-note">Файлы переносить больше не нужно. После успешной установки мастер удалит себя, и сайт откроет вход в CRM.</p>
+      <form method="post" class="installer-form">
+        <input type="hidden" name="csrf" value="<?= $csrf ?>"><input type="hidden" name="action" value="begin">
+        <div class="form-actions"><button type="submit" class="button button--primary">Начать установку <span aria-hidden="true">→</span></button></div>
       </form>
-      <details class="help-details owner-fallback"><summary>Скачивание не работает? Создать файл вручную</summary><p>В файловом менеджере откройте папку <code>config</code>, создайте файл <code>installer-key.php</code> и вставьте в него весь текст ниже. Сохраните файл и нажмите «Файл загружен — проверить».</p><label class="sr-only" for="owner-key-file">Содержимое файла config/installer-key.php</label><textarea class="code-field" id="owner-key-file" rows="3" readonly spellcheck="false" autocomplete="off"><?= $escape($keyFile) ?></textarea><div class="copy-row"><button class="button button--subtle button--small" type="button" data-copy-target="owner-key-file">Скопировать текст файла</button><span class="copy-status field-hint" role="status" aria-live="polite"></span></div></details>
-      <noscript><p class="notice notice--info">Для скачивания готового файла нужен JavaScript. Вы можете создать файл вручную по инструкции выше; проверка работает и без JavaScript.</p></noscript>
-      <p class="privacy-note">Файл одноразовый и относится к этой установке. Не используйте файл из другой вкладки или старой сессии. До проверки владельца сведения о сервере и подключение к базе недоступны посетителям.</p>
 
       <?php elseif ($step === 'requirements'): ?>
       <?php $renderChecks($checks); ?>
-      <details class="help-details"><summary>Где изменить PHP и права папок</summary><p>В панели хостинга откройте настройки PHP для этого сайта: выберите нужную версию, включите перечисленные расширения и сохраните изменения. Если настройка недоступна, передайте сообщение из проверки поддержке хостинга.</p><p>Обычно мастер сам подбирает приватную папку вне сайта. Если хостинг не разрешает такой вариант, на следующем шаге можно явно выбрать защищённую папку сайта с проверкой доступа по HTTP. Для ручного внешнего пути используйте папку, принадлежащую вашему пользователю хостинга. Права <code>0700</code> подходят, если PHP работает от этого же пользователя. Установщик проверит запись; он не может сменить владельца файлов. Не выставляйте права <code>777</code>.</p><p>Выключенный <code>output_buffering</code> в php.ini сам по себе не мешает работе, если программная буферизация вывода доступна. Решение показывается в проверке.</p></details>
+      <details class="help-details"><summary>Где изменить PHP и права папок</summary><p>В панели хостинга откройте настройки PHP для этого сайта: выберите нужную версию, включите перечисленные расширения и сохраните изменения. Если настройка недоступна, передайте сообщение из проверки поддержке хостинга.</p><p>Мастер автоматически подбирает защищённую папку для документов и настроек. Обычно ничего менять не требуется. Для ручного внешнего пути используйте папку, принадлежащую вашему пользователю хостинга. Права <code>0700</code> подходят, если PHP работает от этого же пользователя. Установщик проверит запись; он не может сменить владельца файлов. Не выставляйте права <code>777</code>.</p><p>Выключенный <code>output_buffering</code> в php.ini сам по себе не мешает работе, если программная буферизация вывода доступна. Решение показывается в проверке.</p></details>
       <form method="post" class="form-actions"><input type="hidden" name="csrf" value="<?= $csrf ?>"><input type="hidden" name="action" value="check"><button type="submit" class="button button--primary">Проверить и продолжить <span aria-hidden="true">→</span></button></form>
 
       <?php elseif ($step === 'database'): ?>
@@ -215,11 +210,11 @@ $renderChecks = static function (array $checks) use ($escape): void {
           <div class="field"><label for="db-pass">Пароль пользователя базы</label><div class="password-control"><input id="db-pass" name="db_pass" type="password" autocomplete="new-password" aria-describedby="db-pass-hint"><button type="button" class="password-toggle" data-toggle-password="db-pass" aria-controls="db-pass" aria-pressed="false" aria-label="Показать пароль базы данных">Показать</button></div><p class="field-hint" id="db-pass-hint">Пароль из панели хостинга. Если возвращаетесь на этот шаг, оставьте поле пустым, чтобы сохранить ранее проверенный пароль.</p></div>
           <div class="field"><label for="db-host">Сервер базы данных <span class="required-mark" aria-hidden="true">*</span></label><input id="db-host" name="db_host" value="<?= $escape($value('db_host', 'localhost')) ?>" required maxlength="255" spellcheck="false" autocapitalize="off" aria-describedby="db-host-hint"><p class="field-hint" id="db-host-hint">Обычно <code>localhost</code> — можно оставить. Если панель хостинга указала другой сервер, замените его.</p></div>
         </fieldset>
-        <fieldset class="storage-options"><legend>Где хранить документы</legend><p class="field-hint storage-intro">Обычно достаточно первого варианта. Полный путь вводить не нужно.</p>
-          <label class="storage-choice" for="storage-auto"><input id="storage-auto" name="storage_mode" type="radio" value="auto"<?= $storageMode === 'auto' ? ' checked' : '' ?> aria-describedby="storage-auto-hint"><span><strong>Автоматически вне папки сайта <span class="recommended-tag">Рекомендуется</span></strong><span class="option-description" id="storage-auto-hint">Установщик сам выберет приватную папку. Если хостинг не разрешит её создать, вы увидите понятную подсказку и сможете выбрать вариант ниже.</span></span></label>
+        <p class="notice notice--info">Папку для документов и настроек мастер выберет и защитит автоматически.</p><details class="help-details"<?= $storageMode !== 'auto' ? ' open' : '' ?>><summary>Дополнительно: где хранить файлы</summary><fieldset class="storage-options"><legend>Хранение документов</legend>
+          <label class="storage-choice" for="storage-auto"><input id="storage-auto" name="storage_mode" type="radio" value="auto"<?= $storageMode === 'auto' ? ' checked' : '' ?> aria-describedby="storage-auto-hint"><span><strong>Автоматически <span class="recommended-tag">Рекомендуется</span></strong><span class="option-description" id="storage-auto-hint">Сначала мастер проверит внешнюю папку. Если хостинг её не разрешает, сам создаст защищённую папку сайта и проверит запрет доступа по HTTP.</span></span></label>
           <label class="storage-choice" for="storage-inside"><input id="storage-inside" name="storage_mode" type="radio" value="inside"<?= $storageMode === 'inside' ? ' checked' : '' ?> aria-describedby="storage-inside-hint"><span><strong>В защищённой папке сайта</strong><span class="option-description" id="storage-inside-hint">Если хостинг не даёт доступ к папке вне сайта. Мастер создаст защиту и проверит по HTTP, что приватные файлы недоступны посетителям. Если проверка не пройдёт, установка не продолжится.</span></span></label>
           <details class="help-details storage-advanced"<?= $storageMode === 'external' ? ' open' : '' ?>><summary>Дополнительно: указать внешний путь вручную</summary><label class="storage-choice" for="storage-external"><input id="storage-external" name="storage_mode" type="radio" value="external"<?= $storageMode === 'external' ? ' checked' : '' ?> aria-describedby="storage-external-hint"><span><strong>Моя внешняя папка</strong><span class="option-description" id="storage-external-hint">Для администратора, которому известны полный путь и права хостинга.</span></span></label><div class="field storage-external-path" data-storage-external><label for="storage-dir">Полный путь к новой приватной папке</label><input id="storage-dir" name="storage_dir" value="<?= $escape($storageMode === 'external' ? $value('storage_dir') : '') ?>" maxlength="4096" spellcheck="false" autocapitalize="off" aria-describedby="storage-dir-hint"><p class="field-hint" id="storage-dir-hint">Заполняется только для варианта «Моя внешняя папка». Папка должна быть вне публичной директории сайта. Не используйте 777; права и доступ проверит мастер.</p></div></details>
-        </fieldset>
+        </fieldset></details>
         <details class="help-details database-advanced"<?= $errors ? ' open' : '' ?>><summary>Дополнительные настройки сайта и базы</summary><p class="field-hint">Готовые значения обычно подходят. При необходимости измените их до проверки подключения.</p>
           <div class="field"><label for="app-url">Адрес сайта</label><input id="app-url" name="app_url" type="url" value="<?= $escape($value('app_url')) ?>" required maxlength="2048" placeholder="https://example.ru" spellcheck="false" autocapitalize="off" aria-describedby="app-url-hint"><p class="field-hint" id="app-url-hint">Полный HTTPS-адрес без подпапки и параметров. Определён автоматически; проверьте, что это адрес вашего сайта.</p></div>
           <div class="field"><label for="db-port">Порт базы данных</label><input id="db-port" name="db_port" type="number" value="<?= $escape($value('db_port', '3306')) ?>" required min="1" max="65535" inputmode="numeric"><p class="field-hint">Обычно 3306. Меняйте только по данным панели хостинга.</p></div>
@@ -256,9 +251,7 @@ $renderChecks = static function (array $checks) use ($escape): void {
           <div class="clean-default"><span class="clean-badge">По умолчанию</span><h3>Чистая система</h3><p>Только ваш администратор. Вы сами добавите компании, сотрудников и первые заявки.</p></div>
           <label class="option-card" for="seed-demo"><input id="seed-demo" name="seed_demo" type="checkbox" value="1"<?= !empty($values['seed_demo']) ? ' checked' : '' ?> aria-describedby="seed-demo-hint"><span><strong>Добавить учебные данные</strong><span id="seed-demo-hint" class="option-description">Две компании с обычными вымышленными ФИО, машинами и документами: по 280 заявок и 140 пропусков, все статусы и пользователи пяти ролей в каждой компании. Их можно изменять и удалять. Это учебная рабочая копия, а не публичное демо только для чтения. У вашего администратора сохранится полный доступ; уникальные учебные пароли появятся после установки.</span></span></label>
         </fieldset>
-        <fieldset><legend>Завершение установки</legend>
-          <label class="option-card" for="delete-installer"><input id="delete-installer" name="delete_installer" type="checkbox" value="1"<?= !array_key_exists('delete_installer', $values) || !empty($values['delete_installer']) ? ' checked' : '' ?> aria-describedby="delete-installer-hint"><span><strong>Удалить установщик и одноразовый ключ</strong><span id="delete-installer-hint" class="option-description">Рекомендуется. Будут удалены только <code>install.php</code> и <code>config/installer-key.php</code>. Если хостинг не разрешит удаление, покажем инструкцию для файлового менеджера.</span></span></label>
-        </fieldset>
+        <p class="notice notice--info">После успешной установки мастер автоматически удалит файл <code>install.php</code>. Если хостинг запретит удаление, на последнем шаге будет короткая инструкция.</p>
         <p class="notice notice--warning">Установка создаст таблицы и сохранит конфигурацию сайта. Не закрывайте страницу, пока не появится результат.</p>
         <p class="submit-status" role="status" aria-live="polite" data-install-status></p>
         <div class="form-actions"><button type="submit" class="button button--primary" data-install-button><span data-button-label>Установить PropuskCRM</span><span aria-hidden="true">→</span></button><button type="submit" name="action" value="back" form="back-to-administrator" class="button button--secondary">Назад</button></div>
@@ -276,9 +269,10 @@ $renderChecks = static function (array $checks) use ($escape): void {
         <?php endforeach; ?>
       </section>
       <?php endif; ?>
-      <?php $installerDeleted = !empty($view['installer_deleted']); $keyDeleted = !empty($view['key_deleted']); ?>
-      <section class="cleanup-panel" aria-labelledby="cleanup-heading"><h2 id="cleanup-heading">Завершите защиту сайта</h2><ul class="cleanup-list"><li><span class="cleanup-status<?= $installerDeleted ? ' is-ok' : '' ?>"><?= $installerDeleted ? '✓ Удалён' : '! Удалите вручную' ?></span><code>install.php</code></li><li><span class="cleanup-status<?= $keyDeleted ? ' is-ok' : '' ?>"><?= $keyDeleted ? '✓ Удалён' : '! Удалите вручную' ?></span><code>config/installer-key.php</code></li></ul>
-        <?php if (!$installerDeleted || !$keyDeleted): ?><div class="notice notice--warning"><strong>Обязательно удалите оставшиеся файлы.</strong><p>Откройте файловый менеджер хостинга или FTP и удалите только отмеченные выше файлы из папки сайта. Это также нужно сделать, если автоматическое удаление было отключено. Настройки, базу данных, хранилище и папки приложения оставьте на месте.</p></div><?php else: ?><p class="field-hint">Установщик и одноразовый ключ удалены. Сохранённая установка защищена от повторного запуска.</p><?php endif; ?>
+      <?php $installerDeleted = !empty($view['installer_deleted']); ?>
+      <section class="cleanup-panel" aria-labelledby="cleanup-heading"><h2 id="cleanup-heading"><?= $installerDeleted ? 'Установщик удалён автоматически' : 'Осталось удалить один файл' ?></h2>
+        <?php if (!$installerDeleted): ?><div class="notice notice--warning"><p>Хостинг не разрешил автоматическое удаление. В файловом менеджере хостинга откройте папку сайта и удалите <strong><code>install.php</code></strong>. Остальные файлы оставьте.</p></div><?php endif; ?>
+        <p class="field-hint">Повторная установка заблокирована. Теперь сайт открывает рабочую систему.</p>
       </section>
       <div class="form-actions"><a class="button button--primary" href="<?= $escape($loginUrl) ?>">Открыть вход в систему <span aria-hidden="true">→</span></a></div>
 
@@ -286,7 +280,7 @@ $renderChecks = static function (array $checks) use ($escape): void {
       <?php if ($installationFailed): ?>
       <div class="locked-panel"><span class="lock-symbol" aria-hidden="true">&#128274;</span><p>Потребуется ручная проверка базы и конфигурации через панель хостинга или помощь специалиста. Сохраните текущее состояние базы и файлов перед восстановлением.</p><p class="field-hint">Не удаляйте блокировку установки и не запускайте установщик повторно поверх уже созданных таблиц. Сначала выполните проверку по сообщению выше.</p></div>
       <?php else: ?>
-      <div class="locked-panel"><span class="lock-symbol" aria-hidden="true">&#128274;</span><p>Если вы уже установили PropuskCRM, откройте страницу входа. Для новой независимой установки используйте отдельную папку и пустую базу данных.</p><p class="field-hint">Оставшиеся <code>install.php</code> и <code>config/installer-key.php</code> удалите через файловый менеджер или FTP. Не удаляйте конфигурацию работающей системы.</p></div>
+      <div class="locked-panel"><span class="lock-symbol" aria-hidden="true">&#128274;</span><p>Если вы уже установили PropuskCRM, откройте страницу входа. Для новой независимой установки используйте отдельную папку и пустую базу данных.</p><p class="field-hint">Оставшийся <code>install.php</code> удалите через файловый менеджер хостинга. Не удаляйте конфигурацию работающей системы.</p></div>
       <div class="form-actions"><a class="button button--primary" href="<?= $escape($loginUrl) ?>">Открыть вход в систему <span aria-hidden="true">→</span></a></div>
       <?php endif; ?>
       <?php endif; ?>

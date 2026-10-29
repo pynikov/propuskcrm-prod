@@ -1,5 +1,5 @@
 <?php
-/** Configured idle timeout must survive a host's shorter default session garbage collection. */
+/** Срок бездействия сессии должен сохраняться даже при более короткой настройке очистки сессий хостинга. */
 define('APP_URL', 'https://crm.example.test');
 define('SESSION_LIFETIME', 7200);
 $temporary = sys_get_temp_dir() . '/propusk-session-policy-' . bin2hex(random_bytes(8));

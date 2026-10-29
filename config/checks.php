@@ -41,7 +41,7 @@ function propusk_preflight(bool $preInstall=false): array {
     return $checks;
 }
 function propusk_checks_pass(array $checks): bool {foreach($checks as $check)if(!$check['ok'])return false;return true;}
-/** Split the bundled schema while respecting SQL strings/comments. No untrusted SQL is accepted. */
+/** Разделяет комплектную SQL-схему с учётом строк и комментариев. Произвольный SQL не принимается. */
 function propusk_schema_statements(string $sql): array {
     $statements=[];$part='';$quote=null;$line=false;$block=false;$n=strlen($sql);
     for($i=0;$i<$n;$i++){

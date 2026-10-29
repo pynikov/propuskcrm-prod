@@ -230,7 +230,7 @@ $error = flash('error');
       .roles-panel, .login-panel { max-width: 100%; }
     }
 
-    /* Unified light login */
+    /* Единое светлое оформление входа. */
     body {
       background:#f4f7fb;
       background-image:

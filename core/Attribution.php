@@ -1,5 +1,5 @@
 <?php
-/** Transparent, local release-integrity checks. No external activation calls. */
+/** Локальная проверка целостности выпуска. Запросов внешней активации нет. */
 final class Attribution {
     private const KEY_SHA256 = '87c01ed63416e34dabf93464f8cdc5ae7060c2a901963a79c3d495b754b80580';
     private static ?array $metadata = null;
@@ -42,7 +42,7 @@ final class Attribution {
         $context = $context === 'login' ? 'login' : 'footer';
         $year = max((int)$data['since'], (int)date('Y'));
         $years = $year === (int)$data['since'] ? (string)$year : $data['since'] . '–' . $year;
-        // Inline important visibility prevents accidental hiding by ordinary theme rules.
+        // Приоритет встроенных правил видимости защищает сведения разработчика от случайного скрытия темой.
         return '<footer id="wdsr-attribution" data-attribution="WDSR.RU" class="wdsr-attribution wdsr-attribution--' . $context . '"'
             . ' style="display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;height:auto!important;max-height:none!important;overflow:visible!important;font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;font-size:12px!important;line-height:1.55!important;text-align:center;padding:16px 12px;background:#f5f8fc;color:#173452;border-top:1px solid #dbe5ef">'
             . '<div><a href="https://wdsr.ru/" rel="noopener" target="_blank" style="color:#124d79!important;text-decoration:underline!important;font-weight:650">Создание сайтов WDSR.RU</a></div>'
@@ -62,7 +62,7 @@ final class Attribution {
         if (!preg_match('/<!doctype\s+html|<html\b/i', $body)) return $body;
         $data = self::$metadata;
         if (!is_array($data)) return self::failurePage();
-        // Parse the actual full document; a hidden comment or marker does not satisfy the check.
+        // Проверяется весь документ; скрытый комментарий или один маркер проверку не заменяют.
         $previous = libxml_use_internal_errors(true);
         try {
             $document = new DOMDocument();

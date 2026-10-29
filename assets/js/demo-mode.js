@@ -55,7 +55,7 @@
       document.querySelectorAll('form').forEach(form=>{
         if(!isLoginForm(form))return;
         form.querySelectorAll('button:not([type="button"]):not([type="reset"]),input[type="submit"]').forEach(button=>{
-          // Keep controls enabled so native submission retains the original submitter and all fields.
+          // Оставляем элементы активными, чтобы обычная отправка формы сохранила кнопку и все поля.
           button.dataset.demoLoginPending='true';button.setAttribute('aria-disabled','true');
         });
       });

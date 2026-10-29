@@ -1,5 +1,5 @@
 <?php
-/** Dotenv without interpolation, shell execution or webroot files. */
+/** Загрузка внешних настроек без подстановки переменных, запуска команд и файлов в публичной папке. */
 function propusk_normalize_path(string $path): string {
     $path=str_replace('\\','/',$path);$windows=(bool)preg_match('~^[A-Za-z]:/~',$path);
     if(!$windows&&!str_starts_with($path,'/'))throw new RuntimeException('Storage/config paths must be absolute');
@@ -48,7 +48,7 @@ function propusk_env_int(string $key,int $default,int $min,int $max): int {
     return (int)$value;
 }
 
-/** A generated pointer is data, never PHP code to include/execute. */
+/** Созданный указатель читается как данные; PHP-код из него не подключается и не выполняется. */
 function propusk_installed_env_file(): ?string {
     $pointer=__DIR__.'/installed.php';
     if(!file_exists($pointer)&&!is_link($pointer))return null;

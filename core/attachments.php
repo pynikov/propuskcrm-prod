@@ -1,5 +1,5 @@
 <?php
-/** Private storage is validated by configuration; downloads require request ACL checks. */
+/** Приватное хранилище проверяется конфигурацией; скачивание требует проверки прав на заявку. */
 function attachment_request(int $requestId, bool $lock = false): ?array {
     if (!Auth::check() || !Auth::companyId() || $requestId <= 0) return null;
     return DB::fetch('SELECT * FROM pass_requests WHERE id=? AND company_id=?' . ($lock ? ' FOR UPDATE' : ''), [$requestId, Auth::companyId()]);

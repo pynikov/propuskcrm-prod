@@ -1,137 +1,136 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "date": "29.10.2026",
-  "scope": "Текстовые документы, руководства, снимки интерфейса и графические материалы. Сам реестр и SHA256SUMS.txt исключены из рекурсивного подсчёта.",
   "documents": [
     {
       "path": "CHANGELOG.md",
       "title": "Изменения",
-      "sha256": "94d0b669ac8f2f4458e3244c6fca1bcdaccd90c2b4ba1224ee701af16a810bcb",
-      "bytes": 7181
+      "sha256": "7170a973e795611516219b42bf840dfe2f06cdf609042b40341300ca89ab5bd5",
+      "bytes": 7998
     },
     {
       "path": "docs/assets/readme-er.svg",
-      "title": "docs/assets/readme-er.svg",
+      "title": "readme-er.svg",
       "sha256": "84e21b95a21c2ed383434137d2ce2dca19907772f4669a60f4ed27d989169eac",
       "bytes": 5775
     },
     {
       "path": "docs/assets/readme-platform-architecture.svg",
-      "title": "docs/assets/readme-platform-architecture.svg",
+      "title": "readme-platform-architecture.svg",
       "sha256": "b451a7e0d88e1fce8025f8b53319f7be0aeff6664fc99407b631f0c2a3c8182c",
       "bytes": 5253
     },
     {
       "path": "docs/assets/readme-server-architecture.svg",
-      "title": "docs/assets/readme-server-architecture.svg",
+      "title": "readme-server-architecture.svg",
       "sha256": "57c642e7ba7d4c755024f5b114356f20dc46d9a929d5914a17c15d4ff4bf660f",
       "bytes": 4724
     },
     {
       "path": "docs/assets/readme-structure.svg",
-      "title": "docs/assets/readme-structure.svg",
-      "sha256": "640196315f25bcda29a17279280c029963b31a2d85f51c37ca34f34dd1bddc01",
+      "title": "readme-structure.svg",
+      "sha256": "104b6f889f67f1afdc8af8011d59824c18e0e25c3ad590158c5d2d5aa2659d59",
       "bytes": 6669
     },
     {
       "path": "docs/assets/readme-technologies.svg",
-      "title": "docs/assets/readme-technologies.svg",
+      "title": "readme-technologies.svg",
       "sha256": "8c6e456848354d1ac588d9cdd3912a689033fc4d468f25f027ce3d64b102641f",
       "bytes": 234773
     },
     {
       "path": "docs/assets/technology-logos/apache.svg",
-      "title": "docs/assets/technology-logos/apache.svg",
+      "title": "apache.svg",
       "sha256": "843d8cb7cf9a54eb70e09669d2fadf0b1b59419f92526e94b4359d9366b40ece",
       "bytes": 8424
     },
     {
       "path": "docs/assets/technology-logos/bootstrap.svg",
-      "title": "docs/assets/technology-logos/bootstrap.svg",
+      "title": "bootstrap.svg",
       "sha256": "016c324b3743e9be8dc2ca3a89bb5bd169d417f4f29fe5e731b16644abeb12cf",
       "bytes": 2075
     },
     {
       "path": "docs/assets/technology-logos/css3.svg",
-      "title": "docs/assets/technology-logos/css3.svg",
+      "title": "css3.svg",
       "sha256": "36b7d94b657d571d3f94042acbf6a4c86a5301a222f83f4b4583ad2acf6e297d",
       "bytes": 778
     },
     {
       "path": "docs/assets/technology-logos/git.svg",
-      "title": "docs/assets/technology-logos/git.svg",
+      "title": "git.svg",
       "sha256": "717a57ea97bf7e86de721dab3e68afac66332a10676d5c9abce4ae6a5a9c9983",
       "bytes": 778
     },
     {
       "path": "docs/assets/technology-logos/github.svg",
-      "title": "docs/assets/technology-logos/github.svg",
+      "title": "github.svg",
       "sha256": "45262793de6292206a895ed63593cdb1eaed82074173f7f4b5bdb3e427ca805a",
       "bytes": 1866
     },
     {
       "path": "docs/assets/technology-logos/githubactions.svg",
-      "title": "docs/assets/technology-logos/githubactions.svg",
+      "title": "githubactions.svg",
       "sha256": "3a2524052ccf301d1a239f20cfef98d655e060c51cc29c5e94c867913899a47e",
       "bytes": 2854
     },
     {
       "path": "docs/assets/technology-logos/html5.svg",
-      "title": "docs/assets/technology-logos/html5.svg",
+      "title": "html5.svg",
       "sha256": "34826e5b3315daadf4fa15f723a3c1d5ba4a89277bfd94e22ac4d7d3d54338c5",
       "bytes": 607
     },
     {
       "path": "docs/assets/technology-logos/javascript.svg",
-      "title": "docs/assets/technology-logos/javascript.svg",
+      "title": "javascript.svg",
       "sha256": "0656ff65fc8eeacda5c78d7f9ffe91ec1eb919db64f56e0b7dcd460af4bbd36c",
       "bytes": 1144
     },
     {
       "path": "docs/assets/technology-logos/LICENSE",
-      "title": "docs/assets/technology-logos/LICENSE",
+      "title": "LICENSE",
       "sha256": "121194741d4a915b9f5890fdd6dd95121f9b1f816517c792358d72d7c838d664",
       "bytes": 1072
     },
     {
       "path": "docs/assets/technology-logos/linux.svg",
-      "title": "docs/assets/technology-logos/linux.svg",
+      "title": "linux.svg",
       "sha256": "cf50ae4a263c6142963fad3561f7cb0311d0d41cc6189eadfb34f81a8a36acb0",
       "bytes": 193922
     },
     {
       "path": "docs/assets/technology-logos/mysql.svg",
-      "title": "docs/assets/technology-logos/mysql.svg",
+      "title": "mysql.svg",
       "sha256": "f73fa5d6b9da33fbf540ff96f5360c24b6d29d883ecfe6fcaecf89a8d3456067",
       "bytes": 2765
     },
     {
       "path": "docs/assets/technology-logos/nginx.svg",
-      "title": "docs/assets/technology-logos/nginx.svg",
+      "title": "nginx.svg",
       "sha256": "a28c7002fda6748bb018fa5f89ba3d38c622db720d65aa88668208a3cc839900",
       "bytes": 1094
     },
     {
       "path": "docs/assets/technology-logos/nodejs.svg",
-      "title": "docs/assets/technology-logos/nodejs.svg",
+      "title": "nodejs.svg",
       "sha256": "3218687c5ea24a4d4c0a33dc5c287da38c33a72dcfe9382469d7ce4e0bf661fb",
       "bytes": 1806
     },
     {
       "path": "docs/assets/technology-logos/php.svg",
-      "title": "docs/assets/technology-logos/php.svg",
+      "title": "php.svg",
       "sha256": "e111a2310eea247e8091065ed748e21886582a3e44d8dc2c2bbf3b413b1d88be",
       "bytes": 4623
     },
     {
       "path": "docs/assets/technology-logos/python.svg",
-      "title": "docs/assets/technology-logos/python.svg",
+      "title": "python.svg",
       "sha256": "71493b4a732f0532b3a03a7a95da3ee11a65766367c8303b901ffbe7bf91a3a2",
       "bytes": 2300
     },
     {
       "path": "docs/assets/technology-logos/SOURCE.json",
-      "title": "docs/assets/technology-logos/SOURCE.json",
+      "title": "SOURCE.json",
       "sha256": "db3a5f51a2d054478cd88ee9ced9e5060c75c16fe1ebd41195a8203ca8bb6cc7",
       "bytes": 4201
     },
@@ -149,8 +148,8 @@
     },
     {
       "path": "docs/DATABASE.md",
-      "title": "База данных Пропуск.CRM 1.4.1",
-      "sha256": "9af1a9917bd238932e00faa593d710ac83b7023a56d6e0d1b31ff7b072ca9dd3",
+      "title": "База данных Пропуск.CRM 1.4.2",
+      "sha256": "ea7e48f4337f77d79bb3ddbbef9c1a4c51f9662b031aabcc7a33a23c45d1eb53",
       "bytes": 52761
     },
     {
@@ -162,14 +161,14 @@
     {
       "path": "docs/INDEX.md",
       "title": "Документация Пропуск.CRM",
-      "sha256": "a88d34890286426d28ebb5ad4dd0700e8b8393fdb1942a6a519446e7c6c292d8",
-      "bytes": 3369
+      "sha256": "3e4d869aa59578f838fb3677e8e499dc1b499bb49381d2dfff7a6ab85da66d62",
+      "bytes": 3488
     },
     {
       "path": "docs/INSTALL.md",
-      "title": "Установка PropuskCRM 1.4.1",
-      "sha256": "3189155e91b3fdc7f75347f1e55c1b2115e3e56c6502a6d3020e122e94be945d",
-      "bytes": 15441
+      "title": "Установка Пропуск.CRM 1.4.2",
+      "sha256": "d0532b4c5d3e75c4124dd910a5866919a0f125c76d90b78a32294d484bc5b148",
+      "bytes": 14406
     },
     {
       "path": "docs/RELEASE-1.4.1.md",
@@ -178,256 +177,298 @@
       "bytes": 3212
     },
     {
+      "path": "docs/RELEASE-1.4.2.md",
+      "title": "Пропуск.CRM 1.4.2",
+      "sha256": "061cfd5985c9b7b1a2e87476f9f85280a47cf08752bb1fc05371d1f8ab4e8f10",
+      "bytes": 1515
+    },
+    {
       "path": "docs/ROUTES.md",
-      "title": "Все HTTP-маршруты Пропуск.CRM 1.4.1",
-      "sha256": "f364f897c007e0accaa7d3331b7c4c1a3dbcef1a52c36b84b4b1800e5af43402",
+      "title": "Все HTTP-маршруты Пропуск.CRM 1.4.2",
+      "sha256": "0c76ca5b07146fcee554718d23c89172abebab3b21a050fa132845a356e4fd7b",
       "bytes": 19330
     },
     {
       "path": "docs/SCREENSHOTS.md",
-      "title": "Скриншоты Пропуск.CRM 1.4.1",
-      "sha256": "24a030f8233d95a712630106e3abb6a1b22ced0abcc3b5d0d9bd40a2a86f3a47",
-      "bytes": 32309
+      "title": "Скриншоты Пропуск.CRM",
+      "sha256": "a647c6c2f6e94579a9ab2877eb13999524a65c8cd945e51ed7fce90cc6243f73",
+      "bytes": 36116
     },
     {
       "path": "docs/UI_MAP.md",
-      "title": "Карта интерфейса Пропуск.CRM 1.4.1",
-      "sha256": "5bf2282134265be9fe09d556c9d93278234e2b8c0507c226498519fd272b9aa0",
+      "title": "Карта интерфейса Пропуск.CRM 1.4.2",
+      "sha256": "dd07fda9bb3fa92b9f69160d8b803bfdaf453cae1e6d706099aa600acc2f4d76",
       "bytes": 21328
     },
     {
       "path": "help.html",
       "title": "help.html",
-      "sha256": "134c7c6cffdacbd9cba4b4856d2edec50457a4d3debe697779fc260fbe8cc0d9",
-      "bytes": 39548
+      "sha256": "0541adfde6fab6ae4cb2c726f0ec05e405c4229efb5fe40a94f43b83648f096e",
+      "bytes": 37460
     },
     {
       "path": "INSTALL.html",
       "title": "INSTALL.html",
-      "sha256": "942ab11bc802ae53a1e7bf93700def0b9892ab5d1811e13f36e0b21e356b782a",
-      "bytes": 14059
+      "sha256": "2ba0441efb78828fd17b943d202fc64d834665c688f7464ee75e4ad96f60494d",
+      "bytes": 12790
     },
     {
       "path": "README.md",
       "title": "Разделы",
-      "sha256": "5cac9f888009eca563f987a9e436af52ec04b349bf529ebf0db828d7e140e89f",
-      "bytes": 102618
+      "sha256": "1f334d4a160dfe09b61ab9c188db8b166a3cb0b502d26ee31400fd3697909b0f",
+      "bytes": 103347
     },
     {
       "path": "screenshots/1.4.1/00-login.jpg",
-      "title": "screenshots/1.4.1/00-login.jpg",
+      "title": "00-login.jpg",
       "sha256": "89aebcca719afb32ab4d3ee782bfe3475dca67e1730f0bc800c651bb33db05d4",
       "bytes": 80629
     },
     {
       "path": "screenshots/1.4.1/01-global-dashboard.jpg",
-      "title": "screenshots/1.4.1/01-global-dashboard.jpg",
+      "title": "01-global-dashboard.jpg",
       "sha256": "26fdd0f39078d54f40c0a4bc041233b052ee409f2a87c7eabf954783a3c3e33d",
       "bytes": 97084
     },
     {
       "path": "screenshots/1.4.1/02-company-dashboard.jpg",
-      "title": "screenshots/1.4.1/02-company-dashboard.jpg",
+      "title": "02-company-dashboard.jpg",
       "sha256": "784131ff802e394cfa882fb17a375d5400874e060eca9ca8ed1863dc55300faa",
       "bytes": 112019
     },
     {
       "path": "screenshots/1.4.1/03-initiator-dashboard.jpg",
-      "title": "screenshots/1.4.1/03-initiator-dashboard.jpg",
+      "title": "03-initiator-dashboard.jpg",
       "sha256": "44d55ae58d33048ad6444bb8c774c2290dbe3bfbae448a9076727d12db2bca04",
       "bytes": 97368
     },
     {
       "path": "screenshots/1.4.1/04-approver-dashboard.jpg",
-      "title": "screenshots/1.4.1/04-approver-dashboard.jpg",
+      "title": "04-approver-dashboard.jpg",
       "sha256": "38a56a3bafb93f45ce82d54051cbee5227bbd5834442aee129d187e8e548e6e9",
       "bytes": 97563
     },
     {
       "path": "screenshots/1.4.1/05-guard-kpp.jpg",
-      "title": "screenshots/1.4.1/05-guard-kpp.jpg",
+      "title": "05-guard-kpp.jpg",
       "sha256": "fe7818f7996393e412935724efb78e98e52c4b2fa0a04a6816c47b507fc24a86",
       "bytes": 131337
     },
     {
       "path": "screenshots/1.4.1/06-senior-kpp.jpg",
-      "title": "screenshots/1.4.1/06-senior-kpp.jpg",
+      "title": "06-senior-kpp.jpg",
       "sha256": "7b57034ed91426b113893cb0f1de900294103741bfb44f948b335f15afa6f264",
       "bytes": 131711
     },
     {
       "path": "screenshots/1.4.1/07-requests-list.jpg",
-      "title": "screenshots/1.4.1/07-requests-list.jpg",
+      "title": "07-requests-list.jpg",
       "sha256": "01913d11b07780196e02d890e04285d201bc26f0354752da5ee7325c441b1054",
       "bytes": 114332
     },
     {
       "path": "screenshots/1.4.1/08-request-card.jpg",
-      "title": "screenshots/1.4.1/08-request-card.jpg",
+      "title": "08-request-card.jpg",
       "sha256": "98eb4e242c84149fbccd8190448f1182b34133e08be06c78e56a4c18bf72ecfb",
       "bytes": 102613
     },
     {
       "path": "screenshots/1.4.1/09-create-request.jpg",
-      "title": "screenshots/1.4.1/09-create-request.jpg",
+      "title": "09-create-request.jpg",
       "sha256": "d6dcc57927a8104660a6a4fd9f4fa3874dd7666bf9dafbcf64a39c97e09dc018",
       "bytes": 97884
     },
     {
       "path": "screenshots/1.4.1/10-edit-request.jpg",
-      "title": "screenshots/1.4.1/10-edit-request.jpg",
+      "title": "10-edit-request.jpg",
       "sha256": "27f7258448052d743c12ca067649eba4019a14df33cf4ae3a8477ad8124e8e16",
       "bytes": 97581
     },
     {
       "path": "screenshots/1.4.1/11-approvals-list.jpg",
-      "title": "screenshots/1.4.1/11-approvals-list.jpg",
+      "title": "11-approvals-list.jpg",
       "sha256": "972dade1d08186f1774b2e38af50ccfc12265bb216936d21bb495c6fc6869b37",
       "bytes": 129375
     },
     {
       "path": "screenshots/1.4.1/12-approval-card.jpg",
-      "title": "screenshots/1.4.1/12-approval-card.jpg",
+      "title": "12-approval-card.jpg",
       "sha256": "9ec53815fce4313b7250fb0ee9e18735727315904aafc12215e237ed73ea0278",
       "bytes": 113648
     },
     {
       "path": "screenshots/1.4.1/13-passes-list.jpg",
-      "title": "screenshots/1.4.1/13-passes-list.jpg",
+      "title": "13-passes-list.jpg",
       "sha256": "68d4189a03f0fc667fcb7df6f858cfc694bed888b68db1fd24d2a4ba44aabf31",
       "bytes": 116822
     },
     {
       "path": "screenshots/1.4.1/14-pass-card.jpg",
-      "title": "screenshots/1.4.1/14-pass-card.jpg",
+      "title": "14-pass-card.jpg",
       "sha256": "436e7e70b632ba0a6b903589f246dfdbf2a71c83c8269089a050a3625c551865",
       "bytes": 84187
     },
     {
       "path": "screenshots/1.4.1/15-kpp-pass-card.jpg",
-      "title": "screenshots/1.4.1/15-kpp-pass-card.jpg",
+      "title": "15-kpp-pass-card.jpg",
       "sha256": "3be9f50098ae3cf575bfe85b96c4394d0b1555b79df7973a7aac380f68115adc",
       "bytes": 106708
     },
     {
       "path": "screenshots/1.4.1/16-journal-requests.jpg",
-      "title": "screenshots/1.4.1/16-journal-requests.jpg",
+      "title": "16-journal-requests.jpg",
       "sha256": "13333f723b899559dd0b4aec537986c2f8180ec9a0b7efdb30e4a6186ab18b37",
       "bytes": 142898
     },
     {
       "path": "screenshots/1.4.1/17-journal-visits.jpg",
-      "title": "screenshots/1.4.1/17-journal-visits.jpg",
+      "title": "17-journal-visits.jpg",
       "sha256": "f7d5e321bc134245ebdbe744357ef62ece667d8c0e15322b39e52a9afe1cd8b6",
       "bytes": 114629
     },
     {
       "path": "screenshots/1.4.1/18-journal-transport.jpg",
-      "title": "screenshots/1.4.1/18-journal-transport.jpg",
+      "title": "18-journal-transport.jpg",
       "sha256": "a69d5841399fe863d2c296ff36c65f1e8befae18a602b2b0ad226f30621a1c7b",
       "bytes": 123376
     },
     {
       "path": "screenshots/1.4.1/19-journal-audit.jpg",
-      "title": "screenshots/1.4.1/19-journal-audit.jpg",
+      "title": "19-journal-audit.jpg",
       "sha256": "32956403006aee8c775ba8bb449ba0423779bc7e1ec542d5994a73e3d49bc054",
       "bytes": 112631
     },
     {
       "path": "screenshots/1.4.1/20-notifications.jpg",
-      "title": "screenshots/1.4.1/20-notifications.jpg",
+      "title": "20-notifications.jpg",
       "sha256": "33b05669994cb3bfa9e7ec145707681bc80c48db69b5b6e8b2bfd180c1be36dc",
       "bytes": 95470
     },
     {
       "path": "screenshots/1.4.1/21-users.jpg",
-      "title": "screenshots/1.4.1/21-users.jpg",
+      "title": "21-users.jpg",
       "sha256": "994737e7515dcf8337b1cd2574152a5988640525614bbac39fc201c7469baa77",
       "bytes": 116346
     },
     {
       "path": "screenshots/1.4.1/22-user-create.jpg",
-      "title": "screenshots/1.4.1/22-user-create.jpg",
+      "title": "22-user-create.jpg",
       "sha256": "5dd31c791a863c903222117c7deec1dc3c10703dc611c6c4cec9e7a27f26b78c",
       "bytes": 103523
     },
     {
       "path": "screenshots/1.4.1/23-user-edit.jpg",
-      "title": "screenshots/1.4.1/23-user-edit.jpg",
+      "title": "23-user-edit.jpg",
       "sha256": "cb82b8d44ba882b4a7a25aadd3c3af317151c3f00212c67fa9eade987ac93bd2",
       "bytes": 109319
     },
     {
       "path": "screenshots/1.4.1/24-branches.jpg",
-      "title": "screenshots/1.4.1/24-branches.jpg",
+      "title": "24-branches.jpg",
       "sha256": "b0e80e5c9de0e3a5624bff0fe8aa6e8ac735f5ea20d734b170109c2b15cd710c",
       "bytes": 128741
     },
     {
       "path": "screenshots/1.4.1/25-checkpoints.jpg",
-      "title": "screenshots/1.4.1/25-checkpoints.jpg",
+      "title": "25-checkpoints.jpg",
       "sha256": "bdf0a3e06a50466169d1324e1ecf50b4aa89b0639deb6d24360b1c2365fcd131",
       "bytes": 112956
     },
     {
       "path": "screenshots/1.4.1/26-buildings.jpg",
-      "title": "screenshots/1.4.1/26-buildings.jpg",
+      "title": "26-buildings.jpg",
       "sha256": "f8d252206abc1fdfe7e5885c01c35c7f24fb0bfcdc98a073a2f6025d3152dd67",
       "bytes": 116068
     },
     {
       "path": "screenshots/1.4.1/27-purposes.jpg",
-      "title": "screenshots/1.4.1/27-purposes.jpg",
+      "title": "27-purposes.jpg",
       "sha256": "8b9d91f76fa1c39b3af6c4a84e4f1c088287607e510fda97b930c5bdee0714c1",
       "bytes": 89786
     },
     {
       "path": "screenshots/1.4.1/28-roles.jpg",
-      "title": "screenshots/1.4.1/28-roles.jpg",
+      "title": "28-roles.jpg",
       "sha256": "04f82f5a33f3ce5f428079de80457f257c298d97a28b6ebc5bb332939dadd6c4",
       "bytes": 134230
     },
     {
       "path": "screenshots/1.4.1/29-companies.jpg",
-      "title": "screenshots/1.4.1/29-companies.jpg",
+      "title": "29-companies.jpg",
       "sha256": "30c641f238189ba2ffa20a9fbd80074f82d66150d0a221cd3e31030287f94aea",
       "bytes": 103285
     },
     {
       "path": "screenshots/1.4.1/30-errors.jpg",
-      "title": "screenshots/1.4.1/30-errors.jpg",
+      "title": "30-errors.jpg",
       "sha256": "fb52e9c3f82a40f2084b08fe6b25032e426c4abd2495bda930653a86942ce6bb",
       "bytes": 91394
     },
     {
       "path": "screenshots/1.4.1/31-help.jpg",
-      "title": "screenshots/1.4.1/31-help.jpg",
+      "title": "31-help.jpg",
       "sha256": "398f72316b02a9ef926dc8805923f9344209fd73a88b6729c9980cc741173d0e",
       "bytes": 85356
     },
     {
       "path": "screenshots/1.4.1/32-mobile-login.jpg",
-      "title": "screenshots/1.4.1/32-mobile-login.jpg",
+      "title": "32-mobile-login.jpg",
       "sha256": "411e79eb793b8700d43e1b09a14a145b54a79bd226aa0c34c4c5a4bdd968bbc8",
       "bytes": 41038
     },
     {
       "path": "screenshots/1.4.1/33-mobile-requests.jpg",
-      "title": "screenshots/1.4.1/33-mobile-requests.jpg",
+      "title": "33-mobile-requests.jpg",
       "sha256": "9c7ef77ce31b55664d070a4041399e8fe759917afd5954c178764bdca17fbda4",
       "bytes": 37230
     },
     {
       "path": "screenshots/1.4.1/34-installer-requirements.jpg",
-      "title": "screenshots/1.4.1/34-installer-requirements.jpg",
+      "title": "34-installer-requirements.jpg",
       "sha256": "19012494f21500c0bf4a9284e4233cfc5ae3643a1c338b7f886165a687a7ca80",
       "bytes": 81722
     },
     {
+      "path": "screenshots/1.4.2/00-installer-start.jpg",
+      "title": "00-installer-start.jpg",
+      "sha256": "625586d88ca9941dc8f4bae6b6acff70333cb5139fce85fd746aae3c0e59257f",
+      "bytes": 74917
+    },
+    {
+      "path": "screenshots/1.4.2/01-installer-requirements.jpg",
+      "title": "01-installer-requirements.jpg",
+      "sha256": "db9809f4f06fb53a0f45d64f42d45d1c6ce585243f67bc2e58fc256bcd5d074f",
+      "bytes": 76296
+    },
+    {
+      "path": "screenshots/1.4.2/02-installer-database.jpg",
+      "title": "02-installer-database.jpg",
+      "sha256": "13aa141ff990411f37d92db77b2ccccadde38093d71d24c33c075e6c9360c67d",
+      "bytes": 80227
+    },
+    {
+      "path": "screenshots/1.4.2/03-installer-admin.jpg",
+      "title": "03-installer-admin.jpg",
+      "sha256": "c79cfeddee348c5a0a8dd70731474c10d727918c01b7bd915135c586d26b9c39",
+      "bytes": 77213
+    },
+    {
+      "path": "screenshots/1.4.2/04-installer-review.jpg",
+      "title": "04-installer-review.jpg",
+      "sha256": "7273c852470b1873c79f77f56c6873b7c9100ff594d34268f8ae7257e9baf3b4",
+      "bytes": 146658
+    },
+    {
+      "path": "screenshots/1.4.2/05-installer-success.jpg",
+      "title": "05-installer-success.jpg",
+      "sha256": "59281c430a0fc261ab5e9a824e104091710fc574f99de5d8584275c3afd726ec",
+      "bytes": 86740
+    },
+    {
       "path": "SECURITY.md",
       "title": "Безопасность установки",
-      "sha256": "b4c3a1718c633c79c3346b2a7b60593a2e48737a3450df54ef7cf3b07e23b4ce",
-      "bytes": 3665
+      "sha256": "6c890f803cc9e84feb70104a9bc0f19afb60e8fcaac6dbb6ee7c40e6be08769c",
+      "bytes": 3960
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
