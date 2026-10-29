@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" role="img" aria-labelledby="title desc">
+<title id="title">Пропуск.CRM · серверная часть</title><desc id="desc">Варианты веб-сервера, выполнение PHP, база, приватные файлы и фоновая задача</desc>
+<rect width="1200" height="1000" rx="22" fill="#F4F8FC"/>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#087B83"/></marker></defs>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#073365"><text x="40" y="53" font-size="32" font-weight="700">Пропуск.CRM · серверная часть</text><text x="40" y="86" font-size="17" fill="#456277">Варианты веб-сервера, выполнение PHP, база, приватные файлы и фоновая задача</text>
+<rect x="400" y="125" width="400" height="90" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="418" y="158" font-size="21" font-weight="700">Браузер</text>
+<text x="418" y="186" font-size="17" fill="#385B70">HTTPS · формы, страницы и файлы</text>
+<path d="M600 217 V238 H300 V268" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 217 V238 H900 V268" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="80" y="270" width="440" height="100" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="98" y="303" font-size="21" font-weight="700">Nginx</text>
+<text x="98" y="331" font-size="17" fill="#385B70">Маршруты, HTTPS и закрытые папки</text>
+<rect x="680" y="270" width="440" height="100" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="698" y="303" font-size="21" font-weight="700">Apache</text>
+<text x="698" y="331" font-size="17" fill="#385B70">Rewrite, .htaccess и обработчик PHP</text>
+<text x="581" y="328" font-size="20">или</text>
+<path d="M300 372 V410 H600 V447" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M900 372 V410 H600 V447" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="360" y="450" width="480" height="115" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="378" y="483" font-size="21" font-weight="700">PHP 8.3+ · приложение CRM</text>
+<text x="378" y="511" font-size="17" fill="#385B70">PHP-FPM либо обработчик PHP хостинга</text>
+<text x="378" y="534" font-size="17" fill="#385B70">Роутер, авторизация и контроллеры</text>
+<path d="M490 567 V608 H285 V652" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M710 567 V608 H905 V652" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="55" y="655" width="465" height="120" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="73" y="688" font-size="21" font-weight="700">MySQL 8.0+ · InnoDB</text>
+<text x="73" y="716" font-size="17" fill="#385B70">Компании, роли, заявки и пропуска</text>
+<text x="73" y="739" font-size="17" fill="#385B70">Транзакции, история и события КПП</text>
+<rect x="680" y="655" width="465" height="120" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="698" y="688" font-size="21" font-weight="700">Приватное хранилище</text>
+<text x="698" y="716" font-size="17" fill="#385B70">Вложения, конфигурация и сессии</text>
+<text x="698" y="739" font-size="17" fill="#385B70">Внешняя либо проверенная папка сайта</text>
+<rect x="360" y="840" width="480" height="110" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="378" y="873" font-size="21" font-weight="700">Расписание хостинга</text>
+<text x="378" y="901" font-size="17" fill="#385B70">bin/housekeeping.php · каждый час</text>
+<text x="378" y="924" font-size="17" fill="#385B70">Истечение, напоминания и очистка файлов</text>
+<path d="M430 840 V810 H285 V779" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M770 840 V810 H905 V779" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="40" y="981" font-size="16">Поставляемый пример расписания настраивает владелец установки. Секреты не хранятся в репозитории.</text>
+</g></svg>

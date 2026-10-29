@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-labelledby="title desc">
+<title id="title">Пропуск.CRM · архитектура платформы</title><desc id="desc">Роли → рабочие места → правила визита → данные компании</desc>
+<rect width="1200" height="730" rx="22" fill="#F4F8FC"/>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#087B83"/></marker></defs>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#073365"><text x="40" y="53" font-size="32" font-weight="700">Пропуск.CRM · архитектура платформы</text><text x="40" y="86" font-size="17" fill="#456277">Роли → рабочие места → правила визита → данные компании</text>
+<rect x="30" y="130" width="175" height="110" rx="14" fill="#E6F4F3" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="48" y="163" font-size="17" font-weight="700">Платформа</text>
+<text x="48" y="191" font-size="17" fill="#385B70">Компании и</text>
+<text x="48" y="214" font-size="17" fill="#385B70">пользователи</text>
+<rect x="223" y="130" width="175" height="110" rx="14" fill="#E6F4F3" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="241" y="163" font-size="17" font-weight="700">Компания</text>
+<text x="241" y="191" font-size="17" fill="#385B70">Площадки и</text>
+<text x="241" y="214" font-size="17" fill="#385B70">сотрудники</text>
+<rect x="416" y="130" width="175" height="110" rx="14" fill="#E6F4F3" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="434" y="163" font-size="17" font-weight="700">Инициатор</text>
+<text x="434" y="191" font-size="17" fill="#385B70">Заявка и документы</text>
+<rect x="609" y="130" width="175" height="110" rx="14" fill="#E6F4F3" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="627" y="163" font-size="17" font-weight="700">Согласующий</text>
+<text x="627" y="191" font-size="17" fill="#385B70">Решение по визиту</text>
+<rect x="802" y="130" width="175" height="110" rx="14" fill="#E6F4F3" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="820" y="163" font-size="17" font-weight="700">Охранник</text>
+<text x="820" y="191" font-size="17" fill="#385B70">Назначенный КПП</text>
+<rect x="995" y="130" width="175" height="110" rx="14" fill="#E6F4F3" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="1013" y="163" font-size="17" font-weight="700">Старший охраны</text>
+<text x="1013" y="191" font-size="17" fill="#385B70">Контроль проходов</text>
+<path d="M600 244 V285" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="225" y="290" width="750" height="100" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="243" y="323" font-size="21" font-weight="700">Браузер и кабинеты CRM</text>
+<text x="243" y="351" font-size="17" fill="#385B70">Формы, карточки, таблицы, фильтры, уведомления и выгрузки</text>
+<path d="M600 392 V417 H215 V448" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 392 V417 H600 V448" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M600 392 V417 H985 V448" fill="none" stroke="#087B83" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="35" y="450" width="360" height="125" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="53" y="483" font-size="21" font-weight="700">Деловые операции</text>
+<text x="53" y="511" font-size="17" fill="#385B70">Заявка → согласование → пропуск</text>
+<text x="53" y="534" font-size="17" fill="#385B70">Индивидуальный и групповой проход</text>
+<rect x="420" y="450" width="360" height="125" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="438" y="483" font-size="21" font-weight="700">Проверка доступа</text>
+<text x="438" y="511" font-size="17" fill="#385B70">Сессия, роль, компания и КПП</text>
+<text x="438" y="534" font-size="17" fill="#385B70">Права на просмотр и изменение</text>
+<rect x="805" y="450" width="360" height="125" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<text x="823" y="483" font-size="21" font-weight="700">Хранение и история</text>
+<text x="823" y="511" font-size="17" fill="#385B70">MySQL, закрытые вложения</text>
+<text x="823" y="534" font-size="17" fill="#385B70">Решения, события и аудит</text>
+<text x="40" y="633" font-size="20" font-weight="600">Одна установка обслуживает несколько независимых компаний.</text>
+<text x="40" y="668" font-size="18">Публичная демонстрация использует отдельные вымышленные данные и допускает только просмотр.</text>
+</g></svg>

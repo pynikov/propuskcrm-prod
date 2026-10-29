@@ -1,0 +1,15 @@
+{
+  "developer_url": "https://wdsr.ru/",
+  "inn": "5043091883",
+  "kpp": "504301001",
+  "ogrn": "1255000092995",
+  "owner": "Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»",
+  "protected_files": {
+    "LICENSE": "58e7287c722adbfc48486fab2b11f8a3780bce686384437f61228e0ce5ba168b",
+    "NOTICE": "288a35878dff89489003ccd8c35c9b341c65a8c42a7a24efa2e9382f3f773a47",
+    "core/Attribution.php": "6038997a687fd0df0f9a0319a757c259892831f7cd69285db4d39ea226824288",
+    "index.php": "a04c9b07f5ea143a8dd1b4ea5e4a6b05e345c539a8844d7d4abbaee3cc6a882f"
+  },
+  "schema": 1,
+  "since": 2026
+}

@@ -1,0 +1,31 @@
+; Create a dedicated OS user/group and grant it private storage access first.
+[propuskcrm]
+user = propuskcrm
+group = propuskcrm
+listen = /run/php/propuskcrm.sock
+listen.owner = propuskcrm
+listen.group = www-data
+listen.mode = 0660
+pm = dynamic
+pm.max_children = 4
+pm.start_servers = 1
+pm.min_spare_servers = 1
+pm.max_spare_servers = 2
+pm.max_requests = 1000
+clear_env = yes
+; Web installer uses its private environment via config/installed.php.
+; For a manually configured installation only:
+; env[PROPUSK_ENV_FILE] = /etc/propuskcrm/app.env
+php_admin_flag[display_errors] = off
+php_admin_flag[log_errors] = on
+php_admin_flag[expose_php] = off
+php_admin_flag[session.use_strict_mode] = on
+; Keep the hosting system's writable session/upload temp paths for the wizard.
+; The application selects its private session/error paths after installation.
+; Operators may explicitly set these to already existing private directories:
+; php_admin_value[session.save_path] = /var/lib/propuskcrm/sessions
+; php_admin_value[upload_tmp_dir] = /var/lib/propuskcrm/tmp
+; php_admin_value[error_log] = /var/lib/propuskcrm/logs/php_errors.log
+php_admin_value[max_input_vars] = 10000
+php_admin_value[upload_max_filesize] = 10M
+php_admin_value[post_max_size] = 12M

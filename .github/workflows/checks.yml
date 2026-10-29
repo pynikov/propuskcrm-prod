@@ -1,0 +1,33 @@
+name: Source checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  php-and-attribution:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: PHP 8.3 requirements
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y php8.3-cli php8.3-mysql php8.3-mbstring php8.3-xml
+      - name: PHP syntax
+        run: find . -type f -name '*.php' -print0 | xargs -0 -n1 php8.3 -l
+      - name: Installer and environment unit checks
+        run: php8.3 tests/install-unit.php
+      - name: UTF-8 and database text bounds
+        run: php8.3 tests/install-text-boundaries.php
+      - name: Exception trace privacy on shared hosting
+        run: php8.3 tests/error-trace-privacy.php
+      - name: Authentication session lifetime and cookies
+        run: php8.3 tests/auth-session-policy.php
+      - name: Signed attribution and removal regression
+        run: python3 tests/attribution-regression.py --php php8.3
+      - name: JavaScript syntax
+        run: |
+          for file in assets/js/*.js; do node --check "$file"; done
