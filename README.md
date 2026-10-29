@@ -20,6 +20,7 @@
 <tr><td align="center" width="250"><a href="#history">🕘<br><strong>История</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td><td align="center" width="250"><a href="https://github.com/pynikov/propuskcrm-prod/releases/latest">📦<br><strong>Скачать версию</strong></a></td><td align="center" width="250"><a href="https://propuskcrm.wdsr.ru/login">🚀<br><strong>Открыть демо</strong></a></td></tr>
 </table>
 
+На телефоне широкие таблицы и меню можно прокручивать по горизонтали.
 
 ---
 
@@ -184,7 +185,7 @@
 
 </details>
 
-**После установки:** администратор платформы создаёт компании и их администраторов. Администратор компании добавляет площадки, КПП, справочники и сотрудников. Затем можно проверить цепочку «заявка →согласование → вход → выход» и настроить почасовую фоновую задачу из [серверного раздела](#backend).
+**После установки:** администратор платформы создаёт компании и их администраторов. Администратор компании добавляет площадки, КПП, справочники и сотрудников. Затем можно проверить цепочку «заявка → согласование → вход → выход» и настроить почасовую фоновую задачу из [серверного раздела](#backend).
 
 [Подробная инструкция и CLI-вариант](docs/INSTALL.md) · [Руководство по работе](https://propuskcrm.wdsr.ru/help.html) · [Требования безопасности](SECURITY.md).
 
@@ -610,7 +611,7 @@
 
 </details>
 
-Полный [каталог HTTP-действий](docs/ROUTES.md) содержит каждый GET-и POST-обработчик, включая вложенные формы и действия карточек.
+Полный [каталог HTTP-действий](docs/ROUTES.md) содержит каждый GET- и POST-обработчик, включая вложенные формы и действия карточек.
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
@@ -693,14 +694,14 @@
 <tr><td><code>core/Branding.php</code></td><td>Название текущей компании и контекст оформления кабинета.</td></tr>
 <tr><td><code>core/DB.php</code></td><td>Подготовленные SQL-запросы и транзакции.</td></tr>
 <tr><td><code>core/helpers.php</code></td><td>Формы, проверки, пагинация, статусы, события и уведомления.</td></tr>
-<tr><td><code>core/Installer.php /core/InstallDemo.php</code></td><td>Мастер новой установки и генератор обычных вымышленных примеров.</td></tr>
-<tr><td><code>core/Storage.php /core/attachments.php</code></td><td>Приватное хранилище, HTTP-проверка защиты, лимиты и выдача вложений.</td></tr>
+<tr><td><code>core/Installer.php / core/InstallDemo.php</code></td><td>Мастер новой установки и генератор обычных вымышленных примеров.</td></tr>
+<tr><td><code>core/Storage.php / core/attachments.php</code></td><td>Приватное хранилище, HTTP-проверка защиты, лимиты и выдача вложений.</td></tr>
 <tr><td><code>core/Demo.php</code></td><td>Отдельный публичный режим просмотра с серверным запретом изменений.</td></tr>
 <tr><td><code>core/Attribution.php</code></td><td>Локальная проверка подписанных сведений разработчика.</td></tr>
 <tr><td><code>core/error_handler.php</code></td><td>Приватная диагностика PHP и ограниченный приём клиентских ошибок.</td></tr>
 <tr><td><code>config/</code></td><td>Безопасная загрузка внешних настроек, проверки путей и окружения.</td></tr>
-<tr><td><code>modules/ /views/</code></td><td>Контроллеры и представления реализованных разделов.</td></tr>
-<tr><td><code>database/ /migrations/</code></td><td>Чистая схема новой установки и отдельные существующие миграции.</td></tr>
+<tr><td><code>modules/ / views/</code></td><td>Контроллеры и представления реализованных разделов.</td></tr>
+<tr><td><code>database/ / migrations/</code></td><td>Чистая схема новой установки и отдельные существующие миграции.</td></tr>
 </tbody>
 </table>
 
@@ -766,7 +767,7 @@
 </details>
 
 <details>
-<summary><strong>🔧 Все GET-маршруты · 31 обработчиков</strong></summary>
+<summary><strong>🔧 Все GET-маршруты · 31 обработчик</strong></summary>
 
 <table width="100%">
 <thead><tr>
@@ -995,7 +996,7 @@
 
 </details>
 
-[Все столбцы и внешние ключи](docs/DATABASE.md) · [Исходная чистая схема](database/schema.sql). Чистая установка добавляет справочник 21 разрешение и 6 системных шаблонов ролей, но данные работающих компаний в схему не включены.
+[Все столбцы и внешние ключи](docs/DATABASE.md) · [Исходная чистая схема](database/schema.sql). Чистая установка добавляет справочник из 21 разрешения и 6 системных шаблонов ролей, но данные работающих компаний в схему не включены.
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 

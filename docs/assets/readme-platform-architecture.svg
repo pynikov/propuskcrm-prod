@@ -13,7 +13,8 @@
 <text x="241" y="214" font-size="17" fill="#385B70">сотрудники</text>
 <rect x="416" y="130" width="175" height="110" rx="14" fill="#E6F4F3" stroke="#C5DAE5" stroke-width="1.5"/>
 <text x="434" y="163" font-size="17" font-weight="700">Инициатор</text>
-<text x="434" y="191" font-size="17" fill="#385B70">Заявка и документы</text>
+<text x="434" y="191" font-size="17" fill="#385B70">Заявка и</text>
+<text x="434" y="214" font-size="17" fill="#385B70">документы</text>
 <rect x="609" y="130" width="175" height="110" rx="14" fill="#E6F4F3" stroke="#C5DAE5" stroke-width="1.5"/>
 <text x="627" y="163" font-size="17" font-weight="700">Согласующий</text>
 <text x="627" y="191" font-size="17" fill="#385B70">Решение по визиту</text>
