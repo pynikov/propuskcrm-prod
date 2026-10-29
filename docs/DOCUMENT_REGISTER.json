@@ -5,9 +5,9 @@
   "documents": [
     {
       "path": "CHANGELOG.md",
-      "title": "Изменения",
-      "sha256": "94d0b669ac8f2f4458e3244c6fca1bcdaccd90c2b4ba1224ee701af16a810bcb",
-      "bytes": 7181
+      "title": "Основные изменения",
+      "sha256": "5f3032ace977eb577e812cb01d93621cfe045ec166b0123ea0380eec41524fd9",
+      "bytes": 1458
     },
     {
       "path": "docs/assets/readme-er.svg",
@@ -162,8 +162,8 @@
     {
       "path": "docs/INDEX.md",
       "title": "Документация Пропуск.CRM",
-      "sha256": "a88d34890286426d28ebb5ad4dd0700e8b8393fdb1942a6a519446e7c6c292d8",
-      "bytes": 3369
+      "sha256": "7586b6847b808445d2e05d2a3ee85bdf9f32c924d56379a38d5f5e1679a5efe0",
+      "bytes": 3370
     },
     {
       "path": "docs/INSTALL.md",
@@ -174,8 +174,8 @@
     {
       "path": "docs/RELEASE-1.4.1.md",
       "title": "Пропуск.CRM 1.4.1",
-      "sha256": "13b64b127844b38d7da6fed9d4860a39d56ead66cc95715ce0fbdef3ee7dc2ad",
-      "bytes": 3212
+      "sha256": "22cb9ec330c8c2fc7f3714ec02e0840954e3b92f4e632830195353a91b798947",
+      "bytes": 940
     },
     {
       "path": "docs/ROUTES.md",
@@ -210,8 +210,8 @@
     {
       "path": "README.md",
       "title": "Разделы",
-      "sha256": "5cac9f888009eca563f987a9e436af52ec04b349bf529ebf0db828d7e140e89f",
-      "bytes": 102618
+      "sha256": "f477da1bd4a357b6c5cd856cc5445a49541e1c62e5d942c60d53289cbd7f2d4f",
+      "bytes": 95654
     },
     {
       "path": "screenshots/1.4.1/00-login.jpg",

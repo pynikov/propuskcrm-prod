@@ -62,7 +62,7 @@ for name in docs:
   for email in ['global@demo.invalid']+[f'{role}@{company}.demo.invalid' for company in ['alpha','beta'] for role in ['company-admin','initiator','approver','guard','senior-guard']]:check('public-demo-account:'+email,email in text)
   check('public-demo-password','создаётся случайно' in text and 'случайные пароли' in text)
   check('product-and-owner-credit',all(x in text for x in ['Создание сайтов','WDSR.RU','5043091883','504301001','1255000092995']))
-  check('all-seven-history-versions',all('📦 '+v in text for v in ['1.4.1','1.4.0','1.3.0','1.2.2','1.2.1','1.2.0','1.1.0']))
+  check('history-versions-match-changelog',re.findall(r'📦 (\d+\.\d+\.\d+) —',text)==re.findall(r'^## (\d+\.\d+\.\d+) —',(ROOT/'CHANGELOG.md').read_text(encoding='utf-8'),re.M))
   check('directory-count-in-readme',f'{len(directories)} каталогов' in text)
   check('file-count-in-readme',f'{len(files)} отслеживаемых файлов' in text)
   check('no-unedited-long-copy-tokens',not re.search(r'[А-Яа-яЁё]{28,}',text))
