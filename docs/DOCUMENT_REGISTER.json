@@ -137,8 +137,8 @@
     {
       "path": "docs/ATTRIBUTION.md",
       "title": "Обязательная атрибуция и целостность сборки",
-      "sha256": "7e0e6bbd890d37f620a8ef445c33fde2290fef7ccc0f2b9372a09b38d0d2191c",
-      "bytes": 5211
+      "sha256": "daa32064a141b0da122c7b50432948d89cb06f398d52bcbb6a0664a75df14f68",
+      "bytes": 5287
     },
     {
       "path": "docs/BRANDING.md",
@@ -155,8 +155,8 @@
     {
       "path": "docs/DEMO.md",
       "title": "Публичная демонстрация",
-      "sha256": "813275d871f5c351f46f755a6a2fe485ea57c19f613a3fce20eb4c7424c8e87b",
-      "bytes": 7582
+      "sha256": "0ac57fc20eb275093cb7788c27d3614eb12bc2c40b85a18ccf2877fa391bc8b5",
+      "bytes": 7621
     },
     {
       "path": "docs/INDEX.md",
@@ -167,8 +167,8 @@
     {
       "path": "docs/INSTALL.md",
       "title": "Установка Пропуск.CRM 1.4.2",
-      "sha256": "d0532b4c5d3e75c4124dd910a5866919a0f125c76d90b78a32294d484bc5b148",
-      "bytes": 14406
+      "sha256": "f700f5bb8766480a660f01e8f80bc04a5a10dd54aa2e6deccad7dba746beb6c9",
+      "bytes": 15181
     },
     {
       "path": "docs/RELEASE-1.4.1.md",
@@ -197,8 +197,8 @@
     {
       "path": "docs/UI_MAP.md",
       "title": "Карта интерфейса Пропуск.CRM 1.4.2",
-      "sha256": "dd07fda9bb3fa92b9f69160d8b803bfdaf453cae1e6d706099aa600acc2f4d76",
-      "bytes": 21328
+      "sha256": "458eb79ffc872fe935d07fa9b1504438352519428421fa8a5196bcdfc04cab3f",
+      "bytes": 22483
     },
     {
       "path": "help.html",
@@ -467,8 +467,8 @@
     {
       "path": "SECURITY.md",
       "title": "Безопасность установки",
-      "sha256": "6c890f803cc9e84feb70104a9bc0f19afb60e8fcaac6dbb6ee7c40e6be08769c",
-      "bytes": 3960
+      "sha256": "df21bca928ec0360218c3147ee144c95d7d903d152ee98924fec929880525842",
+      "bytes": 4140
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
