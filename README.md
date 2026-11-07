@@ -902,7 +902,7 @@
 <tbody>
 <tr><td>PHP</td><td><code>8.3+</code></td><td>Серверное приложение, сессии, проверки, загрузка и выдача файлов.</td></tr>
 <tr><td>MySQL /InnoDB</td><td><code>8.0+ /utf8mb4</code></td><td>Таблицы, связи, подготовленные запросы, транзакции и блокировки.</td></tr>
-<tr><td>PDO MySQL</td><td><code>Расширение PHP</code></td><td>Подключениек MySQL, параметризованные запросы.</td></tr>
+<tr><td>PDO MySQL</td><td><code>Расширение PHP</code></td><td>Подключение к MySQL, параметризованные запросы.</td></tr>
 <tr><td>mbstring</td><td><code>Расширение PHP</code></td><td>UTF-8, ФИО и текстовые границы.</td></tr>
 <tr><td>fileinfo</td><td><code>Расширение PHP</code></td><td>Проверка MIME содержимого PDF/JPEG/PNG.</td></tr>
 <tr><td>OpenSSL /DOM</td><td><code>Расширения PHP</code></td><td>Подпись атрибуции и проверка HTML-ответа.</td></tr>
@@ -915,7 +915,7 @@
 <tr><td>Nginx</td><td><code>Пример конфигурации в deploy/</code></td><td>HTTPS, маршруты и доступ к служебным папкам.</td></tr>
 <tr><td>Apache</td><td><code>Совместимый хостинг PHP</code></td><td>Rewrite и .htaccess, в том числе проверяемое внутреннее хранилище.</td></tr>
 <tr><td>Linux</td><td><code>Серверная операционная система</code></td><td>Файловые права, PHP-FPM и расписание хостинга.</td></tr>
-<tr><td>Python3</td><td><code>Проверки исходников и документации</code></td><td>Сверкасхем, маршрутов, атрибуции и документации; для web-установки не нужен.</td></tr>
+<tr><td>Python3</td><td><code>Проверки исходников и документации</code></td><td>Сверка схем, маршрутов, атрибуции и документации; для web-установки не нужен.</td></tr>
 <tr><td>Node.js</td><td><code>Проверка JavaScript в CI</code></td><td>Синтаксис браузерных скриптов; для web-установки не нужен.</td></tr>
 <tr><td>Git /GitHub</td><td><code>Исходники и релизы</code></td><td>Версии, файлы поставки и документация.</td></tr>
 <tr><td>GitHub Actions</td><td><code>Source checks /Documentation consistency</code></td><td>Проверки опубликованного коммита.</td></tr>
