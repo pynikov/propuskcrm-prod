@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Версия 1.4.2</strong> &nbsp; · &nbsp; Веб-платформа для нескольких компаний</p>
 
-<p align="center"><a href="https://propuskcrm.wdsr.ru/login"><strong>🚀 Открыть демонстрацию</strong></a> &nbsp; · &nbsp; <a href="https://github.com/pynikov/propuskcrm-prod/releases/latest"><strong>📦 Скачать установщик</strong></a> &nbsp; · &nbsp; <a href="https://propuskcrm.wdsr.ru/help.html"><strong>📖 Руководство по CRM</strong></a></p>
+<p align="center"><a href="https://propuskcrm.wdsr.ru/"><strong>🚀 Открыть демонстрацию</strong></a> &nbsp; · &nbsp; <a href="https://github.com/pynikov/propuskcrm-prod/releases/latest"><strong>📦 Скачать установщик</strong></a> &nbsp; · &nbsp; <a href="https://propuskcrm.wdsr.ru/help.html"><strong>📖 Руководство по CRM</strong></a></p>
 
 
 <a name="sections"></a>
@@ -17,7 +17,7 @@
 <tr><td align="center" width="250"><a href="#overview">📌<br><strong>Обзор</strong></a></td><td align="center" width="250"><a href="#demo">🔑<br><strong>Демо и пароли</strong></a></td><td align="center" width="250"><a href="#installation">🛠️<br><strong>Установка</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td></tr>
 <tr><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура</strong></a></td><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>Кабинеты</strong></a></td></tr>
 <tr><td align="center" width="250"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Серверная часть</strong></a></td><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>База данных</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#history">🕘<br><strong>История</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td><td align="center" width="250"><a href="https://github.com/pynikov/propuskcrm-prod/releases/latest">📦<br><strong>Скачать версию</strong></a></td><td align="center" width="250"><a href="https://propuskcrm.wdsr.ru/login">🚀<br><strong>Открыть демо</strong></a></td></tr>
+<tr><td align="center" width="250"><a href="#history">🕘<br><strong>История</strong></a></td><td align="center" width="250"><a href="docs/INDEX.md">📚<br><strong>Документация</strong></a></td><td align="center" width="250"><a href="https://github.com/pynikov/propuskcrm-prod/releases/latest">📦<br><strong>Скачать версию</strong></a></td><td align="center" width="250"><a href="https://propuskcrm.wdsr.ru/">🚀<br><strong>Открыть демо</strong></a></td></tr>
 </table>
 
 На телефоне широкие таблицы и меню можно прокручивать по горизонтали.
@@ -82,7 +82,7 @@
 
 ## 🔑 Демонстрация и доступы
 
-Откройте [демонстрационную платформу](https://propuskcrm.wdsr.ru/login), выберите компанию и кабинет. Для ручного входа используйте таблицу ниже. Все логины и пароли в этой таблице предназначены для отдельного публичного демо.
+Откройте [демонстрационную платформу](https://propuskcrm.wdsr.ru/), выберите компанию и кабинет. Для ручного входа используйте таблицу ниже. Все логины и пароли в этой таблице предназначены для отдельного публичного демо.
 
 **Общий пароль публичных аккаунтов:** `создаётся случайно`
 
