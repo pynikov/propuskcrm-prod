@@ -29,8 +29,8 @@
     {
       "path": "docs/assets/readme-structure.svg",
       "title": "readme-structure.svg",
-      "sha256": "104b6f889f67f1afdc8af8011d59824c18e0e25c3ad590158c5d2d5aa2659d59",
-      "bytes": 6669
+      "sha256": "987518b30aec8a3f6ef340c62551f44a7bd3d51d950872dfb590a70f2695624e",
+      "bytes": 6615
     },
     {
       "path": "docs/assets/readme-technologies.svg",
@@ -215,8 +215,8 @@
     {
       "path": "README.md",
       "title": "Разделы",
-      "sha256": "df81bbc3f39dd249987ab927711199a3682dfd5b126268a94362fc4539a04106",
-      "bytes": 95552
+      "sha256": "1dfc7fadabf85fc190866ad606beca9104bb74a2e92375ef9d024466dd8159c7",
+      "bytes": 98498
     },
     {
       "path": "screenshots/1.4.1/00-login.jpg",

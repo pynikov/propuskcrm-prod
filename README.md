@@ -379,66 +379,67 @@
 
 ## 📂 Структура проекта
 
-Репозиторий Пропуск.CRM 1.4.2 содержит **196 отслеживаемых файлов** и **49 каталогов** без корня. Источник подсчёта — список файлов ветки `main`, сохранённый в [полном реестре](docs/REPOSITORY_INVENTORY.json). Рабочие данные, логи, сессии, вложения посетителей, `.env` и резервные копии в эти числа не входят.
+Репозиторий Пропуск.CRM 1.4.2 содержит **205 отслеживаемых файлов** и **50 каталогов** без корня. Источник подсчёта — список файлов ветки `main`, сохранённый в [полном реестре](docs/REPOSITORY_INVENTORY.json). Рабочие данные, логи, сессии, вложения посетителей, `.env` и резервные копии в эти числа не входят.
 
-<p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Пропуск.CRM: 196 файлов, 49 каталогов"></a></p>
+<p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Пропуск.CRM: 205 файлов, 50 каталогов"></a></p>
 
 На иллюстрации количество файлов и вложенных каталогов в поддеревьях подсчитано рекурсивно. В таблице ниже количества **прямые**: файлы и подкаталоги непосредственно в указанном каталоге. Корень учтён отдельной строкой, а не дополнительным каталогом.
 
 <details>
-<summary><strong>📂 Все 49 каталогов и корень</strong></summary>
+<summary><strong>📂 Все каталоги и корень · строк: 51</strong></summary>
 
 <table width="100%"><thead><tr><th width="600">Каталог</th><th width="200">Файлов напрямую</th><th width="200">Подкаталогов напрямую</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>16</td><td>14</td></tr>
-<tr><td><code>.github/</code></td><td>0</td><td>1</td></tr>
-<tr><td><code>.github/workflows/</code></td><td>2</td><td>0</td></tr>
-<tr><td><code>assets/</code></td><td>0</td><td>5</td></tr>
-<tr><td><code>assets/css/</code></td><td>3</td><td>0</td></tr>
-<tr><td><code>assets/icons/</code></td><td>4</td><td>0</td></tr>
-<tr><td><code>assets/images/</code></td><td>2</td><td>0</td></tr>
-<tr><td><code>assets/js/</code></td><td>6</td><td>0</td></tr>
-<tr><td><code>assets/vendor/</code></td><td>0</td><td>2</td></tr>
-<tr><td><code>assets/vendor/bootstrap/</code></td><td>4</td><td>0</td></tr>
-<tr><td><code>assets/vendor/bootstrap-icons/</code></td><td>2</td><td>1</td></tr>
-<tr><td><code>assets/vendor/bootstrap-icons/fonts/</code></td><td>2</td><td>0</td></tr>
-<tr><td><code>bin/</code></td><td>4</td><td>0</td></tr>
-<tr><td><code>config/</code></td><td>3</td><td>0</td></tr>
-<tr><td><code>core/</code></td><td>11</td><td>0</td></tr>
-<tr><td><code>database/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>deploy/</code></td><td>2</td><td>0</td></tr>
-<tr><td><code>docs/</code></td><td>14</td><td>1</td></tr>
-<tr><td><code>docs/assets/</code></td><td>5</td><td>1</td></tr>
-<tr><td><code>docs/assets/technology-logos/</code></td><td>16</td><td>0</td></tr>
-<tr><td><code>migrations/</code></td><td>2</td><td>0</td></tr>
-<tr><td><code>modules/</code></td><td>0</td><td>10</td></tr>
-<tr><td><code>modules/admin/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>modules/approvals/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>modules/auth/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>modules/errors/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>modules/files/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>modules/journals/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>modules/kpp/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>modules/notifications/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>modules/passes/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>modules/requests/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>resources/</code></td><td>3</td><td>0</td></tr>
-<tr><td><code>screenshots/</code></td><td>0</td><td>2</td></tr>
-<tr><td><code>screenshots/1.4.1/</code></td><td>35</td><td>0</td></tr>
-<tr><td><code>screenshots/1.4.2/</code></td><td>6</td><td>0</td></tr>
-<tr><td><code>tests/</code></td><td>6</td><td>0</td></tr>
-<tr><td><code>views/</code></td><td>0</td><td>12</td></tr>
-<tr><td><code>views/admin/</code></td><td>8</td><td>0</td></tr>
-<tr><td><code>views/approvals/</code></td><td>2</td><td>0</td></tr>
-<tr><td><code>views/auth/</code></td><td>2</td><td>0</td></tr>
-<tr><td><code>views/dashboard/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>views/errors/</code></td><td>3</td><td>0</td></tr>
-<tr><td><code>views/install/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>views/journals/</code></td><td>4</td><td>0</td></tr>
-<tr><td><code>views/kpp/</code></td><td>2</td><td>0</td></tr>
-<tr><td><code>views/layout/</code></td><td>4</td><td>0</td></tr>
-<tr><td><code>views/notifications/</code></td><td>1</td><td>0</td></tr>
-<tr><td><code>views/passes/</code></td><td>2</td><td>0</td></tr>
-<tr><td><code>views/requests/</code></td><td>7</td><td>0</td></tr>
+<tr><td><a href="."><code>./</code></a></td><td>16</td><td>14</td></tr>
+<tr><td><a href=".github"><code>.github/</code></a></td><td>0</td><td>1</td></tr>
+<tr><td><a href=".github/workflows"><code>.github/workflows/</code></a></td><td>2</td><td>0</td></tr>
+<tr><td><a href="assets"><code>assets/</code></a></td><td>0</td><td>5</td></tr>
+<tr><td><a href="assets/css"><code>assets/css/</code></a></td><td>3</td><td>0</td></tr>
+<tr><td><a href="assets/icons"><code>assets/icons/</code></a></td><td>4</td><td>0</td></tr>
+<tr><td><a href="assets/images"><code>assets/images/</code></a></td><td>2</td><td>0</td></tr>
+<tr><td><a href="assets/js"><code>assets/js/</code></a></td><td>6</td><td>0</td></tr>
+<tr><td><a href="assets/vendor"><code>assets/vendor/</code></a></td><td>0</td><td>2</td></tr>
+<tr><td><a href="assets/vendor/bootstrap"><code>assets/vendor/bootstrap/</code></a></td><td>4</td><td>0</td></tr>
+<tr><td><a href="assets/vendor/bootstrap-icons"><code>assets/vendor/bootstrap-icons/</code></a></td><td>2</td><td>1</td></tr>
+<tr><td><a href="assets/vendor/bootstrap-icons/fonts"><code>assets/vendor/bootstrap-icons/fonts/</code></a></td><td>2</td><td>0</td></tr>
+<tr><td><a href="bin"><code>bin/</code></a></td><td>4</td><td>0</td></tr>
+<tr><td><a href="config"><code>config/</code></a></td><td>3</td><td>0</td></tr>
+<tr><td><a href="core"><code>core/</code></a></td><td>11</td><td>0</td></tr>
+<tr><td><a href="database"><code>database/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="deploy"><code>deploy/</code></a></td><td>2</td><td>0</td></tr>
+<tr><td><a href="docs"><code>docs/</code></a></td><td>14</td><td>1</td></tr>
+<tr><td><a href="docs/assets"><code>docs/assets/</code></a></td><td>5</td><td>2</td></tr>
+<tr><td><a href="docs/assets/technology-logos"><code>docs/assets/technology-logos/</code></a></td><td>16</td><td>0</td></tr>
+<tr><td><a href="docs/assets/wdsr"><code>docs/assets/wdsr/</code></a></td><td>9</td><td>0</td></tr>
+<tr><td><a href="migrations"><code>migrations/</code></a></td><td>2</td><td>0</td></tr>
+<tr><td><a href="modules"><code>modules/</code></a></td><td>0</td><td>10</td></tr>
+<tr><td><a href="modules/admin"><code>modules/admin/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="modules/approvals"><code>modules/approvals/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="modules/auth"><code>modules/auth/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="modules/errors"><code>modules/errors/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="modules/files"><code>modules/files/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="modules/journals"><code>modules/journals/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="modules/kpp"><code>modules/kpp/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="modules/notifications"><code>modules/notifications/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="modules/passes"><code>modules/passes/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="modules/requests"><code>modules/requests/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="resources"><code>resources/</code></a></td><td>3</td><td>0</td></tr>
+<tr><td><a href="screenshots"><code>screenshots/</code></a></td><td>0</td><td>2</td></tr>
+<tr><td><a href="screenshots/1.4.1"><code>screenshots/1.4.1/</code></a></td><td>35</td><td>0</td></tr>
+<tr><td><a href="screenshots/1.4.2"><code>screenshots/1.4.2/</code></a></td><td>6</td><td>0</td></tr>
+<tr><td><a href="tests"><code>tests/</code></a></td><td>6</td><td>0</td></tr>
+<tr><td><a href="views"><code>views/</code></a></td><td>0</td><td>12</td></tr>
+<tr><td><a href="views/admin"><code>views/admin/</code></a></td><td>8</td><td>0</td></tr>
+<tr><td><a href="views/approvals"><code>views/approvals/</code></a></td><td>2</td><td>0</td></tr>
+<tr><td><a href="views/auth"><code>views/auth/</code></a></td><td>2</td><td>0</td></tr>
+<tr><td><a href="views/dashboard"><code>views/dashboard/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="views/errors"><code>views/errors/</code></a></td><td>3</td><td>0</td></tr>
+<tr><td><a href="views/install"><code>views/install/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="views/journals"><code>views/journals/</code></a></td><td>4</td><td>0</td></tr>
+<tr><td><a href="views/kpp"><code>views/kpp/</code></a></td><td>2</td><td>0</td></tr>
+<tr><td><a href="views/layout"><code>views/layout/</code></a></td><td>4</td><td>0</td></tr>
+<tr><td><a href="views/notifications"><code>views/notifications/</code></a></td><td>1</td><td>0</td></tr>
+<tr><td><a href="views/passes"><code>views/passes/</code></a></td><td>2</td><td>0</td></tr>
+<tr><td><a href="views/requests"><code>views/requests/</code></a></td><td>7</td><td>0</td></tr>
 </tbody></table>
 
 </details>
@@ -1062,12 +1063,37 @@
 
 [История основных изменений](CHANGELOG.md) · [Установка и требования к хостингу](docs/INSTALL.md)
 
-**Создание сайтов [WDSR.RU](https://wdsr.ru/).**
-
-© 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус». ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995.
-
 Программа поставляется по [WDSR Attribution License](LICENSE) с обязательным сохранением видимых сведений разработчика. Использование, изменение деловой логики и установка для разных компаний разрешены на условиях этой лицензии. [Сведения об атрибуции](docs/ATTRIBUTION.md), [безопасность](SECURITY.md) и [индекс документации](docs/INDEX.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
+
+<!-- wdsr-attribution:start -->
+
+<hr>
+
+<p align="center">
+  <strong><a href="https://wdsr.ru/">Создание сайтов WDSR.RU</a></strong><br>
+  © 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»<br>
+  <strong>ИНН</strong> 5043091883 &nbsp;·&nbsp; <strong>КПП</strong> 504301001 &nbsp;·&nbsp; <strong>ОГРН</strong> 1255000092995
+</p>
+
+<p align="center">
+  Разработчик<br>
+  <strong>Пыников Дмитрий Дмитриевич</strong> &nbsp;·&nbsp; <a href="https://t.me/pynikovdd">@pynikovdd</a>
+</p>
+
+<p align="center">
+  <a href="https://vk.com/pynikovdd"><img src="docs/assets/wdsr/vk.svg" width="112" height="32" alt="ВКонтакте — @pynikovdd"></a>
+  <a href="https://dzen.ru/pynikovdd"><img src="docs/assets/wdsr/dzen.svg" width="112" height="32" alt="Дзен — @pynikovdd"></a>
+  <a href="https://t.me/pynikovdd"><img src="docs/assets/wdsr/telegram.svg" width="112" height="32" alt="Telegram — @pynikovdd"></a>
+  <a href="https://max.ru/pynikovdd"><img src="docs/assets/wdsr/max.svg" width="112" height="32" alt="MAX — @pynikovdd"></a>
+  <a href="https://x.com/pynikovdd"><img src="docs/assets/wdsr/x.svg" width="112" height="32" alt="X — @pynikovdd"></a>
+  <a href="https://www.youtube.com/@pynikovdd"><img src="docs/assets/wdsr/youtube.svg" width="112" height="32" alt="YouTube — @pynikovdd"></a>
+  <a href="https://rutube.ru/u/pynikovdd/"><img src="docs/assets/wdsr/rutube.svg" width="112" height="32" alt="RUTUBE — @pynikovdd"></a>
+</p>
+
+<p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
+
+<!-- wdsr-attribution:end -->

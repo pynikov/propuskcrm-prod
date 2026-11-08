@@ -6,8 +6,8 @@
   "owner": "Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»",
   "protected_files": {
     "LICENSE": "58e7287c722adbfc48486fab2b11f8a3780bce686384437f61228e0ce5ba168b",
-    "NOTICE": "288a35878dff89489003ccd8c35c9b341c65a8c42a7a24efa2e9382f3f773a47",
-    "core/Attribution.php": "b4cf6d8203cf2b82868e19f14f39fbcff5a77729bdd6f8ce03ca94f4ef082049",
+    "NOTICE": "b4fd3676d98fb5472c5f5e47e8052a907c9508b2697a2d4ad8d0363167b84be3",
+    "core/Attribution.php": "400f5bbc1e1a9750941872ea6295a403375768fb1906c7595fc3930b66dc5f31",
     "index.php": "76d0b7786d75f1527aa4d4db61ed89624bb9c6b5662b78958a38aa461a7bb922"
   },
   "schema": 1,

@@ -1,7 +1,7 @@
 <?php
 /** Локальная проверка целостности выпуска. Запросов внешней активации нет. */
 final class Attribution {
-    private const KEY_SHA256 = '87c01ed63416e34dabf93464f8cdc5ae7060c2a901963a79c3d495b754b80580';
+    private const KEY_SHA256 = 'e79fd8a7467650756b246f4adf7b7f653c117930dd7b736207ea9b6024e39e66';
     private static ?array $metadata = null;
     public static function verify(): array {
         if (self::$metadata !== null) return self::$metadata;

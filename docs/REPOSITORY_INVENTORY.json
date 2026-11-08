@@ -2,8 +2,8 @@
   "version": "1.4.2",
   "branch": "main",
   "scope": "Все отслеживаемые файлы выпуска; рабочие данные, секреты и резервные копии исключены. Корень учтён отдельно.",
-  "files_count": 196,
-  "directories_count": 49,
+  "files_count": 205,
+  "directories_count": 50,
   "directory_counts": "Прямые количества файлов и подкаталогов.",
   "files": [
     ".env.example",
@@ -100,6 +100,15 @@
     "docs/assets/technology-logos/nodejs.svg",
     "docs/assets/technology-logos/php.svg",
     "docs/assets/technology-logos/python.svg",
+    "docs/assets/wdsr/LICENSE-CC0.txt",
+    "docs/assets/wdsr/SOURCES.json",
+    "docs/assets/wdsr/dzen.svg",
+    "docs/assets/wdsr/max.svg",
+    "docs/assets/wdsr/rutube.svg",
+    "docs/assets/wdsr/telegram.svg",
+    "docs/assets/wdsr/vk.svg",
+    "docs/assets/wdsr/x.svg",
+    "docs/assets/wdsr/youtube.svg",
     "help.html",
     "index.php",
     "install.php",
@@ -297,11 +306,16 @@
     {
       "directory": "docs/assets",
       "direct_files": 5,
-      "direct_subdirectories": 1
+      "direct_subdirectories": 2
     },
     {
       "directory": "docs/assets/technology-logos",
       "direct_files": 16,
+      "direct_subdirectories": 0
+    },
+    {
+      "directory": "docs/assets/wdsr",
+      "direct_files": 9,
       "direct_subdirectories": 0
     },
     {
