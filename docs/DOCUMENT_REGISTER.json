@@ -5,8 +5,8 @@
     {
       "path": "CHANGELOG.md",
       "title": "Основные изменения",
-      "sha256": "31f26c803a3265862a6e14264696e90234f085d1b1c1c93086fd311ac6292e66",
-      "bytes": 2605
+      "sha256": "0d82e8fa5e4416a6bc0ce3fc2cbdcc0402700b0c7f232a6e43f2cc9a1357247e",
+      "bytes": 2820
     },
     {
       "path": "docs/assets/readme-er.svg",
@@ -203,8 +203,8 @@
     {
       "path": "help.html",
       "title": "help.html",
-      "sha256": "0541adfde6fab6ae4cb2c726f0ec05e405c4229efb5fe40a94f43b83648f096e",
-      "bytes": 37460
+      "sha256": "7a40364b5c1d0027dd5fbdc6bf1e27b24a21fa2c60dac98d513c084e1afdff8b",
+      "bytes": 37354
     },
     {
       "path": "INSTALL.html",
@@ -479,8 +479,8 @@
     {
       "path": "docs/PUBLIC_ENTRY.md",
       "title": "Публичная страница PropuskCRM",
-      "sha256": "0122872449fc5941ce89e100dbd9ba3c02f4c67e95f86d56fe1facfd45bbebbf",
-      "bytes": 2218
+      "sha256": "20009e85541964305366cc0c66b3c15d1c2808986f703ee4c7eaeb7a2e7bb3a7",
+      "bytes": 2547
     }
   ]
 }
