@@ -183,7 +183,7 @@
     "views/approvals/list.php": "ffbc2de61c5f9dc895baa1a80090b8aea1f79a4dd4ef52a41213052cc57ae4b1",
     "views/approvals/view.php": "1e16b8d09ed961fedf38f984f6640746f0d7f46331ce0c5fd98a66c40fc753e1",
     "views/auth/_demo_accounts.php": "36942e2d3477682744d5928c3dd4de80c3e18bf8ff9f911f142de419dc66323e",
-    "views/auth/login.php": "980a31ad56ee6fc9c9ceb9369d579daba69409e58f5a188e1f8f36d343f84543",
+    "views/auth/login.php": "06a77b1dbe2b273340b5558eb838fea405caa10f23eba021e359f0715a66a4e5",
     "views/dashboard/index.php": "0280eb5b38d19c3411a005389f43bababfb93cd5b79eb6c290fb79e5a3078e56",
     "views/errors/403.php": "f6f80a46848922f016ff5bf8a46566eabb70543d4b4afdafd9e35aff9087c3ef",
     "views/errors/404.php": "da2db5f79dd6f8d6f57989094ac955a7907fb5dc8881e457f5569206b80e1ee6",
