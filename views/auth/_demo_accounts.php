@@ -10,8 +10,8 @@ if($publicDemoAccounts):
   $firstDemoCompany=(string)(array_key_first($demoCompanies)??'');
 ?>
 <section class="demo-accounts" aria-labelledby="demo-accounts-title">
-  <h2 id="demo-accounts-title">Выберите кабинет</h2>
-  <p>Вход в один клик. Права ролей настоящие, данные доступны только для просмотра.</p>
+  <h3 id="demo-accounts-title" class="entry-kicker">Демонстрационные роли</h3>
+
   <?php if(count($demoCompanies)>1): ?>
   <label class="field-label" for="demo-company-choice">Демо-компания</label>
   <select id="demo-company-choice" class="field-input demo-company-choice">

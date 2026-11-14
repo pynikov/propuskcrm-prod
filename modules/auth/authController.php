@@ -28,11 +28,13 @@ class AuthController {
             return;
         }
         flash('error', 'Неверный логин или пароль');
-        redirect('/login');
+        $pageTitle='Вход в систему';
+        include __DIR__.'/../../views/auth/login.php';
     }
     public function logout(): void { csrf_check(); Auth::logout(); }
     public function forbidden(): void { forbidden(); }
     public function dashboard(): void {
+        if (!Auth::check() && parse_url((string)($_SERVER['REQUEST_URI'] ?? ''), PHP_URL_PATH) === '/') { $this->login_form(); return; }
         Auth::require();
         $user      = Auth::user();
         $cid       = Auth::companyId();

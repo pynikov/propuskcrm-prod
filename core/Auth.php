@@ -2,6 +2,7 @@
 class Auth {
     private static int $retryAfter = 0;
     public static function start(): void {
+        if (PHP_SAPI !== 'cli') { header('X-Robots-Tag: noindex, nofollow, noarchive'); }
         if (session_status() === PHP_SESSION_NONE) {
             ini_set('session.use_strict_mode','1');
             ini_set('session.gc_maxlifetime',(string)SESSION_LIFETIME);
@@ -118,11 +119,11 @@ class Auth {
             $p=session_get_cookie_params();
             setcookie(session_name(),'', ['expires'=>time()-42000,'path'=>$p['path'],'domain'=>$p['domain'],'secure'=>$p['secure'],'httponly'=>$p['httponly'],'samesite'=>'Lax']);
         }
-        session_destroy();header('Location: '.APP_URL.'/login');exit;
+        session_destroy();header('Location: '.APP_URL.'/');exit;
     }
     public static function user(): ?array { return $_SESSION['user'] ?? null; }
     public static function check(): bool { return isset($_SESSION['user']); }
-    public static function require(): void { if (!self::check()) { header('Location: '.APP_URL.'/login');exit; } }
+    public static function require(): void { if (!self::check()) { header('Location: '.APP_URL.'/');exit; } }
     public static function can(string $permission): bool {
         $user=self::user();return $user && ((bool)$user['is_global_admin'] || in_array($permission,$user['permissions'] ?? [],true));
     }

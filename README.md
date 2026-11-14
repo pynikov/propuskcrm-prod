@@ -379,9 +379,9 @@
 
 ## 📂 Структура проекта
 
-Репозиторий Пропуск.CRM 1.4.2 содержит **205 отслеживаемых файлов** и **50 каталогов** без корня. Источник подсчёта — список файлов ветки `main`, сохранённый в [полном реестре](docs/REPOSITORY_INVENTORY.json). Рабочие данные, логи, сессии, вложения посетителей, `.env` и резервные копии в эти числа не входят.
+Репозиторий Пропуск.CRM 1.4.2 содержит **208 отслеживаемых файлов** и **50 каталогов** без корня. Источник подсчёта — список файлов ветки `main`, сохранённый в [полном реестре](docs/REPOSITORY_INVENTORY.json). Рабочие данные, логи, сессии, вложения посетителей, `.env` и резервные копии в эти числа не входят.
 
-<p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Пропуск.CRM: 205 файлов, 50 каталогов"></a></p>
+<p align="center"><a href="docs/assets/readme-structure.svg"><img src="docs/assets/readme-structure.svg" width="1000" alt="Структура Пропуск.CRM: 208 файлов, 50 каталогов"></a></p>
 
 На иллюстрации количество файлов и вложенных каталогов в поддеревьях подсчитано рекурсивно. В таблице ниже количества **прямые**: файлы и подкаталоги непосредственно в указанном каталоге. Корень учтён отдельной строкой, а не дополнительным каталогом.
 
@@ -389,7 +389,7 @@
 <summary><strong>📂 Все каталоги и корень · строк: 51</strong></summary>
 
 <table width="100%"><thead><tr><th width="600">Каталог</th><th width="200">Файлов напрямую</th><th width="200">Подкаталогов напрямую</th></tr></thead><tbody>
-<tr><td><a href="."><code>./</code></a></td><td>16</td><td>14</td></tr>
+<tr><td><a href="."><code>./</code></a></td><td>18</td><td>14</td></tr>
 <tr><td><a href=".github"><code>.github/</code></a></td><td>0</td><td>1</td></tr>
 <tr><td><a href=".github/workflows"><code>.github/workflows/</code></a></td><td>2</td><td>0</td></tr>
 <tr><td><a href="assets"><code>assets/</code></a></td><td>0</td><td>5</td></tr>
@@ -406,7 +406,7 @@
 <tr><td><a href="core"><code>core/</code></a></td><td>11</td><td>0</td></tr>
 <tr><td><a href="database"><code>database/</code></a></td><td>1</td><td>0</td></tr>
 <tr><td><a href="deploy"><code>deploy/</code></a></td><td>2</td><td>0</td></tr>
-<tr><td><a href="docs"><code>docs/</code></a></td><td>14</td><td>1</td></tr>
+<tr><td><a href="docs"><code>docs/</code></a></td><td>15</td><td>1</td></tr>
 <tr><td><a href="docs/assets"><code>docs/assets/</code></a></td><td>5</td><td>2</td></tr>
 <tr><td><a href="docs/assets/technology-logos"><code>docs/assets/technology-logos/</code></a></td><td>16</td><td>0</td></tr>
 <tr><td><a href="docs/assets/wdsr"><code>docs/assets/wdsr/</code></a></td><td>9</td><td>0</td></tr>
@@ -1068,6 +1068,8 @@
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
+
+[Публичный вход и индексация](docs/PUBLIC_ENTRY.md)
 
 <!-- wdsr-attribution:start -->
 

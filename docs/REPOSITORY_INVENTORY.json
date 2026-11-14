@@ -2,7 +2,7 @@
   "version": "1.4.2",
   "branch": "main",
   "scope": "Все отслеживаемые файлы выпуска; рабочие данные, секреты и резервные копии исключены. Корень учтён отдельно.",
-  "files_count": 205,
+  "files_count": 208,
   "directories_count": 50,
   "directory_counts": "Прямые количества файлов и подкаталогов.",
   "files": [
@@ -72,6 +72,7 @@
     "docs/DOCUMENT_REGISTER.json",
     "docs/INDEX.md",
     "docs/INSTALL.md",
+    "docs/PUBLIC_ENTRY.md",
     "docs/RELEASE-1.4.1.md",
     "docs/RELEASE-1.4.2.md",
     "docs/REPOSITORY_INVENTORY.json",
@@ -127,6 +128,7 @@
     "resources/attribution-public.pem",
     "resources/attribution.json",
     "resources/attribution.sig",
+    "robots.txt",
     "screenshots/1.4.1/00-login.jpg",
     "screenshots/1.4.1/01-global-dashboard.jpg",
     "screenshots/1.4.1/02-company-dashboard.jpg",
@@ -168,6 +170,7 @@
     "screenshots/1.4.2/03-installer-admin.jpg",
     "screenshots/1.4.2/04-installer-review.jpg",
     "screenshots/1.4.2/05-installer-success.jpg",
+    "sitemap.xml",
     "tests/attribution-regression.py",
     "tests/auth-session-policy.php",
     "tests/documentation-consistency.py",
@@ -215,7 +218,7 @@
   "directories": [
     {
       "directory": ".",
-      "direct_files": 16,
+      "direct_files": 18,
       "direct_subdirectories": 14
     },
     {
@@ -300,7 +303,7 @@
     },
     {
       "directory": "docs",
-      "direct_files": 14,
+      "direct_files": 15,
       "direct_subdirectories": 1
     },
     {

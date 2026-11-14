@@ -1,12 +1,12 @@
 {
   "version": "1.4.2",
-  "date": "29.10.2026",
+  "date": "14.11.2026",
   "documents": [
     {
       "path": "CHANGELOG.md",
       "title": "Основные изменения",
-      "sha256": "665715815beeccb59676ac89c2407f1f455ce6a1997b5b68b0b70b4272f388c2",
-      "bytes": 1824
+      "sha256": "31f26c803a3265862a6e14264696e90234f085d1b1c1c93086fd311ac6292e66",
+      "bytes": 2605
     },
     {
       "path": "docs/assets/readme-er.svg",
@@ -29,8 +29,8 @@
     {
       "path": "docs/assets/readme-structure.svg",
       "title": "readme-structure.svg",
-      "sha256": "987518b30aec8a3f6ef340c62551f44a7bd3d51d950872dfb590a70f2695624e",
-      "bytes": 6615
+      "sha256": "5c1a19d646bebe35e76ad6038b65072088b70891c19f817129be3af70b5f9d85",
+      "bytes": 6639
     },
     {
       "path": "docs/assets/readme-technologies.svg",
@@ -161,8 +161,8 @@
     {
       "path": "docs/INDEX.md",
       "title": "Документация Пропуск.CRM",
-      "sha256": "48235487afcfce88a1e2f6da4e446250276ea9dc58d773637ceb601e812b2c4a",
-      "bytes": 3489
+      "sha256": "87703dabe159881d87d01dfb8d67faa49f66a61323421d808cd70330f47b296c",
+      "bytes": 3591
     },
     {
       "path": "docs/INSTALL.md",
@@ -215,8 +215,8 @@
     {
       "path": "README.md",
       "title": "Разделы",
-      "sha256": "1dfc7fadabf85fc190866ad606beca9104bb74a2e92375ef9d024466dd8159c7",
-      "bytes": 98498
+      "sha256": "ef6a5e48334bcf41f3207897e8d79d5dc599f43b53226e56238529abfe556768",
+      "bytes": 98575
     },
     {
       "path": "screenshots/1.4.1/00-login.jpg",
@@ -475,6 +475,12 @@
       "title": "Сторонние компоненты",
       "sha256": "cbed15ccad7563a2916654e477c919fe78c5c6ec2c00bba35aa5d81830343f81",
       "bytes": 1477
+    },
+    {
+      "path": "docs/PUBLIC_ENTRY.md",
+      "title": "Публичная страница PropuskCRM",
+      "sha256": "0122872449fc5941ce89e100dbd9ba3c02f4c67e95f86d56fe1facfd45bbebbf",
+      "bytes": 2218
     }
   ]
 }

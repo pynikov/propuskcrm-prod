@@ -1,67 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="905" viewBox="0 0 1200 905" role="img" aria-labelledby="title desc">
-<title id="title">Пропуск.CRM · структура репозитория</title><desc id="desc">205 файлов · 50 каталогов без корня · ветка main</desc>
-<rect width="1200" height="905" rx="22" fill="#F4F8FC"/>
-<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#087B83"/></marker></defs>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#073365"><text x="40" y="53" font-size="32" font-weight="700">Пропуск.CRM · структура репозитория</text><text x="40" y="86" font-size="17" fill="#456277">205 файлов · 50 каталогов без корня · ветка main</text>
-<rect x="40" y="125" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<title id="title">Пропуск.CRM · структура репозитория</title><desc id="desc">208 файлов · 50 каталогов без корня · ветка main</desc>
+<rect width="1200" height="905" rx="22" fill="#F4F8FC" />
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#087B83" /></marker></defs>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#073365"><text x="40" y="53" font-size="32" font-weight="700">Пропуск.CRM · структура репозитория</text><text x="40" y="86" font-size="17" fill="#456277">208 файлов · 50 каталогов без корня · ветка main</text>
+<rect x="40" y="125" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="58" y="158" font-size="21" font-weight="700">.github/</text>
-<text x="58" y="186" font-size="17" fill="#385B70">Файлы в поддереве: 2</text>
+<text x="58" y="186" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="58" y="209" font-size="17" fill="#385B70">Вложенные каталоги: 1</text>
-<rect x="430" y="125" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="430" y="125" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="448" y="158" font-size="21" font-weight="700">assets/</text>
-<text x="448" y="186" font-size="17" fill="#385B70">Файлы в поддереве: 23</text>
+<text x="448" y="186" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="448" y="209" font-size="17" fill="#385B70">Вложенные каталоги: 8</text>
-<rect x="820" y="125" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="820" y="125" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="838" y="158" font-size="21" font-weight="700">bin/</text>
-<text x="838" y="186" font-size="17" fill="#385B70">Файлы в поддереве: 4</text>
+<text x="838" y="186" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="838" y="209" font-size="17" fill="#385B70">Вложенные каталоги: 0</text>
-<rect x="40" y="255" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="40" y="255" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="58" y="288" font-size="21" font-weight="700">config/</text>
-<text x="58" y="316" font-size="17" fill="#385B70">Файлы в поддереве: 3</text>
+<text x="58" y="316" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="58" y="339" font-size="17" fill="#385B70">Вложенные каталоги: 0</text>
-<rect x="430" y="255" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="430" y="255" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="448" y="288" font-size="21" font-weight="700">core/</text>
-<text x="448" y="316" font-size="17" fill="#385B70">Файлы в поддереве: 11</text>
+<text x="448" y="316" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="448" y="339" font-size="17" fill="#385B70">Вложенные каталоги: 0</text>
-<rect x="820" y="255" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="820" y="255" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="838" y="288" font-size="21" font-weight="700">database/</text>
-<text x="838" y="316" font-size="17" fill="#385B70">Файлы в поддереве: 1</text>
+<text x="838" y="316" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="838" y="339" font-size="17" fill="#385B70">Вложенные каталоги: 0</text>
-<rect x="40" y="385" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="40" y="385" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="58" y="418" font-size="21" font-weight="700">deploy/</text>
-<text x="58" y="446" font-size="17" fill="#385B70">Файлы в поддереве: 2</text>
+<text x="58" y="446" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="58" y="469" font-size="17" fill="#385B70">Вложенные каталоги: 0</text>
-<rect x="430" y="385" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="430" y="385" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="448" y="418" font-size="21" font-weight="700">docs/</text>
-<text x="448" y="446" font-size="17" fill="#385B70">Файлы в поддереве: 44</text>
+<text x="448" y="446" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="448" y="469" font-size="17" fill="#385B70">Вложенные каталоги: 3</text>
-<rect x="820" y="385" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="820" y="385" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="838" y="418" font-size="21" font-weight="700">migrations/</text>
-<text x="838" y="446" font-size="17" fill="#385B70">Файлы в поддереве: 2</text>
+<text x="838" y="446" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="838" y="469" font-size="17" fill="#385B70">Вложенные каталоги: 0</text>
-<rect x="40" y="515" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="40" y="515" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="58" y="548" font-size="21" font-weight="700">modules/</text>
-<text x="58" y="576" font-size="17" fill="#385B70">Файлы в поддереве: 10</text>
+<text x="58" y="576" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="58" y="599" font-size="17" fill="#385B70">Вложенные каталоги: 10</text>
-<rect x="430" y="515" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="430" y="515" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="448" y="548" font-size="21" font-weight="700">resources/</text>
-<text x="448" y="576" font-size="17" fill="#385B70">Файлы в поддереве: 3</text>
+<text x="448" y="576" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="448" y="599" font-size="17" fill="#385B70">Вложенные каталоги: 0</text>
-<rect x="820" y="515" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="820" y="515" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="838" y="548" font-size="21" font-weight="700">screenshots/</text>
-<text x="838" y="576" font-size="17" fill="#385B70">Файлы в поддереве: 41</text>
+<text x="838" y="576" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="838" y="599" font-size="17" fill="#385B70">Вложенные каталоги: 2</text>
-<rect x="40" y="645" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="40" y="645" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="58" y="678" font-size="21" font-weight="700">tests/</text>
-<text x="58" y="706" font-size="17" fill="#385B70">Файлы в поддереве: 6</text>
+<text x="58" y="706" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="58" y="729" font-size="17" fill="#385B70">Вложенные каталоги: 0</text>
-<rect x="430" y="645" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="430" y="645" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="448" y="678" font-size="21" font-weight="700">views/</text>
-<text x="448" y="706" font-size="17" fill="#385B70">Файлы в поддереве: 37</text>
+<text x="448" y="706" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="448" y="729" font-size="17" fill="#385B70">Вложенные каталоги: 12</text>
-<rect x="820" y="645" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5"/>
+<rect x="820" y="645" width="360" height="105" rx="14" fill="white" stroke="#C5DAE5" stroke-width="1.5" />
 <text x="838" y="678" font-size="21" font-weight="700">Файлы в корне</text>
-<text x="838" y="706" font-size="17" fill="#385B70">Файлы в поддереве: 16</text>
+<text x="838" y="706" font-size="17" fill="#385B70">Файлы в поддереве: 18</text>
 <text x="838" y="729" font-size="17" fill="#385B70">Вложенные каталоги: 0</text>
 <text x="40" y="877" font-size="17">Корень учтён отдельно в полном реестре каталогов. Рабочие данные в эти числа не включаются.</text>
 </g></svg>
