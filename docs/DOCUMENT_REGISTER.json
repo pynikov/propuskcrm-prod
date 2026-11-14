@@ -5,8 +5,8 @@
     {
       "path": "CHANGELOG.md",
       "title": "Основные изменения",
-      "sha256": "0d82e8fa5e4416a6bc0ce3fc2cbdcc0402700b0c7f232a6e43f2cc9a1357247e",
-      "bytes": 2820
+      "sha256": "a02b724b2604bbaf05e11464e127194c83a780014a92fae5f4447c6c6a186b9b",
+      "bytes": 3082
     },
     {
       "path": "docs/assets/readme-er.svg",
@@ -203,8 +203,8 @@
     {
       "path": "help.html",
       "title": "help.html",
-      "sha256": "7a40364b5c1d0027dd5fbdc6bf1e27b24a21fa2c60dac98d513c084e1afdff8b",
-      "bytes": 37354
+      "sha256": "88b4214990bc78941e39fcf6e048cc29c5665392f9efca72a00fa4c364becb1f",
+      "bytes": 52332
     },
     {
       "path": "INSTALL.html",
