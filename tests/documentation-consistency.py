@@ -65,7 +65,8 @@ for name in docs:
   check('history-versions-match-changelog',re.findall(r'📦 (\d+\.\d+\.\d+) —',text)==re.findall(r'^## (\d+\.\d+\.\d+) —',(ROOT/'CHANGELOG.md').read_text(encoding='utf-8'),re.M))
   noun='каталог' if len(directories)%10==1 and len(directories)%100!=11 else 'каталога' if len(directories)%10 in (2,3,4) and len(directories)%100 not in (12,13,14) else 'каталогов'
   check('directory-count-in-readme',f'{len(directories)} {noun}' in text)
-  check('file-count-in-readme',bool(re.search(r'\b'+str(len(files))+r' (?:отслеживаемых )?файлов\b',text)))
+  file_noun='файл' if len(files)%10==1 and len(files)%100!=11 else 'файла' if len(files)%10 in (2,3,4) and len(files)%100 not in (12,13,14) else 'файлов'
+  check('file-count-in-readme',bool(re.search(r'\b'+str(len(files))+r' (?:отслеживаем\w+ )?'+file_noun+r'\b',text)))
   check('no-unedited-long-copy-tokens',not re.search(r'[А-Яа-яЁё]{28,}',text))
 
 schema=(ROOT/'database/schema.sql').read_text(encoding='utf-8');tables=re.findall(r'CREATE TABLE\s+`?(\w+)`?',schema)
