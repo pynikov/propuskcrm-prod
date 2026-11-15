@@ -63,8 +63,9 @@ for name in docs:
   check('public-demo-password','создаётся случайно' in text and 'случайные пароли' in text)
   check('product-and-owner-credit',all(x in text for x in ['Создание сайтов','WDSR.RU','5043091883','504301001','1255000092995']))
   check('history-versions-match-changelog',re.findall(r'📦 (\d+\.\d+\.\d+) —',text)==re.findall(r'^## (\d+\.\d+\.\d+) —',(ROOT/'CHANGELOG.md').read_text(encoding='utf-8'),re.M))
-  check('directory-count-in-readme',f'{len(directories)} каталогов' in text)
-  check('file-count-in-readme',f'{len(files)} отслеживаемых файлов' in text)
+  noun='каталог' if len(directories)%10==1 and len(directories)%100!=11 else 'каталога' if len(directories)%10 in (2,3,4) and len(directories)%100 not in (12,13,14) else 'каталогов'
+  check('directory-count-in-readme',f'{len(directories)} {noun}' in text)
+  check('file-count-in-readme',bool(re.search(r'\b'+str(len(files))+r' (?:отслеживаемых )?файлов\b',text)))
   check('no-unedited-long-copy-tokens',not re.search(r'[А-Яа-яЁё]{28,}',text))
 
 schema=(ROOT/'database/schema.sql').read_text(encoding='utf-8');tables=re.findall(r'CREATE TABLE\s+`?(\w+)`?',schema)

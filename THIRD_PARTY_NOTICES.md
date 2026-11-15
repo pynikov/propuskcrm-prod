@@ -2,11 +2,37 @@
 
 Собственная лицензия PropuskCRM не заменяет лицензии следующих библиотек.
 
-| Компонент | Версия | Лицензия | Текст в поставке |
-|---|---|---|---|
-| Bootstrap CSS и JS bundle | 5.3.2 | MIT | assets/vendor/bootstrap/LICENSE |
-| Bootstrap Icons и шрифты | 1.11.3 | MIT | assets/vendor/bootstrap-icons/LICENSE |
-| Popper, включённый в Bootstrap bundle | 2.11.8 | MIT | assets/vendor/bootstrap/POPPER-LICENSE |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="190">Компонент</th>
+<th align="left" width="170">Версия</th>
+<th align="left" width="250">Лицензия</th>
+<th align="left" width="390">Текст в поставке</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bootstrap CSS и JS bundle</td>
+<td>5.3.2</td>
+<td>MIT</td>
+<td>assets/vendor/bootstrap/LICENSE</td>
+</tr>
+<tr>
+<td>Bootstrap Icons и шрифты</td>
+<td>1.11.3</td>
+<td>MIT</td>
+<td>assets/vendor/bootstrap-icons/LICENSE</td>
+</tr>
+<tr>
+<td>Popper, включённый в Bootstrap bundle</td>
+<td>2.11.8</td>
+<td>MIT</td>
+<td>assets/vendor/bootstrap/POPPER-LICENSE</td>
+</tr>
+</tbody>
+</table>
+
 
 Официальные исходники лицензий:
 

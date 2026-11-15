@@ -1,0 +1,42 @@
+{
+  "purpose": "Точно проверенные публичные контрольные суммы и идентификаторы, не данные авторизации. Новые хеши текущих файлов проверяются по байтам отдельно.",
+  "reviewed_public_values": [
+    {
+      "file": "RELEASE-MANIFEST.json",
+      "values": [
+        "13be54ff3e80c4f7b3c19302e1d43f2a6c5b082102244b6b2983fab0c6a0dcd3",
+        "1ce1c4e7a39c5d549d3867d684664e5ac96b1f78e416cb97af4223966a67aa50",
+        "5a12bc40378d9e43f0d42c7beaaab91773eaeb92beb41e6b3522c1de602c6b47",
+        "a0a50881928c04c9835f284258605a23d3345436bb72ba692b67b940c60b74db",
+        "a2e3600015c307950ea1f3ea058318b1896bb70fd6c394b8acf51650ad6c6988",
+        "aae123730789eed3bfd48b762e41e92433e1e8ae777fb2bda0a8b6bfb3a0a97b",
+        "e0fc1688d9eaf2b974cb309953c5cd3df1b6fef10a3323e7dd3629b79f6aa720",
+        "f0bd5679a79267a40144731cb9cd87efae44563dda4d54b9f55d17a2ca99e811",
+        "fd641fe248fb483d0241f2fe5cf0449f2dc61f8d141dfdefa079111f920d6b7e"
+      ]
+    },
+    {
+      "file": "core/Attribution.php",
+      "values": [
+        "87c01ed63416e34dabf93464f8cdc5ae7060c2a901963a79c3d495b754b80580",
+        "e79fd8a7467650756b246f4adf7b7f653c117930dd7b736207ea9b6024e39e66"
+      ]
+    },
+    {
+      "file": "tools/security_public_values.json",
+      "values": [
+        "13be54ff3e80c4f7b3c19302e1d43f2a6c5b082102244b6b2983fab0c6a0dcd3",
+        "1ce1c4e7a39c5d549d3867d684664e5ac96b1f78e416cb97af4223966a67aa50",
+        "5a12bc40378d9e43f0d42c7beaaab91773eaeb92beb41e6b3522c1de602c6b47",
+        "87c01ed63416e34dabf93464f8cdc5ae7060c2a901963a79c3d495b754b80580",
+        "a0a50881928c04c9835f284258605a23d3345436bb72ba692b67b940c60b74db",
+        "a2e3600015c307950ea1f3ea058318b1896bb70fd6c394b8acf51650ad6c6988",
+        "aae123730789eed3bfd48b762e41e92433e1e8ae777fb2bda0a8b6bfb3a0a97b",
+        "e0fc1688d9eaf2b974cb309953c5cd3df1b6fef10a3323e7dd3629b79f6aa720",
+        "e79fd8a7467650756b246f4adf7b7f653c117930dd7b736207ea9b6024e39e66",
+        "f0bd5679a79267a40144731cb9cd87efae44563dda4d54b9f55d17a2ca99e811",
+        "fd641fe248fb483d0241f2fe5cf0449f2dc61f8d141dfdefa079111f920d6b7e"
+      ]
+    }
+  ]
+}

@@ -8,14 +8,48 @@
 
 На странице входа выберите компанию и рабочее место. Общий пароль публичных учебных аккаунтов: `создаётся случайно`.
 
-| Роль | Альфа | Бета |
-|---|---|---|
-| Администратор платформы | `global@demo.invalid` — обе компании | Та же учётная запись |
-| Администратор компании | `company-admin@alpha.demo.invalid` | `company-admin@beta.demo.invalid` |
-| Инициатор | `initiator@alpha.demo.invalid` | `initiator@beta.demo.invalid` |
-| Согласующий | `approver@alpha.demo.invalid` | `approver@beta.demo.invalid` |
-| Охранник | `guard@alpha.demo.invalid` | `guard@beta.demo.invalid` |
-| Старший охраны | `senior-guard@alpha.demo.invalid` | `senior-guard@beta.demo.invalid` |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="250">Роль</th>
+<th align="left" width="450">Альфа</th>
+<th align="left" width="300">Бета</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Администратор платформы</td>
+<td><code>global@demo.invalid</code> — обе компании</td>
+<td>Та же учётная запись</td>
+</tr>
+<tr>
+<td>Администратор компании</td>
+<td><code>company-admin@alpha.demo.invalid</code></td>
+<td><code>company-admin@beta.demo.invalid</code></td>
+</tr>
+<tr>
+<td>Инициатор</td>
+<td><code>initiator@alpha.demo.invalid</code></td>
+<td><code>initiator@beta.demo.invalid</code></td>
+</tr>
+<tr>
+<td>Согласующий</td>
+<td><code>approver@alpha.demo.invalid</code></td>
+<td><code>approver@beta.demo.invalid</code></td>
+</tr>
+<tr>
+<td>Охранник</td>
+<td><code>guard@alpha.demo.invalid</code></td>
+<td><code>guard@beta.demo.invalid</code></td>
+</tr>
+<tr>
+<td>Старший охраны</td>
+<td><code>senior-guard@alpha.demo.invalid</code></td>
+<td><code>senior-guard@beta.demo.invalid</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Организации, сотрудники, документы и номера машин вымышлены. Дополнительные профили показывают фильтры и неактивное состояние; их случайные пароли не публикуются. Публичные логины и пароль не предназначены для рабочей системы.
 

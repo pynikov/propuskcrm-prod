@@ -2,14 +2,16 @@
   "version": "1.4.2",
   "branch": "main",
   "scope": "Все отслеживаемые файлы выпуска; рабочие данные, секреты и резервные копии исключены. Корень учтён отдельно.",
-  "files_count": 208,
-  "directories_count": 50,
+  "files_count": 219,
+  "directories_count": 51,
   "directory_counts": "Прямые количества файлов и подкаталогов.",
   "files": [
+    ".editorconfig",
     ".env.example",
     ".gitattributes",
     ".github/workflows/checks.yml",
     ".github/workflows/documentation.yml",
+    ".github/workflows/publication.yml",
     ".gitignore",
     ".htaccess",
     ".user.ini",
@@ -70,6 +72,9 @@
     "docs/DATABASE.md",
     "docs/DEMO.md",
     "docs/DOCUMENT_REGISTER.json",
+    "docs/GIT_DIRECTORIES.md",
+    "docs/GIT_FILES.md",
+    "docs/GIT_TREE.json",
     "docs/INDEX.md",
     "docs/INSTALL.md",
     "docs/PUBLIC_ENTRY.md",
@@ -177,6 +182,9 @@
     "tests/error-trace-privacy.php",
     "tests/install-text-boundaries.php",
     "tests/install-unit.php",
+    "tools/check_publication.py",
+    "tools/refresh_repository_catalog.py",
+    "tools/security_public_values.json",
     "views/admin/branches.php",
     "views/admin/buildings.php",
     "views/admin/checkpoints.php",
@@ -218,8 +226,8 @@
   "directories": [
     {
       "directory": ".",
-      "direct_files": 18,
-      "direct_subdirectories": 14
+      "direct_files": 20,
+      "direct_subdirectories": 15
     },
     {
       "directory": ".github",
@@ -228,7 +236,7 @@
     },
     {
       "directory": ".github/workflows",
-      "direct_files": 2,
+      "direct_files": 4,
       "direct_subdirectories": 0
     },
     {
@@ -303,7 +311,7 @@
     },
     {
       "directory": "docs",
-      "direct_files": 15,
+      "direct_files": 18,
       "direct_subdirectories": 1
     },
     {
@@ -404,6 +412,11 @@
     {
       "directory": "tests",
       "direct_files": 6,
+      "direct_subdirectories": 0
+    },
+    {
+      "directory": "tools",
+      "direct_files": 4,
       "direct_subdirectories": 0
     },
     {
