@@ -2,8 +2,8 @@
   "version": "1.4.2",
   "branch": "main",
   "scope": "Все отслеживаемые файлы выпуска; рабочие данные, секреты и резервные копии исключены. Корень учтён отдельно.",
-  "files_count": 219,
-  "directories_count": 51,
+  "files_count": 235,
+  "directories_count": 52,
   "directory_counts": "Прямые количества файлов и подкаталогов.",
   "files": [
     ".editorconfig",
@@ -85,6 +85,22 @@
     "docs/SCREENSHOTS.md",
     "docs/SHA256SUMS.txt",
     "docs/UI_MAP.md",
+    "docs/assets/menu/01.svg",
+    "docs/assets/menu/02.svg",
+    "docs/assets/menu/03.svg",
+    "docs/assets/menu/04.svg",
+    "docs/assets/menu/05.svg",
+    "docs/assets/menu/06.svg",
+    "docs/assets/menu/07.svg",
+    "docs/assets/menu/08.svg",
+    "docs/assets/menu/09.svg",
+    "docs/assets/menu/10.svg",
+    "docs/assets/menu/11.svg",
+    "docs/assets/menu/12.svg",
+    "docs/assets/menu/13.svg",
+    "docs/assets/menu/14.svg",
+    "docs/assets/menu/15.svg",
+    "docs/assets/menu/16.svg",
     "docs/assets/readme-er.svg",
     "docs/assets/readme-platform-architecture.svg",
     "docs/assets/readme-server-architecture.svg",
@@ -317,7 +333,12 @@
     {
       "directory": "docs/assets",
       "direct_files": 5,
-      "direct_subdirectories": 2
+      "direct_subdirectories": 3
+    },
+    {
+      "directory": "docs/assets/menu",
+      "direct_files": 16,
+      "direct_subdirectories": 0
     },
     {
       "directory": "docs/assets/technology-logos",

@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "4bda4ccd900508f4b2fd3478fa645929c5c8e17fd73ba95050c5006ee4e92a91",
+  "pathset_sha256": "31c31c6280a3fc8b1a0860cef61fca6573e6698c8714457374cbab44710d1212",
   "files": [
     ".editorconfig",
     ".env.example",
@@ -82,6 +82,22 @@
     "docs/SCREENSHOTS.md",
     "docs/SHA256SUMS.txt",
     "docs/UI_MAP.md",
+    "docs/assets/menu/01.svg",
+    "docs/assets/menu/02.svg",
+    "docs/assets/menu/03.svg",
+    "docs/assets/menu/04.svg",
+    "docs/assets/menu/05.svg",
+    "docs/assets/menu/06.svg",
+    "docs/assets/menu/07.svg",
+    "docs/assets/menu/08.svg",
+    "docs/assets/menu/09.svg",
+    "docs/assets/menu/10.svg",
+    "docs/assets/menu/11.svg",
+    "docs/assets/menu/12.svg",
+    "docs/assets/menu/13.svg",
+    "docs/assets/menu/14.svg",
+    "docs/assets/menu/15.svg",
+    "docs/assets/menu/16.svg",
     "docs/assets/readme-er.svg",
     "docs/assets/readme-platform-architecture.svg",
     "docs/assets/readme-server-architecture.svg",
@@ -220,8 +236,8 @@
     "views/requests/list.php",
     "views/requests/view.php"
   ],
-  "file_count": 219,
-  "directory_count": 51,
+  "file_count": 235,
+  "directory_count": 52,
   "directories": [
     ".github",
     ".github/workflows",
@@ -241,6 +257,7 @@
     "deploy",
     "docs",
     "docs/assets",
+    "docs/assets/menu",
     "docs/assets/technology-logos",
     "docs/assets/wdsr",
     "migrations",
@@ -369,7 +386,12 @@
     {
       "path": "docs/assets",
       "direct_files": 5,
-      "direct_subdirectories": 2
+      "direct_subdirectories": 3
+    },
+    {
+      "path": "docs/assets/menu",
+      "direct_files": 16,
+      "direct_subdirectories": 0
     },
     {
       "path": "docs/assets/technology-logos",
