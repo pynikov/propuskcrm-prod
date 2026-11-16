@@ -20,7 +20,6 @@
 <tr><td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История"></picture></a></td><td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td><td align="center" width="250"><a href="https://github.com/pynikov/propuskcrm-prod/releases/latest"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/15-mobile.svg"><img src="docs/assets/menu/15.svg" width="160" alt="📦 Скачать версию"></picture></a></td><td align="center" width="250"><a href="https://propuskcrm.wdsr.ru/"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/16-mobile.svg"><img src="docs/assets/menu/16.svg" width="160" alt="🚀 Открыть демо"></picture></a></td></tr>
 </table>
 
-На телефоне широкие таблицы и меню можно прокручивать по горизонтали.
 
 ---
 
@@ -84,7 +83,7 @@
 
 Откройте [демонстрационную платформу](https://propuskcrm.wdsr.ru/), выберите компанию и кабинет. Для ручного входа используйте таблицу ниже. Все логины и пароли в этой таблице предназначены для отдельного публичного демо.
 
-**Общий пароль публичных аккаунтов:** `создаётся случайно`
+Демонстрационные кабинеты открываются кнопкой выбора роли на странице входа. Учебный пароль создаётся при инициализации стенда и хранится в его закрытом хранилище.
 
 Публичная версия работает только для просмотра: можно изучать кабинеты, формы, карточки, журналы и разрешённые выгрузки. Сохранение, согласование, загрузка, удаление и отметки проходов запрещены сервером. Данные вымышлены; реальные документы посетителей сюда загружать не следует.
 
@@ -96,20 +95,20 @@
 <th align="left" width="140">Контур</th>
 <th align="left" width="240">Кабинет</th>
 <th align="left" width="390">Email для входа</th>
-<th align="left" width="230">Пароль</th>
+<th align="left" width="230">Вход</th>
 </tr></thead>
 <tbody>
-<tr><td>Платформа</td><td>Администратор платформы</td><td><code>global@demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Альфа</td><td>Администратор компании</td><td><code>company-admin@alpha.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Альфа</td><td>Инициатор</td><td><code>initiator@alpha.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Альфа</td><td>Согласующий</td><td><code>approver@alpha.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Альфа</td><td>Охранник</td><td><code>guard@alpha.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Альфа</td><td>Старший охраны</td><td><code>senior-guard@alpha.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Бета</td><td>Администратор компании</td><td><code>company-admin@beta.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Бета</td><td>Инициатор</td><td><code>initiator@beta.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Бета</td><td>Согласующий</td><td><code>approver@beta.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Бета</td><td>Охранник</td><td><code>guard@beta.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
-<tr><td>Бета</td><td>Старший охраны</td><td><code>senior-guard@beta.demo.invalid</code></td><td><code>создаётся случайно</code></td></tr>
+<tr><td>Платформа</td><td>Администратор платформы</td><td><code>global@demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Альфа</td><td>Администратор компании</td><td><code>company-admin@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Альфа</td><td>Инициатор</td><td><code>initiator@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Альфа</td><td>Согласующий</td><td><code>approver@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Альфа</td><td>Охранник</td><td><code>guard@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Альфа</td><td>Старший охраны</td><td><code>senior-guard@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Бета</td><td>Администратор компании</td><td><code>company-admin@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Бета</td><td>Инициатор</td><td><code>initiator@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Бета</td><td>Согласующий</td><td><code>approver@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Бета</td><td>Охранник</td><td><code>guard@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td>Бета</td><td>Старший охраны</td><td><code>senior-guard@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
 </tbody>
 </table>
 
@@ -312,6 +311,7 @@
 </details>
 
 
+
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
@@ -379,17 +379,17 @@
 
 ## 📂 Структура проекта
 
-<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 251 файл, 52 каталога">
+<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 249 файлов, 52 каталога">
 
-**251 файл · 52 каталога.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
+**249 файлов · 52 каталога.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
 
 <details>
 <summary><strong>📂 Все каталоги и корень · строк: 53</strong></summary>
 
 <table width="100%"><thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead><tbody>
-<tr><td><a href="."><code>.</code></a></td><td>20</td><td>15</td></tr>
+<tr><td><a href="."><code>.</code></a></td><td>19</td><td>15</td></tr>
 <tr><td><a href=".github"><code>.github</code></a></td><td>0</td><td>1</td></tr>
-<tr><td><a href=".github/workflows"><code>.github/workflows</code></a></td><td>4</td><td>0</td></tr>
+<tr><td><a href=".github/workflows"><code>.github/workflows</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="assets"><code>assets</code></a></td><td>0</td><td>5</td></tr>
 <tr><td><a href="assets/css"><code>assets/css</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="assets/icons"><code>assets/icons</code></a></td><td>4</td><td>0</td></tr>
@@ -425,8 +425,8 @@
 <tr><td><a href="screenshots"><code>screenshots</code></a></td><td>0</td><td>2</td></tr>
 <tr><td><a href="screenshots/1.4.1"><code>screenshots/1.4.1</code></a></td><td>35</td><td>0</td></tr>
 <tr><td><a href="screenshots/1.4.2"><code>screenshots/1.4.2</code></a></td><td>6</td><td>0</td></tr>
-<tr><td><a href="tests"><code>tests</code></a></td><td>6</td><td>0</td></tr>
-<tr><td><a href="tools"><code>tools</code></a></td><td>4</td><td>0</td></tr>
+<tr><td><a href="tests"><code>tests</code></a></td><td>7</td><td>0</td></tr>
+<tr><td><a href="tools"><code>tools</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="views"><code>views</code></a></td><td>0</td><td>12</td></tr>
 <tr><td><a href="views/admin"><code>views/admin</code></a></td><td>8</td><td>0</td></tr>
 <tr><td><a href="views/approvals"><code>views/approvals</code></a></td><td>2</td><td>0</td></tr>

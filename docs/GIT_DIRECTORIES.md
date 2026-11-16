@@ -1,13 +1,13 @@
 # Полное дерево каталогов Git
 
-Текущее дерево ветки main: 251 файл · 52 каталога. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
+Текущее дерево ветки main: 249 файлов · 52 каталога. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
 
 Прямые количества относятся только к непосредственным файлам и подкаталогам текущей строки. Полный машинный список: [GIT_TREE.json](GIT_TREE.json).
 
 <table width="100%"><thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead><tbody>
-<tr><td><a href="../."><code>.</code></a></td><td>20</td><td>15</td></tr>
+<tr><td><a href="../."><code>.</code></a></td><td>19</td><td>15</td></tr>
 <tr><td><a href="../.github"><code>.github</code></a></td><td>0</td><td>1</td></tr>
-<tr><td><a href="../.github/workflows"><code>.github/workflows</code></a></td><td>4</td><td>0</td></tr>
+<tr><td><a href="../.github/workflows"><code>.github/workflows</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="../assets"><code>assets</code></a></td><td>0</td><td>5</td></tr>
 <tr><td><a href="../assets/css"><code>assets/css</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="../assets/icons"><code>assets/icons</code></a></td><td>4</td><td>0</td></tr>
@@ -43,8 +43,8 @@
 <tr><td><a href="../screenshots"><code>screenshots</code></a></td><td>0</td><td>2</td></tr>
 <tr><td><a href="../screenshots/1.4.1"><code>screenshots/1.4.1</code></a></td><td>35</td><td>0</td></tr>
 <tr><td><a href="../screenshots/1.4.2"><code>screenshots/1.4.2</code></a></td><td>6</td><td>0</td></tr>
-<tr><td><a href="../tests"><code>tests</code></a></td><td>6</td><td>0</td></tr>
-<tr><td><a href="../tools"><code>tools</code></a></td><td>4</td><td>0</td></tr>
+<tr><td><a href="../tests"><code>tests</code></a></td><td>7</td><td>0</td></tr>
+<tr><td><a href="../tools"><code>tools</code></a></td><td>3</td><td>0</td></tr>
 <tr><td><a href="../views"><code>views</code></a></td><td>0</td><td>12</td></tr>
 <tr><td><a href="../views/admin"><code>views/admin</code></a></td><td>8</td><td>0</td></tr>
 <tr><td><a href="../views/approvals"><code>views/approvals</code></a></td><td>2</td><td>0</td></tr>

@@ -12,7 +12,7 @@ TREE_PATH='docs/REPOSITORY_TREE.md' if SPECIAL else 'docs/GIT_DIRECTORIES.md'
 OUTPUTS=[JSON_PATH,FILES_PATH,TREE_PATH]
 def plural(n,a,b,c):return str(n)+' '+(a if n%10==1 and n%100!=11 else b if n%10 in [2,3,4] and n%100 not in [12,13,14] else c)
 def table(headers,rows):
-    n=len(headers);weights={2:[420,580],3:[650,175,175]}.get(n,[1000//n]*n)
+    n=len(headers);weights={2:[330,670],3:[650,175,175]}.get(n,[1000//n]*n)
     return '<table width="100%"><thead><tr>'+''.join(f'<th align="left" width="{w}">{escape(h)}</th>' for h,w in zip(headers,weights))+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join('<td>'+v+'</td>' for v in row)+'</tr>\n' for row in rows)+'</tbody></table>\n'
 def outputs():
     raw=subprocess.check_output(['git','ls-files','-z','--cached','--others','--exclude-standard'],cwd=ROOT)
@@ -81,6 +81,15 @@ def outputs():
                 links=f'[Все файлы и назначения]({FILES_PATH}) · [Все каталоги]({TREE_PATH}) · [Машинный реестр]({JSON_PATH})'
                 body='\n'+display+'\n\n**'+fc+' · '+dc+'.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.\n\n<details>\n<summary><strong>📂 Все каталоги и корень · строк: '+str(len(rows))+'</strong></summary>\n\n'+table(['Каталог','Файлов напрямую','Подкаталогов напрямую'],[['<a href="'+quote(row['path'],safe='/._-')+'"><code>'+escape(row['path'])+'</code></a>',str(row['direct_files']),str(row['direct_subdirectories'])] for row in rows])+'\n</details>\n\n'+links+'\n\n'+returned+'\n'+tail
                 result['README.md']=readme[:found.end()]+body+readme[end:]
+    legacy = ROOT/'docs/REPOSITORY_INVENTORY.json'
+    if legacy.is_file():
+        inventory = json.loads(legacy.read_text(encoding='utf-8'))
+        if 'directory_counts' in inventory:
+            inventory['files'] = files
+            inventory['files_count'] = len(files)
+            inventory['directories_count'] = len(directories)
+            inventory['directories'] = [{'directory':row['path'], 'direct_files':row['direct_files'], 'direct_subdirectories':row['direct_subdirectories']} for row in rows]
+            result['docs/REPOSITORY_INVENTORY.json'] = json.dumps(inventory,ensure_ascii=False,indent=2)+'\n'
     return result
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--check',action='store_true');a=p.parse_args();bad=[]

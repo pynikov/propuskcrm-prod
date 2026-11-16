@@ -2,7 +2,7 @@
   "version": "1.4.2",
   "branch": "main",
   "scope": "Все отслеживаемые файлы выпуска; рабочие данные, секреты и резервные копии исключены. Корень учтён отдельно.",
-  "files_count": 251,
+  "files_count": 249,
   "directories_count": 52,
   "directory_counts": "Прямые количества файлов и подкаталогов.",
   "files": [
@@ -210,6 +210,7 @@
     "sitemap.xml",
     "tests/attribution-regression.py",
     "tests/auth-session-policy.php",
+    "tests/demo-credential.php",
     "tests/documentation-consistency.py",
     "tests/error-trace-privacy.php",
     "tests/install-text-boundaries.php",
@@ -258,7 +259,7 @@
   "directories": [
     {
       "directory": ".",
-      "direct_files": 20,
+      "direct_files": 19,
       "direct_subdirectories": 15
     },
     {
@@ -268,7 +269,7 @@
     },
     {
       "directory": ".github/workflows",
-      "direct_files": 4,
+      "direct_files": 3,
       "direct_subdirectories": 0
     },
     {
@@ -448,12 +449,12 @@
     },
     {
       "directory": "tests",
-      "direct_files": 6,
+      "direct_files": 7,
       "direct_subdirectories": 0
     },
     {
       "directory": "tools",
-      "direct_files": 4,
+      "direct_files": 3,
       "direct_subdirectories": 0
     },
     {

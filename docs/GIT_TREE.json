@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "f1d912fb59bc8411e3e8e1239a21a83248314163ff0c5fcdfa7e1b47fda0f614",
+  "pathset_sha256": "098d4e6ca4b45b97c4428df995a2bcb754a9920aa499f650b149507bd83495d9",
   "files": [
     ".editorconfig",
     ".env.example",
@@ -207,6 +207,7 @@
     "sitemap.xml",
     "tests/attribution-regression.py",
     "tests/auth-session-policy.php",
+    "tests/demo-credential.php",
     "tests/documentation-consistency.py",
     "tests/error-trace-privacy.php",
     "tests/install-text-boundaries.php",
@@ -252,7 +253,7 @@
     "views/requests/list.php",
     "views/requests/view.php"
   ],
-  "file_count": 251,
+  "file_count": 249,
   "directory_count": 52,
   "directories": [
     ".github",
@@ -311,7 +312,7 @@
   "directory_rows": [
     {
       "path": ".",
-      "direct_files": 20,
+      "direct_files": 19,
       "direct_subdirectories": 15
     },
     {
@@ -321,7 +322,7 @@
     },
     {
       "path": ".github/workflows",
-      "direct_files": 4,
+      "direct_files": 3,
       "direct_subdirectories": 0
     },
     {
@@ -501,12 +502,12 @@
     },
     {
       "path": "tests",
-      "direct_files": 6,
+      "direct_files": 7,
       "direct_subdirectories": 0
     },
     {
       "path": "tools",
-      "direct_files": 4,
+      "direct_files": 3,
       "direct_subdirectories": 0
     },
     {

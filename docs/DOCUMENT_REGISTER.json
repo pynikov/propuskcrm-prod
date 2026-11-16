@@ -29,8 +29,8 @@
     {
       "path": "docs/assets/readme-structure.svg",
       "title": "readme-structure.svg",
-      "sha256": "697053d29e4c3c2fe69d70311fea7ab04389eadac70ea25f882b7e6f16e98bb9",
-      "bytes": 6639
+      "sha256": "d6156850fa0e5551b294da09037551f1c53e5a74798341a880e4786b38c0d777",
+      "bytes": 3969
     },
     {
       "path": "docs/assets/readme-technologies.svg",
@@ -144,7 +144,7 @@
       "path": "docs/BRANDING.md",
       "title": "Оформление Пропуск.CRM",
       "sha256": "b8af1d8e3241bfd4fe271ca6f4f0516f030ea47e7e11528bcf3e07bed4cfe569",
-      "bytes": 1920
+      "bytes": 2184
     },
     {
       "path": "docs/DATABASE.md",
@@ -155,14 +155,14 @@
     {
       "path": "docs/DEMO.md",
       "title": "Публичная демонстрация",
-      "sha256": "60747d855571d6cde419cb4ec46ffe6889f3c1a5c89bfb7ecee6ceedbcfa9692",
-      "bytes": 7621
+      "sha256": "c8fcb84e9a616cfd8bda401e914a2ae64cecf50d96a4f96bd86ab9caf957a8ff",
+      "bytes": 8238
     },
     {
       "path": "docs/INDEX.md",
       "title": "Документация Пропуск.CRM",
       "sha256": "988b4f55b56034ec29e61da82312263a632c2720ac256c7dfb1b70bf881f64c1",
-      "bytes": 3591
+      "bytes": 4738
     },
     {
       "path": "docs/INSTALL.md",
@@ -191,8 +191,8 @@
     {
       "path": "docs/SCREENSHOTS.md",
       "title": "Скриншоты Пропуск.CRM",
-      "sha256": "a647c6c2f6e94579a9ab2877eb13999524a65c8cd945e51ed7fce90cc6243f73",
-      "bytes": 36116
+      "sha256": "21581fe2b7ccd69c0fc0c8d6856dca0418dd0fe38433eed63173fc291b547c99",
+      "bytes": 36117
     },
     {
       "path": "docs/UI_MAP.md",
@@ -215,8 +215,8 @@
     {
       "path": "README.md",
       "title": "Разделы",
-      "sha256": "4a84de615400044b1f3e11c590ce5ec95b9c3c3e136f415825de17f8a453d08b",
-      "bytes": 98575
+      "sha256": "295b73138dcdf8090f7845566baffb7e98fca54c4cce089bb4b87be7ebfe2cb9",
+      "bytes": 100249
     },
     {
       "path": "screenshots/1.4.1/00-login.jpg",
@@ -474,7 +474,7 @@
       "path": "THIRD_PARTY_NOTICES.md",
       "title": "Сторонние компоненты",
       "sha256": "d292de1fe9fa288538a03fc4eb857aff4b088b7cb298686e3e5160bd4e2377b2",
-      "bytes": 1477
+      "bytes": 1772
     },
     {
       "path": "docs/PUBLIC_ENTRY.md",

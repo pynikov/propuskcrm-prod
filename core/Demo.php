@@ -71,10 +71,10 @@ final class Demo {
         $roles = ['company_admin'=>'Администратор компании', 'initiator'=>'Инициатор', 'approver'=>'Согласующий',
             'guard'=>'Охранник', 'senior_guard'=>'Старший охраны'];
         $items = [['key'=>'global', 'label'=>'Глобальный администратор', 'email'=>'global@demo.invalid',
-             'role'=>'global_admin', 'company'=>'Все демонстрационные компании', 'company_key'=>null]];
+            'role'=>'global_admin', 'company'=>'Все демонстрационные компании', 'company_key'=>null]];
         foreach (['alpha'=>'ДЕМО · Альфа', 'beta'=>'ДЕМО · Бета'] as $companyKey=>$company) {
             foreach ($roles as $role=>$label) $items[] = ['key'=>$companyKey.'-'.$role, 'label'=>$label,
-                'email'=>str_replace('_', '-', $role).'@'.$companyKey.'.demo.invalid', 
+                'email'=>str_replace('_', '-', $role).'@'.$companyKey.'.demo.invalid',
                 'role'=>$role, 'company'=>$company, 'company_key'=>$companyKey];
         }
         return $items;

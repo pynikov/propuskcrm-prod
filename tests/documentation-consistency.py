@@ -60,7 +60,7 @@ for name in docs:
   check('thirteen-main-sections',len(re.findall(r'^## ',text,re.M))==13)
   check('version',"define('APP_VERSION','1.4.2')" in (ROOT/'config/config.php').read_text() and 'Версия 1.4.2' in text)
   for email in ['global@demo.invalid']+[f'{role}@{company}.demo.invalid' for company in ['alpha','beta'] for role in ['company-admin','initiator','approver','guard','senior-guard']]:check('public-demo-account:'+email,email in text)
-  check('public-demo-password','создаётся случайно' in text and 'случайные пароли' in text)
+  check('demo-role-access','Кнопка выбора роли' in text and 'случайные пароли' in text)
   check('product-and-owner-credit',all(x in text for x in ['Создание сайтов','WDSR.RU','5043091883','504301001','1255000092995']))
   check('history-versions-match-changelog',re.findall(r'📦 (\d+\.\d+\.\d+) —',text)==re.findall(r'^## (\d+\.\d+\.\d+) —',(ROOT/'CHANGELOG.md').read_text(encoding='utf-8'),re.M))
   noun='каталог' if len(directories)%10==1 and len(directories)%100!=11 else 'каталога' if len(directories)%10 in (2,3,4) and len(directories)%100 not in (12,13,14) else 'каталогов'

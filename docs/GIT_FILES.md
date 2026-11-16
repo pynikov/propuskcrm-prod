@@ -1,19 +1,17 @@
 # Полный файловый реестр Git
 
-Текущее дерево ветки main: 251 файл · 52 каталога. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
+Текущее дерево ветки main: 249 файлов · 52 каталога. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
 
-<table width="100%"><thead><tr><th align="left" width="420">Файл</th><th align="left" width="580">Назначение</th></tr></thead><tbody>
+<table width="100%"><thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead><tbody>
 <tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и правила пробелов.</td></tr>
 <tr><td><a href="../.env.example"><code>.env.example</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
 <tr><td><a href="../.github/workflows/checks.yml"><code>.github/workflows/checks.yml</code></a></td><td>Автоматизация GitHub.</td></tr>
 <tr><td><a href="../.github/workflows/documentation.yml"><code>.github/workflows/documentation.yml</code></a></td><td>Автоматизация GitHub.</td></tr>
 <tr><td><a href="../.github/workflows/publication.yml"><code>.github/workflows/publication.yml</code></a></td><td>Автоматизация GitHub.</td></tr>
-
 <tr><td><a href="../.gitignore"><code>.gitignore</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
 <tr><td><a href="../.htaccess"><code>.htaccess</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
 <tr><td><a href="../.user.ini"><code>.user.ini</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-
 <tr><td><a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a></td><td>Основные изменения.</td></tr>
 <tr><td><a href="../INSTALL.html"><code>INSTALL.html</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
 <tr><td><a href="../LICENSE"><code>LICENSE</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
@@ -209,12 +207,12 @@
 <tr><td><a href="../sitemap.xml"><code>sitemap.xml</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
 <tr><td><a href="../tests/attribution-regression.py"><code>tests/attribution-regression.py</code></a></td><td>Автоматическая проверка поведения.</td></tr>
 <tr><td><a href="../tests/auth-session-policy.php"><code>tests/auth-session-policy.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
+<tr><td><a href="../tests/demo-credential.php"><code>tests/demo-credential.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
 <tr><td><a href="../tests/documentation-consistency.py"><code>tests/documentation-consistency.py</code></a></td><td>Автоматическая проверка поведения.</td></tr>
 <tr><td><a href="../tests/error-trace-privacy.php"><code>tests/error-trace-privacy.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
 <tr><td><a href="../tests/install-text-boundaries.php"><code>tests/install-text-boundaries.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
 <tr><td><a href="../tests/install-unit.php"><code>tests/install-unit.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
 <tr><td><a href="../tools/check_publication.py"><code>tools/check_publication.py</code></a></td><td>Инструмент проверки или сопровождения.</td></tr>
-
 <tr><td><a href="../tools/refresh_repository_catalog.py"><code>tools/refresh_repository_catalog.py</code></a></td><td>Воспроизводимый пересчёт файлов и каталогов текущего Git-дерева.</td></tr>
 <tr><td><a href="../tools/security_public_values.json"><code>tools/security_public_values.json</code></a></td><td>Инструмент проверки или сопровождения.</td></tr>
 <tr><td><a href="../views/admin/branches.php"><code>views/admin/branches.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
