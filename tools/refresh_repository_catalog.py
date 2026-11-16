@@ -11,9 +11,79 @@ FILES_PATH='docs/SOURCE_CATALOG.md' if SPECIAL else 'docs/GIT_FILES.md'
 TREE_PATH='docs/REPOSITORY_TREE.md' if SPECIAL else 'docs/GIT_DIRECTORIES.md'
 OUTPUTS=[JSON_PATH,FILES_PATH,TREE_PATH]
 def plural(n,a,b,c):return str(n)+' '+(a if n%10==1 and n%100!=11 else b if n%10 in [2,3,4] and n%100 not in [12,13,14] else c)
+def align(value):
+    return "right" if value.isdecimal() else "left"
+
 def table(headers,rows):
-    n=len(headers);weights={2:[330,670],3:[650,175,175]}.get(n,[1000//n]*n)
-    return '<table width="100%"><thead><tr>'+''.join(f'<th align="left" width="{w}">{escape(h)}</th>' for h,w in zip(headers,weights))+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join('<td>'+v+'</td>' for v in row)+'</tr>\n' for row in rows)+'</tbody></table>\n'
+    n=len(headers);weights={2:[330,670],3:[250,250,500]}.get(n,[1000//n]*n)
+    return '<table width="100%"><thead><tr>'+''.join(f'<th width="{w}" align="left">{escape(h)}</th>' for h,w in zip(headers,weights))+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join(f'<td align="{align(v)}" valign="top">{v}</td>'  for v in row)+'</tr>\n' for row in rows)+'</tbody></table>\n'
+def table_grid(markup):
+    """Сохраняет пропорции справочных таблиц и позволяет переносить длинные пути."""
+    def wrap_cell(content):
+        content = content.replace('<wbr>', '')
+        def plain_words(part):
+            """Дискреционные переносы обычных русских слов; код и атрибуты сохраняются."""
+            def hyphenate(m):
+                word=m[0]
+                vowels='аеёиоуыэюяАЕЁИОУЫЭЮЯ'
+                chunks=[];start=0
+                while len(word)-start>7:
+                    points=[i for i in range(start+3,min(start+7,len(word)-2))
+                            if word[i-1] in vowels and word[i] not in vowels+'йьъЙЬЪ'
+                            and any(c in vowels for c in word[i:])]
+                    if not points:break
+                    i=points[-1];chunks.append(word[start:i]);start=i
+                return '&shy;'.join(chunks+[word[start:]])
+            return re.sub(r'[А-ЯЁа-яё]{9,}',hyphenate,part.replace('&shy;', ''))
+        def readable_link(match):
+            opening, body = match.groups()
+            label = re.sub('<[^>]+>', '', body)
+            if len(label) < 20 or '/' not in label or re.search(r'\s', label):
+                return match[0]
+            parts = label.rstrip('/').split('/')
+            if not parts[-1] or len(parts) < 2:
+                return match[0]
+            # Полный путь доступен по ссылке; в ячейке достаточно имени файла.
+            return opening + '<code>' + parts[-1] + '</code></a>'
+        content=re.sub(r'(<a\b[^>]*href="[^"]+"[^>]*>)(.*?)</a>',readable_link,content,flags=re.S)
+        def request_link(m):
+            opening, method, path = m.groups()
+            return opening+method+' · '+path.rsplit('/',1)[-1]+'</a>'
+        content=re.sub(r'(<a\b[^>]*>)(GET|POST) ([\w./-]+)</a>',request_link,content)
+        content=re.sub(r'(<a href="https://[^"]+">[^<]+</a>)<br><code>(RU|EN) · /[^<]*</code>',r'\1 · \2',content)
+        def short_file(match):
+            label=match[2]
+            if len(label)<19 or not re.fullmatch(r'[\w.-]+',label,re.ASCII) or not re.search('[-_]',label):return match[0]
+            return match[1]+re.sub(r'[_-]+',' ',label)+'</a>'
+        content=re.sub(r'(<a\b[^>]*>)(?:<code>)?([^<>]+?)(?:</code>)?</a>',short_file,content)
+        content=re.sub(r'(\b(?:decimal|numeric)\(\d+,)(?=\d+\))',r'\1 ',content,flags=re.I)
+        parts=re.split(r'(<code\b[^>]*>.*?</code>|<pre\b[^>]*>.*?</pre>|<[^>]+>)',content,flags=re.S)
+        return ''.join(part if i%2 else plain_words(part) for i,part in enumerate(parts))
+
+    def grid(match):
+        table = match.group()
+        header = re.search(r'<thead\b[^>]*>(.*?)</thead>', table, re.S)
+        if not header:
+            return table
+        weights = [int(value) for value in re.findall(r'<th\b[^>]*\bwidth="(\d+)"', header[1])]
+        widths = [str(w // 10)+'%' for w in weights] if len(weights) in (2, 3) and sum(weights) == 1000 else []
+        def row(match_row):
+            cells = list(re.finditer(r'(<td\b[^>]*>)(.*?)</td>', match_row[0], re.S))
+            if not cells:
+                return match_row[0]
+            n = iter(range(len(cells)))
+            def cell(match_cell):
+                i = next(n)
+                tag, content = match_cell.groups()
+                if len(cells) == len(widths):
+                    tag = re.sub(r'\s+width="[^"]*"', '', tag)[:-1]+' width="'+widths[i]+'">'
+                return tag+wrap_cell(content)+'</td>'
+            return re.sub(r'(<td\b[^>]*>)(.*?)</td>', cell, match_row[0], flags=re.S)
+        table=re.sub(r'<tr\b[^>]*>.*?</tr>', row, table, flags=re.S)
+        return re.sub(r'(<th\b[^>]*>)(.*?)</th>',lambda h:h[1]+h[2].replace('<wbr>', '').replace('Файлов напрямую', 'Файлы').replace('Подкаталогов напрямую', 'Подкаталоги')+'</th>',table,flags=re.S)
+    return re.sub(r'<table\b[^>]*>(?:(?!<table\b).)*?</table>', grid, markup, flags=re.S)
+
+
 def outputs():
     raw=subprocess.check_output(['git','ls-files','-z','--cached','--others','--exclude-standard'],cwd=ROOT)
     files=sorted({x.decode() for x in raw.split(b'\0') if x and (ROOT/x.decode()).is_file()}|set(OUTPUTS))
@@ -21,7 +91,7 @@ def outputs():
     previous={}
     old=ROOT/FILES_PATH
     if old.exists():
-        for p,description in re.findall(r'<tr><td>.*?<code>(.*?)</code>.*?</td><td>(.*?)</td></tr>',old.read_text('utf8'),re.S):previous[p]=description
+        for p,description in re.findall(r'<tr><td\b[^>]*><a href="\.\./([^"]+)">.*?</a></td><td\b[^>]*>(.*?)</td></tr>',old.read_text('utf8'),re.S):previous[unquote(p)]=description
     def purpose(name):
         if name in previous:return previous[name]
         exact={'.editorconfig':'Единые кодировка, окончания строк и правила пробелов.','tools/refresh_repository_catalog.py':'Воспроизводимый пересчёт файлов и каталогов текущего Git-дерева.',JSON_PATH:'Машинный реестр всех файлов Git и прямых количеств каталогов.',FILES_PATH:'Полный перечень файлов Git с назначением каждой записи.',TREE_PATH:'Полное дерево каталогов и правила подсчёта.'}
@@ -39,7 +109,7 @@ def outputs():
     identity=hashlib.sha256(('\n'.join(files)+'\n').encode()).hexdigest()
     record={'branch':'main','basis':'git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов','pathset_sha256':identity,'files':files,'file_count':len(files),'directory_count':len(directories),'directories':directories,'directory_rows':rows,'root_counted_as_directory':False}
     note=f'Текущее дерево ветки main: {plural(len(files),"файл","файла","файлов")} · {plural(len(directories),"каталог","каталога","каталогов")}. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.\n\n'
-    catalog='# Полный файловый реестр Git\n\n'+note+table(['Файл','Назначение'],[['<a href="../'+quote(name,safe='/._-')+'"><code>'+escape(name)+'</code></a>',purpose(name)] for name in files])
+    catalog='# Полный файловый реестр Git\n\n'+note+table(['Путь','Назначение'],[['<a href="../'+quote(name,safe='/._-')+'"><code>'+escape(name)+'</code></a>',purpose(name)] for name in files])
     tree='# Полное дерево каталогов Git\n\n'+note+'Прямые количества относятся только к непосредственным файлам и подкаталогам текущей строки. Полный машинный список: ['+PurePosixPath(JSON_PATH).name+']('+PurePosixPath(JSON_PATH).name+').\n\n'+table(['Каталог','Файлов напрямую','Подкаталогов напрямую'],[['<a href="../'+quote(row['path'],safe='/._-')+'"><code>'+escape(row['path'])+'</code></a>',str(row['direct_files']),str(row['direct_subdirectories'])] for row in rows])
     if ROOT.name=='zemtorgi-prod':tree+='\n## Полный перечень файлов\n\n```text\n'+'\n'.join(files)+'\n```\n'
     result={JSON_PATH:json.dumps(record,ensure_ascii=False,indent=2)+'\n',FILES_PATH:catalog,TREE_PATH:tree}
@@ -79,7 +149,9 @@ def outputs():
                 display=re.sub(r'alt="[^"]*"','alt="Структура проекта: '+fc+', '+dc+'"',display)
                 returned=next((line for line in oldblock.splitlines() if '↑ К разделам' in line),'[↑ К разделам](#разделы)')
                 links=f'[Все файлы и назначения]({FILES_PATH}) · [Все каталоги]({TREE_PATH}) · [Машинный реестр]({JSON_PATH})'
-                body='\n'+display+'\n\n**'+fc+' · '+dc+'.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.\n\n<details>\n<summary><strong>📂 Все каталоги и корень · строк: '+str(len(rows))+'</strong></summary>\n\n'+table(['Каталог','Файлов напрямую','Подкаталогов напрямую'],[['<a href="'+quote(row['path'],safe='/._-')+'"><code>'+escape(row['path'])+'</code></a>',str(row['direct_files']),str(row['direct_subdirectories'])] for row in rows])+'\n</details>\n\n'+links+'\n\n'+returned+'\n'+tail
+                intro = oldblock.strip().split('\n\n', 1)[0]
+                lead = intro+'\n\n' if intro and not intro.startswith(('<', '![')) else ''
+                body='\n'+lead+display+'\n\n**'+fc+' · '+dc+'.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.\n\n<details>\n<summary><strong>📂 Все каталоги и корень · строк: '+str(len(rows))+'</strong></summary>\n\n'+table(['Каталог','Файлов напрямую','Подкаталогов напрямую'],[['<a href="'+quote(row['path'],safe='/._-')+'"><code>'+escape(row['path'])+'</code></a>',str(row['direct_files']),str(row['direct_subdirectories'])] for row in rows])+'\n</details>\n\n'+links+'\n\n'+returned+'\n'+tail
                 result['README.md']=readme[:found.end()]+body+readme[end:]
     legacy = ROOT/'docs/REPOSITORY_INVENTORY.json'
     if legacy.is_file():
@@ -90,7 +162,7 @@ def outputs():
             inventory['directories_count'] = len(directories)
             inventory['directories'] = [{'directory':row['path'], 'direct_files':row['direct_files'], 'direct_subdirectories':row['direct_subdirectories']} for row in rows]
             result['docs/REPOSITORY_INVENTORY.json'] = json.dumps(inventory,ensure_ascii=False,indent=2)+'\n'
-    return result
+    return {path:table_grid(content) if path.endswith('.md') else content for path,content in result.items()}
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--check',action='store_true');a=p.parse_args();bad=[]
     for name,text in outputs().items():

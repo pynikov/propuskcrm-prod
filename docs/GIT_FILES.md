@@ -1,255 +1,258 @@
 # Полный файловый реестр Git
 
-Текущее дерево ветки main: 249 файлов · 52 каталога. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
+Текущее дерево ветки main: 252 файла · 52 каталога. Корень учтён отдельной строкой, не дополнительным каталогом. Полный SHA опубликованной ревизии доступен в истории файла GitHub; pathset_sha256 в JSON фиксирует точный состав путей.
 
-<table width="100%"><thead><tr><th align="left" width="330">Файл</th><th align="left" width="670">Назначение</th></tr></thead><tbody>
-<tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и правила пробелов.</td></tr>
-<tr><td><a href="../.env.example"><code>.env.example</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../.github/workflows/checks.yml"><code>.github/workflows/checks.yml</code></a></td><td>Автоматизация GitHub.</td></tr>
-<tr><td><a href="../.github/workflows/documentation.yml"><code>.github/workflows/documentation.yml</code></a></td><td>Автоматизация GitHub.</td></tr>
-<tr><td><a href="../.github/workflows/publication.yml"><code>.github/workflows/publication.yml</code></a></td><td>Автоматизация GitHub.</td></tr>
-<tr><td><a href="../.gitignore"><code>.gitignore</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../.htaccess"><code>.htaccess</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../.user.ini"><code>.user.ini</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a></td><td>Основные изменения.</td></tr>
-<tr><td><a href="../INSTALL.html"><code>INSTALL.html</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../LICENSE"><code>LICENSE</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../NOTICE"><code>NOTICE</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../README.md"><code>README.md</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../RELEASE-MANIFEST.json"><code>RELEASE-MANIFEST.json</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../SECURITY.md"><code>SECURITY.md</code></a></td><td>Безопасность установки.</td></tr>
-<tr><td><a href="../THIRD_PARTY_NOTICES.md"><code>THIRD_PARTY_NOTICES.md</code></a></td><td>Сторонние компоненты.</td></tr>
-<tr><td><a href="../assets/css/help.css"><code>assets/css/help.css</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/css/installer.css"><code>assets/css/installer.css</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/css/public-brand.css"><code>assets/css/public-brand.css</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/icons/access.svg"><code>assets/icons/access.svg</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/icons/approval.svg"><code>assets/icons/approval.svg</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/icons/lock.svg"><code>assets/icons/lock.svg</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/icons/request.svg"><code>assets/icons/request.svg</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/images/propuskcrm-identity.png"><code>assets/images/propuskcrm-identity.png</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/images/propuskcrm-mark.svg"><code>assets/images/propuskcrm-mark.svg</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/js/demo-mode.js"><code>assets/js/demo-mode.js</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/js/error-capture.js"><code>assets/js/error-capture.js</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/js/help.js"><code>assets/js/help.js</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/js/installer.js"><code>assets/js/installer.js</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/js/kpp-refresh.js"><code>assets/js/kpp-refresh.js</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/js/table-controls.js"><code>assets/js/table-controls.js</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/vendor/bootstrap-icons/LICENSE"><code>assets/vendor/bootstrap-icons/LICENSE</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css"><code>assets/vendor/bootstrap-icons/bootstrap-icons.min.css</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff"><code>assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2"><code>assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/vendor/bootstrap/LICENSE"><code>assets/vendor/bootstrap/LICENSE</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/vendor/bootstrap/POPPER-LICENSE"><code>assets/vendor/bootstrap/POPPER-LICENSE</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/vendor/bootstrap/bootstrap.bundle.min.js"><code>assets/vendor/bootstrap/bootstrap.bundle.min.js</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../assets/vendor/bootstrap/bootstrap.min.css"><code>assets/vendor/bootstrap/bootstrap.min.css</code></a></td><td>Локальный графический, шрифтовой или стилевой ресурс.</td></tr>
-<tr><td><a href="../bin/check.php"><code>bin/check.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../bin/housekeeping.php"><code>bin/housekeeping.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../bin/install.php"><code>bin/install.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../bin/seed-demo.php"><code>bin/seed-demo.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../config/checks.php"><code>config/checks.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../config/config.php"><code>config/config.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../config/env.php"><code>config/env.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/Attribution.php"><code>core/Attribution.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/Auth.php"><code>core/Auth.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/Branding.php"><code>core/Branding.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/DB.php"><code>core/DB.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/Demo.php"><code>core/Demo.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/InstallDemo.php"><code>core/InstallDemo.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/Installer.php"><code>core/Installer.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/Storage.php"><code>core/Storage.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/attachments.php"><code>core/attachments.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/error_handler.php"><code>core/error_handler.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../core/helpers.php"><code>core/helpers.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../database/schema.sql"><code>database/schema.sql</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../deploy/nginx.conf.example"><code>deploy/nginx.conf.example</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../deploy/php-fpm.conf.example"><code>deploy/php-fpm.conf.example</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../docs/ATTRIBUTION.md"><code>docs/ATTRIBUTION.md</code></a></td><td>Обязательная атрибуция и целостность сборки.</td></tr>
-<tr><td><a href="../docs/BRANDING.md"><code>docs/BRANDING.md</code></a></td><td>Оформление Пропуск.CRM.</td></tr>
-<tr><td><a href="../docs/DATABASE.md"><code>docs/DATABASE.md</code></a></td><td>База данных Пропуск.CRM 1.4.2.</td></tr>
-<tr><td><a href="../docs/DEMO.md"><code>docs/DEMO.md</code></a></td><td>Публичная демонстрация.</td></tr>
-<tr><td><a href="../docs/DOCUMENT_REGISTER.json"><code>docs/DOCUMENT_REGISTER.json</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/GIT_DIRECTORIES.md"><code>docs/GIT_DIRECTORIES.md</code></a></td><td>Полное дерево каталогов и правила подсчёта.</td></tr>
-<tr><td><a href="../docs/GIT_FILES.md"><code>docs/GIT_FILES.md</code></a></td><td>Полный перечень файлов Git с назначением каждой записи.</td></tr>
-<tr><td><a href="../docs/GIT_TREE.json"><code>docs/GIT_TREE.json</code></a></td><td>Машинный реестр всех файлов Git и прямых количеств каталогов.</td></tr>
-<tr><td><a href="../docs/INDEX.md"><code>docs/INDEX.md</code></a></td><td>Документация Пропуск.CRM.</td></tr>
-<tr><td><a href="../docs/INSTALL.md"><code>docs/INSTALL.md</code></a></td><td>Установка Пропуск.CRM 1.4.2.</td></tr>
-<tr><td><a href="../docs/PUBLIC_ENTRY.md"><code>docs/PUBLIC_ENTRY.md</code></a></td><td>Публичная страница PropuskCRM.</td></tr>
-<tr><td><a href="../docs/RELEASE-1.4.1.md"><code>docs/RELEASE-1.4.1.md</code></a></td><td>Пропуск.CRM 1.4.1.</td></tr>
-<tr><td><a href="../docs/RELEASE-1.4.2.md"><code>docs/RELEASE-1.4.2.md</code></a></td><td>Пропуск.CRM 1.4.2.</td></tr>
-<tr><td><a href="../docs/REPOSITORY_INVENTORY.json"><code>docs/REPOSITORY_INVENTORY.json</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/ROUTES.md"><code>docs/ROUTES.md</code></a></td><td>Все HTTP-маршруты Пропуск.CRM 1.4.2.</td></tr>
-<tr><td><a href="../docs/SCREENSHOTS.md"><code>docs/SCREENSHOTS.md</code></a></td><td>Скриншоты Пропуск.CRM.</td></tr>
-<tr><td><a href="../docs/SHA256SUMS.txt"><code>docs/SHA256SUMS.txt</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/UI_MAP.md"><code>docs/UI_MAP.md</code></a></td><td>Карта интерфейса Пропуск.CRM 1.4.2.</td></tr>
-<tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/03-mobile.svg"><code>docs/assets/menu/03-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/05-mobile.svg"><code>docs/assets/menu/05-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/06-mobile.svg"><code>docs/assets/menu/06-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/07-mobile.svg"><code>docs/assets/menu/07-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/08-mobile.svg"><code>docs/assets/menu/08-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/09-mobile.svg"><code>docs/assets/menu/09-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/11-mobile.svg"><code>docs/assets/menu/11-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/13-mobile.svg"><code>docs/assets/menu/13-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/13.svg"><code>docs/assets/menu/13.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/14-mobile.svg"><code>docs/assets/menu/14-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/14.svg"><code>docs/assets/menu/14.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/15-mobile.svg"><code>docs/assets/menu/15-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/15.svg"><code>docs/assets/menu/15.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/16-mobile.svg"><code>docs/assets/menu/16-mobile.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/menu/16.svg"><code>docs/assets/menu/16.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/readme-er.svg"><code>docs/assets/readme-er.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/readme-platform-architecture.svg"><code>docs/assets/readme-platform-architecture.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/readme-server-architecture.svg"><code>docs/assets/readme-server-architecture.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/readme-structure.svg"><code>docs/assets/readme-structure.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/readme-technologies.svg"><code>docs/assets/readme-technologies.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/LICENSE"><code>docs/assets/technology-logos/LICENSE</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/SOURCE.json"><code>docs/assets/technology-logos/SOURCE.json</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/apache.svg"><code>docs/assets/technology-logos/apache.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/bootstrap.svg"><code>docs/assets/technology-logos/bootstrap.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/css3.svg"><code>docs/assets/technology-logos/css3.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/git.svg"><code>docs/assets/technology-logos/git.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/github.svg"><code>docs/assets/technology-logos/github.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/githubactions.svg"><code>docs/assets/technology-logos/githubactions.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/html5.svg"><code>docs/assets/technology-logos/html5.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/javascript.svg"><code>docs/assets/technology-logos/javascript.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/linux.svg"><code>docs/assets/technology-logos/linux.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/mysql.svg"><code>docs/assets/technology-logos/mysql.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/nginx.svg"><code>docs/assets/technology-logos/nginx.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/nodejs.svg"><code>docs/assets/technology-logos/nodejs.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/php.svg"><code>docs/assets/technology-logos/php.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/technology-logos/python.svg"><code>docs/assets/technology-logos/python.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/wdsr/LICENSE-CC0.txt"><code>docs/assets/wdsr/LICENSE-CC0.txt</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/wdsr/SOURCES.json"><code>docs/assets/wdsr/SOURCES.json</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/wdsr/dzen.svg"><code>docs/assets/wdsr/dzen.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/wdsr/max.svg"><code>docs/assets/wdsr/max.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/wdsr/rutube.svg"><code>docs/assets/wdsr/rutube.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/wdsr/telegram.svg"><code>docs/assets/wdsr/telegram.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/wdsr/vk.svg"><code>docs/assets/wdsr/vk.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/wdsr/x.svg"><code>docs/assets/wdsr/x.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../docs/assets/wdsr/youtube.svg"><code>docs/assets/wdsr/youtube.svg</code></a></td><td>Документ, схема или реестр сопровождения.</td></tr>
-<tr><td><a href="../help.html"><code>help.html</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../index.php"><code>index.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../install.php"><code>install.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../migrations/002_expiry_reminders.sql"><code>migrations/002_expiry_reminders.sql</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../migrations/20261025-security.sql"><code>migrations/20261025-security.sql</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/admin/adminController.php"><code>modules/admin/adminController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/approvals/approvalsController.php"><code>modules/approvals/approvalsController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/auth/authController.php"><code>modules/auth/authController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/errors/errorsController.php"><code>modules/errors/errorsController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/files/filesController.php"><code>modules/files/filesController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/journals/journalsController.php"><code>modules/journals/journalsController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/kpp/kppController.php"><code>modules/kpp/kppController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/notifications/notificationsController.php"><code>modules/notifications/notificationsController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/passes/passesController.php"><code>modules/passes/passesController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../modules/requests/requestsController.php"><code>modules/requests/requestsController.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../resources/attribution-public.pem"><code>resources/attribution-public.pem</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../resources/attribution.json"><code>resources/attribution.json</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../resources/attribution.sig"><code>resources/attribution.sig</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../robots.txt"><code>robots.txt</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/00-login.jpg"><code>screenshots/1.4.1/00-login.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/01-global-dashboard.jpg"><code>screenshots/1.4.1/01-global-dashboard.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/02-company-dashboard.jpg"><code>screenshots/1.4.1/02-company-dashboard.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/03-initiator-dashboard.jpg"><code>screenshots/1.4.1/03-initiator-dashboard.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/04-approver-dashboard.jpg"><code>screenshots/1.4.1/04-approver-dashboard.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/05-guard-kpp.jpg"><code>screenshots/1.4.1/05-guard-kpp.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/06-senior-kpp.jpg"><code>screenshots/1.4.1/06-senior-kpp.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/07-requests-list.jpg"><code>screenshots/1.4.1/07-requests-list.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/08-request-card.jpg"><code>screenshots/1.4.1/08-request-card.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/09-create-request.jpg"><code>screenshots/1.4.1/09-create-request.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/10-edit-request.jpg"><code>screenshots/1.4.1/10-edit-request.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/11-approvals-list.jpg"><code>screenshots/1.4.1/11-approvals-list.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/12-approval-card.jpg"><code>screenshots/1.4.1/12-approval-card.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/13-passes-list.jpg"><code>screenshots/1.4.1/13-passes-list.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/14-pass-card.jpg"><code>screenshots/1.4.1/14-pass-card.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/15-kpp-pass-card.jpg"><code>screenshots/1.4.1/15-kpp-pass-card.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/16-journal-requests.jpg"><code>screenshots/1.4.1/16-journal-requests.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/17-journal-visits.jpg"><code>screenshots/1.4.1/17-journal-visits.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/18-journal-transport.jpg"><code>screenshots/1.4.1/18-journal-transport.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/19-journal-audit.jpg"><code>screenshots/1.4.1/19-journal-audit.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/20-notifications.jpg"><code>screenshots/1.4.1/20-notifications.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/21-users.jpg"><code>screenshots/1.4.1/21-users.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/22-user-create.jpg"><code>screenshots/1.4.1/22-user-create.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/23-user-edit.jpg"><code>screenshots/1.4.1/23-user-edit.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/24-branches.jpg"><code>screenshots/1.4.1/24-branches.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/25-checkpoints.jpg"><code>screenshots/1.4.1/25-checkpoints.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/26-buildings.jpg"><code>screenshots/1.4.1/26-buildings.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/27-purposes.jpg"><code>screenshots/1.4.1/27-purposes.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/28-roles.jpg"><code>screenshots/1.4.1/28-roles.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/29-companies.jpg"><code>screenshots/1.4.1/29-companies.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/30-errors.jpg"><code>screenshots/1.4.1/30-errors.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/31-help.jpg"><code>screenshots/1.4.1/31-help.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/32-mobile-login.jpg"><code>screenshots/1.4.1/32-mobile-login.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/33-mobile-requests.jpg"><code>screenshots/1.4.1/33-mobile-requests.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.1/34-installer-requirements.jpg"><code>screenshots/1.4.1/34-installer-requirements.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.2/00-installer-start.jpg"><code>screenshots/1.4.2/00-installer-start.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.2/01-installer-requirements.jpg"><code>screenshots/1.4.2/01-installer-requirements.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.2/02-installer-database.jpg"><code>screenshots/1.4.2/02-installer-database.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.2/03-installer-admin.jpg"><code>screenshots/1.4.2/03-installer-admin.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.2/04-installer-review.jpg"><code>screenshots/1.4.2/04-installer-review.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../screenshots/1.4.2/05-installer-success.jpg"><code>screenshots/1.4.2/05-installer-success.jpg</code></a></td><td>Снимок интерфейса или паспорт набора.</td></tr>
-<tr><td><a href="../sitemap.xml"><code>sitemap.xml</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../tests/attribution-regression.py"><code>tests/attribution-regression.py</code></a></td><td>Автоматическая проверка поведения.</td></tr>
-<tr><td><a href="../tests/auth-session-policy.php"><code>tests/auth-session-policy.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
-<tr><td><a href="../tests/demo-credential.php"><code>tests/demo-credential.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
-<tr><td><a href="../tests/documentation-consistency.py"><code>tests/documentation-consistency.py</code></a></td><td>Автоматическая проверка поведения.</td></tr>
-<tr><td><a href="../tests/error-trace-privacy.php"><code>tests/error-trace-privacy.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
-<tr><td><a href="../tests/install-text-boundaries.php"><code>tests/install-text-boundaries.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
-<tr><td><a href="../tests/install-unit.php"><code>tests/install-unit.php</code></a></td><td>Автоматическая проверка поведения.</td></tr>
-<tr><td><a href="../tools/check_publication.py"><code>tools/check_publication.py</code></a></td><td>Инструмент проверки или сопровождения.</td></tr>
-<tr><td><a href="../tools/refresh_repository_catalog.py"><code>tools/refresh_repository_catalog.py</code></a></td><td>Воспроизводимый пересчёт файлов и каталогов текущего Git-дерева.</td></tr>
-<tr><td><a href="../tools/security_public_values.json"><code>tools/security_public_values.json</code></a></td><td>Инструмент проверки или сопровождения.</td></tr>
-<tr><td><a href="../views/admin/branches.php"><code>views/admin/branches.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/admin/buildings.php"><code>views/admin/buildings.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/admin/checkpoints.php"><code>views/admin/checkpoints.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/admin/companies.php"><code>views/admin/companies.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/admin/purposes.php"><code>views/admin/purposes.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/admin/roles.php"><code>views/admin/roles.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/admin/user_form.php"><code>views/admin/user_form.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/admin/users.php"><code>views/admin/users.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/approvals/list.php"><code>views/approvals/list.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/approvals/view.php"><code>views/approvals/view.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/auth/_demo_accounts.php"><code>views/auth/_demo_accounts.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/auth/login.php"><code>views/auth/login.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/dashboard/index.php"><code>views/dashboard/index.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/errors/403.php"><code>views/errors/403.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/errors/404.php"><code>views/errors/404.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/errors/journal.php"><code>views/errors/journal.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/install/wizard.php"><code>views/install/wizard.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/journals/audit.php"><code>views/journals/audit.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/journals/requests.php"><code>views/journals/requests.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/journals/transport.php"><code>views/journals/transport.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/journals/visits.php"><code>views/journals/visits.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/kpp/index.php"><code>views/kpp/index.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/kpp/view.php"><code>views/kpp/view.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/layout/_demo_notice.php"><code>views/layout/_demo_notice.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/layout/footer.php"><code>views/layout/footer.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/layout/header.php"><code>views/layout/header.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/layout/nav.php"><code>views/layout/nav.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/notifications/index.php"><code>views/notifications/index.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/passes/list.php"><code>views/passes/list.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/passes/view.php"><code>views/passes/view.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/requests/_attachments.php"><code>views/requests/_attachments.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/requests/_host_employee_form.php"><code>views/requests/_host_employee_form.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/requests/_visitors_form.php"><code>views/requests/_visitors_form.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/requests/create.php"><code>views/requests/create.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/requests/edit.php"><code>views/requests/edit.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/requests/list.php"><code>views/requests/list.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
-<tr><td><a href="../views/requests/view.php"><code>views/requests/view.php</code></a></td><td>Исходный или конфигурационный файл поставки.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Путь</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><a href="../.editorconfig"><code>.editorconfig</code></a></td><td align="left" valign="top" width="67%">Единые кодиро&shy;вка, оконча&shy;ния строк и правила пробелов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../.env.example"><code>.env.example</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../.gitattributes"><code>.gitattributes</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../.github/workflows/checks.yml"><code>checks.yml</code></a></td><td align="left" valign="top" width="67%">Автома&shy;тизация GitHub.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../.github/workflows/documentation.yml"><code>documentation.yml</code></a></td><td align="left" valign="top" width="67%">Автома&shy;тизация GitHub.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../.github/workflows/publication.yml"><code>publication.yml</code></a></td><td align="left" valign="top" width="67%">Автома&shy;тизация GitHub.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../.gitignore"><code>.gitignore</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../.htaccess"><code>.htaccess</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../.user.ini"><code>.user.ini</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a></td><td align="left" valign="top" width="67%">Основные измене&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../INSTALL.html"><code>INSTALL.html</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../LICENSE"><code>LICENSE</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../NOTICE"><code>NOTICE</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../README.md"><code>README.md</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../RELEASE-MANIFEST.json">RELEASE MANIFEST.json</a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../SECURITY.md"><code>SECURITY.md</code></a></td><td align="left" valign="top" width="67%">Безопа&shy;сность устано&shy;вки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../THIRD_PARTY_NOTICES.md">THIRD PARTY NOTICES.md</a></td><td align="left" valign="top" width="67%">Сторо&shy;нние компо&shy;ненты.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/css/help.css"><code>assets/css/help.css</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/css/installer.css"><code>installer.css</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/css/public-brand.css"><code>public-brand.css</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/icons/access.svg"><code>access.svg</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/icons/approval.svg"><code>approval.svg</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/icons/lock.svg"><code>lock.svg</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/icons/request.svg"><code>request.svg</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/images/propuskcrm-identity.png">propuskcrm identity.png</a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/images/propuskcrm-mark.svg">propuskcrm mark.svg</a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/js/demo-mode.js"><code>demo-mode.js</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/js/error-capture.js"><code>error-capture.js</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/js/help.js"><code>assets/js/help.js</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/js/installer.js"><code>installer.js</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/js/kpp-refresh.js"><code>kpp-refresh.js</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/js/table-controls.js"><code>table-controls.js</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/vendor/bootstrap-icons/LICENSE"><code>LICENSE</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/vendor/bootstrap-icons/bootstrap-icons.min.css">bootstrap icons.min.css</a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff">bootstrap icons.woff</a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2">bootstrap icons.woff2</a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/vendor/bootstrap/LICENSE"><code>LICENSE</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/vendor/bootstrap/POPPER-LICENSE"><code>POPPER-LICENSE</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/vendor/bootstrap/bootstrap.bundle.min.js"><code>bootstrap.bundle.min.js</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../assets/vendor/bootstrap/bootstrap.min.css"><code>bootstrap.min.css</code></a></td><td align="left" valign="top" width="67%">Лока&shy;льный графи&shy;ческий, шрифто&shy;вой или стилевой ресурс.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../bin/check.php"><code>bin/check.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../bin/housekeeping.php"><code>housekeeping.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../bin/install.php"><code>bin/install.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../bin/seed-demo.php"><code>bin/seed-demo.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../config/checks.php"><code>config/checks.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../config/config.php"><code>config/config.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../config/env.php"><code>config/env.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/Attribution.php"><code>Attribution.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/Auth.php"><code>core/Auth.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/Branding.php"><code>core/Branding.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/DB.php"><code>core/DB.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/Demo.php"><code>core/Demo.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/InstallDemo.php"><code>InstallDemo.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/Installer.php"><code>core/Installer.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/Storage.php"><code>core/Storage.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/attachments.php"><code>attachments.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/error_handler.php"><code>error_handler.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../core/helpers.php"><code>core/helpers.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../database/schema.sql"><code>database/schema.sql</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../deploy/nginx.conf.example"><code>nginx.conf.example</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../deploy/php-fpm.conf.example">php fpm.conf.example</a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/ATTRIBUTION.md"><code>docs/ATTRIBUTION.md</code></a></td><td align="left" valign="top" width="67%">Обяза&shy;тельная атрибу&shy;ция и цело&shy;стность сборки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/BRANDING.md"><code>docs/BRANDING.md</code></a></td><td align="left" valign="top" width="67%">Офо&shy;рмление Пропуск.CRM.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/DATABASE.md"><code>docs/DATABASE.md</code></a></td><td align="left" valign="top" width="67%">База данных Пропуск.CRM 1.4.2.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/DEMO.md"><code>docs/DEMO.md</code></a></td><td align="left" valign="top" width="67%">Публи&shy;чная демо&shy;нстра&shy;ция.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/DOCUMENT_REGISTER.json">DOCUMENT REGISTER.json</a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/GIT_DIRECTORIES.md"><code>GIT_DIRECTORIES.md</code></a></td><td align="left" valign="top" width="67%">Полное дерево катало&shy;гов и правила подсчёта.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/GIT_FILES.md"><code>docs/GIT_FILES.md</code></a></td><td align="left" valign="top" width="67%">Полный перечень файлов Git с назна&shy;чением каждой записи.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/GIT_TREE.json"><code>docs/GIT_TREE.json</code></a></td><td align="left" valign="top" width="67%">Машинный реестр всех файлов Git и прямых коли&shy;честв катало&shy;гов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/INDEX.md"><code>docs/INDEX.md</code></a></td><td align="left" valign="top" width="67%">Докуме&shy;нтация Пропуск.CRM.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/INSTALL.md"><code>docs/INSTALL.md</code></a></td><td align="left" valign="top" width="67%">Устано&shy;вка Пропуск.CRM 1.4.2.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/PUBLIC_ENTRY.md"><code>PUBLIC_ENTRY.md</code></a></td><td align="left" valign="top" width="67%">Публи&shy;чная страница PropuskCRM.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/RELEASE-1.4.1.md"><code>RELEASE-1.4.1.md</code></a></td><td align="left" valign="top" width="67%">Пропуск.CRM 1.4.1.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/RELEASE-1.4.2.md"><code>RELEASE-1.4.2.md</code></a></td><td align="left" valign="top" width="67%">Пропуск.CRM 1.4.2.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/REPOSITORY_INVENTORY.json">REPOSITORY INVENTORY.json</a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/ROUTES.md"><code>docs/ROUTES.md</code></a></td><td align="left" valign="top" width="67%">Все HTTP-маршруты Пропуск.CRM 1.4.2.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/SCREENSHOTS.md"><code>docs/SCREENSHOTS.md</code></a></td><td align="left" valign="top" width="67%">Скри&shy;ншоты Пропуск.CRM.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/SHA256SUMS.txt"><code>docs/SHA256SUMS.txt</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/TECHNOLOGIES.md"><code>TECHNOLOGIES.md</code></a></td><td align="left" valign="top" width="67%">Техно&shy;логии и зависи&shy;мости.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/UI_MAP.md"><code>docs/UI_MAP.md</code></a></td><td align="left" valign="top" width="67%">Карта инте&shy;рфейса Пропуск.CRM 1.4.2.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/01-mobile.svg"><code>01-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/01.svg"><code>01.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/02-mobile.svg"><code>02-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/02.svg"><code>02.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/03-mobile.svg"><code>03-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/03.svg"><code>03.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/04-mobile.svg"><code>04-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/04.svg"><code>04.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/05-mobile.svg"><code>05-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/05.svg"><code>05.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/06-mobile.svg"><code>06-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/06.svg"><code>06.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/07-mobile.svg"><code>07-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/07.svg"><code>07.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/08-mobile.svg"><code>08-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/08.svg"><code>08.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/09-mobile.svg"><code>09-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/09.svg"><code>09.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/10-mobile.svg"><code>10-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/10.svg"><code>10.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/11-mobile.svg"><code>11-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/11.svg"><code>11.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/12-mobile.svg"><code>12-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/12.svg"><code>12.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/13-mobile.svg"><code>13-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/13.svg"><code>13.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/14-mobile.svg"><code>14-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/14.svg"><code>14.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/15-mobile.svg"><code>15-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/15.svg"><code>15.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/16-mobile.svg"><code>16-mobile.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/menu/16.svg"><code>16.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/readme-er.svg"><code>readme-er.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/readme-platform-architecture.svg">readme platform architecture.svg</a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/readme-server-architecture.svg">readme server architecture.svg</a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/readme-structure.svg">readme structure.svg</a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/readme-technologies.svg">readme technologies.svg</a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technologies-mobile.svg">technologies mobile.svg</a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technologies.svg"><code>technologies.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/LICENSE"><code>LICENSE</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/SOURCE.json"><code>SOURCE.json</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/apache.svg"><code>apache.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/bootstrap.svg"><code>bootstrap.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/css3.svg"><code>css3.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/git.svg"><code>git.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/github.svg"><code>github.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/githubactions.svg"><code>githubactions.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/html5.svg"><code>html5.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/javascript.svg"><code>javascript.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/linux.svg"><code>linux.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/mysql.svg"><code>mysql.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/nginx.svg"><code>nginx.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/nodejs.svg"><code>nodejs.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/php.svg"><code>php.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/technology-logos/python.svg"><code>python.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/wdsr/LICENSE-CC0.txt"><code>LICENSE-CC0.txt</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/wdsr/SOURCES.json"><code>SOURCES.json</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/wdsr/dzen.svg"><code>dzen.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/wdsr/max.svg"><code>max.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/wdsr/rutube.svg"><code>rutube.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/wdsr/telegram.svg"><code>telegram.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/wdsr/vk.svg"><code>vk.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/wdsr/x.svg"><code>x.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../docs/assets/wdsr/youtube.svg"><code>youtube.svg</code></a></td><td align="left" valign="top" width="67%">Документ, схема или реестр сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../help.html"><code>help.html</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../index.php"><code>index.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../install.php"><code>install.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../migrations/002_expiry_reminders.sql">002 expiry reminders.sql</a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../migrations/20261025-security.sql">20261025 security.sql</a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/approvals/approvalsController.php"><code>approvalsController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/auth/authController.php"><code>authController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/errors/errorsController.php"><code>errorsController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/files/filesController.php"><code>filesController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/journals/journalsController.php"><code>journalsController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/kpp/kppController.php"><code>kppController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/notifications/notificationsController.php"><code>notificationsController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/passes/passesController.php"><code>passesController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../modules/requests/requestsController.php"><code>requestsController.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../resources/attribution-public.pem">attribution public.pem</a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../resources/attribution.json"><code>attribution.json</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../resources/attribution.sig"><code>attribution.sig</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../robots.txt"><code>robots.txt</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/00-login.jpg"><code>00-login.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/01-global-dashboard.jpg">01 global dashboard.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/02-company-dashboard.jpg">02 company dashboard.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/03-initiator-dashboard.jpg">03 initiator dashboard.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/04-approver-dashboard.jpg">04 approver dashboard.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/05-guard-kpp.jpg"><code>05-guard-kpp.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/06-senior-kpp.jpg"><code>06-senior-kpp.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/07-requests-list.jpg">07 requests list.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/08-request-card.jpg">08 request card.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/09-create-request.jpg">09 create request.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/10-edit-request.jpg">10 edit request.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/11-approvals-list.jpg">11 approvals list.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/12-approval-card.jpg">12 approval card.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/13-passes-list.jpg"><code>13-passes-list.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/14-pass-card.jpg"><code>14-pass-card.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/15-kpp-pass-card.jpg">15 kpp pass card.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/16-journal-requests.jpg">16 journal requests.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/17-journal-visits.jpg">17 journal visits.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/18-journal-transport.jpg">18 journal transport.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/19-journal-audit.jpg">19 journal audit.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/20-notifications.jpg">20 notifications.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/21-users.jpg"><code>21-users.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/22-user-create.jpg"><code>22-user-create.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/23-user-edit.jpg"><code>23-user-edit.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/24-branches.jpg"><code>24-branches.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/25-checkpoints.jpg"><code>25-checkpoints.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/26-buildings.jpg"><code>26-buildings.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/27-purposes.jpg"><code>27-purposes.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/28-roles.jpg"><code>28-roles.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/29-companies.jpg"><code>29-companies.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/30-errors.jpg"><code>30-errors.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/31-help.jpg"><code>31-help.jpg</code></a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/32-mobile-login.jpg">32 mobile login.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/33-mobile-requests.jpg">33 mobile requests.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.1/34-installer-requirements.jpg">34 installer requirements.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.2/00-installer-start.jpg">00 installer start.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.2/01-installer-requirements.jpg">01 installer requirements.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.2/02-installer-database.jpg">02 installer database.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.2/03-installer-admin.jpg">03 installer admin.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.2/04-installer-review.jpg">04 installer review.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../screenshots/1.4.2/05-installer-success.jpg">05 installer success.jpg</a></td><td align="left" valign="top" width="67%">Снимок инте&shy;рфейса или паспорт набора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../sitemap.xml"><code>sitemap.xml</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tests/attribution-regression.py">attribution regression.py</a></td><td align="left" valign="top" width="67%">Автома&shy;тиче&shy;ская проверка поведе&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tests/auth-session-policy.php">auth session policy.php</a></td><td align="left" valign="top" width="67%">Автома&shy;тиче&shy;ская проверка поведе&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tests/demo-credential.php">demo credential.php</a></td><td align="left" valign="top" width="67%">Автома&shy;тиче&shy;ская проверка поведе&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tests/documentation-consistency.py">documentation consistency.py</a></td><td align="left" valign="top" width="67%">Автома&shy;тиче&shy;ская проверка поведе&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tests/error-trace-privacy.php">error trace privacy.php</a></td><td align="left" valign="top" width="67%">Автома&shy;тиче&shy;ская проверка поведе&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tests/install-text-boundaries.php">install text boundaries.php</a></td><td align="left" valign="top" width="67%">Автома&shy;тиче&shy;ская проверка поведе&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tests/install-unit.php"><code>install-unit.php</code></a></td><td align="left" valign="top" width="67%">Автома&shy;тиче&shy;ская проверка поведе&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tools/check_publication.py">check publication.py</a></td><td align="left" valign="top" width="67%">Инстру&shy;мент проверки или сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tools/refresh_repository_catalog.py">refresh repository catalog.py</a></td><td align="left" valign="top" width="67%">Воспроизводимый пересчёт файлов и катало&shy;гов текущего Git-дерева.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../tools/security_public_values.json">security public values.json</a></td><td align="left" valign="top" width="67%">Инстру&shy;мент проверки или сопро&shy;вожде&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/branches.php"><code>branches.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/buildings.php"><code>buildings.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/checkpoints.php"><code>checkpoints.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/companies.php"><code>companies.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/purposes.php"><code>purposes.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/roles.php"><code>roles.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/user_form.php"><code>user_form.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/users.php"><code>users.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/approvals/list.php"><code>list.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/approvals/view.php"><code>view.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/auth/_demo_accounts.php"><code>_demo_accounts.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/auth/login.php"><code>login.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/dashboard/index.php"><code>index.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/errors/403.php"><code>403.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/errors/404.php"><code>404.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/errors/journal.php"><code>journal.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/install/wizard.php"><code>wizard.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/journals/audit.php"><code>audit.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/journals/requests.php"><code>requests.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/journals/transport.php"><code>transport.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/journals/visits.php"><code>visits.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/kpp/index.php"><code>views/kpp/index.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/kpp/view.php"><code>views/kpp/view.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/layout/_demo_notice.php"><code>_demo_notice.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/layout/footer.php"><code>footer.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/layout/header.php"><code>header.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/layout/nav.php"><code>nav.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/notifications/index.php"><code>index.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/passes/list.php"><code>list.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/passes/view.php"><code>view.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/_attachments.php"><code>_attachments.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/_host_employee_form.php"> host employee form.php</a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/_visitors_form.php"><code>_visitors_form.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/create.php"><code>create.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/edit.php"><code>edit.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/list.php"><code>list.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/view.php"><code>view.php</code></a></td><td align="left" valign="top" width="67%">Исходный или конфи&shy;гура&shy;ционный файл поставки.</td></tr>
 </tbody></table>

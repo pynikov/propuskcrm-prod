@@ -13,22 +13,22 @@
 </thead>
 <tbody>
 <tr>
-<td>Bootstrap CSS и JS bundle</td>
-<td>5.3.2</td>
-<td>MIT</td>
-<td>assets/vendor/bootstrap/LICENSE</td>
+<td align="left" valign="top">Bootstrap CSS и JS bundle</td>
+<td align="right" valign="top">5.3.2</td>
+<td align="left" valign="top">MIT</td>
+<td align="left" valign="top">assets/vendor/bootstrap/LICENSE</td>
 </tr>
 <tr>
-<td>Bootstrap Icons и шрифты</td>
-<td>1.11.3</td>
-<td>MIT</td>
-<td>assets/vendor/bootstrap-icons/LICENSE</td>
+<td align="left" valign="top">Bootstrap Icons и шрифты</td>
+<td align="right" valign="top">1.11.3</td>
+<td align="left" valign="top">MIT</td>
+<td align="left" valign="top">assets/vendor/bootstrap-icons/LICENSE</td>
 </tr>
 <tr>
-<td>Popper, включённый в Bootstrap bundle</td>
-<td>2.11.8</td>
-<td>MIT</td>
-<td>assets/vendor/bootstrap/POPPER-LICENSE</td>
+<td align="left" valign="top">Popper, включё&shy;нный в Bootstrap bundle</td>
+<td align="right" valign="top">2.11.8</td>
+<td align="left" valign="top">MIT</td>
+<td align="left" valign="top">assets/vendor/bootstrap/POPPER-LICENSE</td>
 </tr>
 </tbody>
 </table>

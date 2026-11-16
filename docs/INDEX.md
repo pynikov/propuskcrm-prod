@@ -5,82 +5,82 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Материал</th>
-<th align="left" width="670">Для чего нужен</th>
+<th width="330" align="left">Материал</th>
+<th width="670" align="left">Для чего нужен</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="INSTALL.md">Установка</a></td>
-<td>Требования хостинга, мастер, варианты хранилища, создание администратора и запуск фоновой задачи.</td>
+<td align="left" valign="top" width="33%"><a href="INSTALL.md">Устано&shy;вка</a></td>
+<td align="left" valign="top" width="67%">Требо&shy;вания хостинга, мастер, варианты храни&shy;лища, создание админи&shy;стра&shy;тора и запуск фоновой задачи.</td>
 </tr>
 <tr>
-<td><a href="DEMO.md">Демонстрация и учётные записи</a></td>
-<td>Публичные кабинеты, различие учебной установки и режима просмотра, подготовка отдельного демо оператором.</td>
+<td align="left" valign="top" width="33%"><a href="DEMO.md">Демо&shy;нстра&shy;ция и учётные записи</a></td>
+<td align="left" valign="top" width="67%">Публи&shy;чные кабинеты, различие учебной устано&shy;вки и режима просмо&shy;тра, подго&shy;товка отде&shy;льного демо опера&shy;тором.</td>
 </tr>
 <tr>
-<td><a href="https://propuskcrm.wdsr.ru/help.html">Руководство по CRM</a></td>
-<td>Роли, заявки, согласование, КПП, журналы, документы и настройка компании.</td>
+<td align="left" valign="top" width="33%"><a href="https://propuskcrm.wdsr.ru/help.html">Руково&shy;дство по CRM</a></td>
+<td align="left" valign="top" width="67%">Роли, заявки, согла&shy;сование, КПП, журналы, докуме&shy;нты и настройка компании.</td>
 </tr>
 <tr>
-<td><a href="SCREENSHOTS.md">Скриншоты</a></td>
-<td>41 реальный снимок, роль, дата, состояние и ссылка на оригинал.</td>
+<td align="left" valign="top" width="33%"><a href="SCREENSHOTS.md">Скри&shy;ншоты</a></td>
+<td align="left" valign="top" width="67%">41 реальный снимок, роль, дата, состоя&shy;ние и ссылка на оригинал.</td>
 </tr>
 <tr>
-<td><a href="UI_MAP.md">Карта интерфейса</a></td>
-<td>Все GET-страницы, установщик, руководства и 37 представлений.</td>
+<td align="left" valign="top" width="33%"><a href="UI_MAP.md">Карта инте&shy;рфейса</a></td>
+<td align="left" valign="top" width="67%">Все GET-страницы, устано&shy;вщик, руково&shy;дства и 37 пре&shy;дста&shy;влений.</td>
 </tr>
 <tr>
-<td><a href="ROUTES.md">HTTP-маршруты</a></td>
-<td>Все 58 адресов страниц и действий с назначением и контроллером.</td>
+<td align="left" valign="top" width="33%"><a href="ROUTES.md">HTTP-маршруты</a></td>
+<td align="left" valign="top" width="67%">Все 58 адресов страниц и действий с назна&shy;чением и контро&shy;ллером.</td>
 </tr>
 <tr>
-<td><a href="DATABASE.md">База данных</a></td>
-<td>Все 27 таблиц, 224 столбца и 54 внешних ключа чистой схемы.</td>
+<td align="left" valign="top" width="33%"><a href="DATABASE.md">База данных</a></td>
+<td align="left" valign="top" width="67%">Все 27 таблиц, 224 столбца и 54 внешних ключа чистой схемы.</td>
 </tr>
 <tr>
-<td><a href="REPOSITORY_INVENTORY.json">Состав репозитория</a></td>
-<td>Полный список отслеживаемых файлов, каталогов и границы подсчёта.</td>
+<td align="left" valign="top" width="33%"><a href="REPOSITORY_INVENTORY.json">Состав репози&shy;тория</a></td>
+<td align="left" valign="top" width="67%">Полный список отсле&shy;живае&shy;мых файлов, катало&shy;гов и границы подсчёта.</td>
 </tr>
 <tr>
-<td><a href="RELEASE-1.4.2.md">Выпуск 1.4.2</a></td>
-<td>Изменения установки и требования к хостингу.</td>
+<td align="left" valign="top" width="33%"><a href="RELEASE-1.4.2.md">Выпуск 1.4.2</a></td>
+<td align="left" valign="top" width="67%">Измене&shy;ния устано&shy;вки и требо&shy;вания к хостингу.</td>
 </tr>
 <tr>
-<td><a href="RELEASE-1.4.1.md">Выпуск 1.4.1</a></td>
-<td>Изменения выпуска и требования к установке.</td>
+<td align="left" valign="top" width="33%"><a href="RELEASE-1.4.1.md">Выпуск 1.4.1</a></td>
+<td align="left" valign="top" width="67%">Измене&shy;ния выпуска и требо&shy;вания к устано&shy;вке.</td>
 </tr>
 <tr>
-<td><a href="../CHANGELOG.md">История версий</a></td>
-<td>Основные изменения возможностей по выпускам.</td>
+<td align="left" valign="top" width="33%"><a href="../CHANGELOG.md">История версий</a></td>
+<td align="left" valign="top" width="67%">Основные измене&shy;ния возмо&shy;жностей по выпускам.</td>
 </tr>
 <tr>
-<td><a href="BRANDING.md">Оформление</a></td>
-<td>Название, логотипы, имя приложения и сведения разработчика.</td>
+<td align="left" valign="top" width="33%"><a href="BRANDING.md">Офо&shy;рмление</a></td>
+<td align="left" valign="top" width="67%">Название, логотипы, имя прило&shy;жения и сведения разра&shy;ботчика.</td>
 </tr>
 <tr>
-<td><a href="ATTRIBUTION.md">Обязательная атрибуция</a></td>
-<td>Лицензия, локальная проверка и восстановление файлов.</td>
+<td align="left" valign="top" width="33%"><a href="ATTRIBUTION.md">Обяза&shy;тельная атрибу&shy;ция</a></td>
+<td align="left" valign="top" width="67%">Лицензия, лока&shy;льная проверка и восста&shy;новле&shy;ние файлов.</td>
 </tr>
 <tr>
-<td><a href="../SECURITY.md">Безопасность</a></td>
-<td>Приватное хранилище, настройки доступа и сообщение об уязвимости.</td>
+<td align="left" valign="top" width="33%"><a href="../SECURITY.md">Безопа&shy;сность</a></td>
+<td align="left" valign="top" width="67%">Прива&shy;тное храни&shy;лище, настройки доступа и сообще&shy;ние об уязви&shy;мости.</td>
 </tr>
 <tr>
-<td><a href="../LICENSE">Лицензия</a></td>
-<td>Условия использования и распространения.</td>
+<td align="left" valign="top" width="33%"><a href="../LICENSE">Лицензия</a></td>
+<td align="left" valign="top" width="67%">Условия испо&shy;льзова&shy;ния и распро&shy;стране&shy;ния.</td>
 </tr>
 <tr>
-<td><a href="../THIRD_PARTY_NOTICES.md">Сторонние компоненты</a></td>
-<td>Лицензии библиотек и графических материалов.</td>
+<td align="left" valign="top" width="33%"><a href="../THIRD_PARTY_NOTICES.md">Сторо&shy;нние компо&shy;ненты</a></td>
+<td align="left" valign="top" width="67%">Лицензии библио&shy;тек и графи&shy;ческих мате&shy;риалов.</td>
 </tr>
 <tr>
-<td><a href="DOCUMENT_REGISTER.json">Реестр документов</a></td>
-<td>Названия и контрольные суммы документов и иллюстраций.</td>
+<td align="left" valign="top" width="33%"><a href="DOCUMENT_REGISTER.json">Реестр докуме&shy;нтов</a></td>
+<td align="left" valign="top" width="67%">Названия и контро&shy;льные суммы докуме&shy;нтов и иллю&shy;страций.</td>
 </tr>
 <tr>
-<td><a href="SHA256SUMS.txt">Контрольные суммы</a></td>
-<td>SHA256 документации, изображений и реестра.</td>
+<td align="left" valign="top" width="33%"><a href="SHA256SUMS.txt">Контро&shy;льные суммы</a></td>
+<td align="left" valign="top" width="67%">SHA256 докуме&shy;нтации, изобра&shy;жений и реестра.</td>
 </tr>
 </tbody>
 </table>
@@ -93,3 +93,5 @@ HTML-файлы `help.html` и `INSTALL.html` входят в поставку �
 ## Текущее дерево Git
 
 [Все файлы и назначения](GIT_FILES.md) · [Все каталоги](GIT_DIRECTORIES.md) · [Машинный реестр](GIT_TREE.json). Каталог текущей ветки отделён от состава исторических релизов и рабочих данных. Пересчёт: `python tools/refresh_repository_catalog.py`.
+
+[Технологии и зависимости](TECHNOLOGIES.md) — версии, библиотеки и файлы реализации.

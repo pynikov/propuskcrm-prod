@@ -7,26 +7,26 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Материал</th>
-<th align="left" width="670">Назначение</th>
+<th width="330" align="left">Материал</th>
+<th width="670" align="left">Назначение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>assets/images/propuskcrm-identity.png</code></td>
-<td>Иллюстрация охранника у КПП со шлагбаумом, прозрачный фон.</td>
+<td align="left" valign="top" width="33%"><code>assets/images/propuskcrm-identity.png</code></td>
+<td align="left" valign="top" width="67%">Иллю&shy;страция охра&shy;нника у КПП со шла&shy;гбаумом, прозра&shy;чный фон.</td>
 </tr>
 <tr>
-<td><code>assets/images/propuskcrm-mark.svg</code></td>
-<td>Знак приложения, favicon и небольшая эмблема кабинетов.</td>
+<td align="left" valign="top" width="33%"><code>assets/images/propuskcrm-mark.svg</code></td>
+<td align="left" valign="top" width="67%">Знак прило&shy;жения, favicon и небо&shy;льшая эмблема кабине&shy;тов.</td>
 </tr>
 <tr>
-<td><code>assets/css/public-brand.css</code></td>
-<td>Оформление входа и публичной демонстрации.</td>
+<td align="left" valign="top" width="33%"><code>assets/css/public-brand.css</code></td>
+<td align="left" valign="top" width="67%">Офо&shy;рмление входа и публи&shy;чной демо&shy;нстра&shy;ции.</td>
 </tr>
 <tr>
-<td><code>docs/assets/readme-*.svg</code></td>
-<td>Архитектура, структура, технологии и связи данных для документации.</td>
+<td align="left" valign="top" width="33%"><code>docs/assets/readme-*.svg</code></td>
+<td align="left" valign="top" width="67%">Архите&shy;ктура, стру&shy;ктура, техно&shy;логии и связи данных для докуме&shy;нтации.</td>
 </tr>
 </tbody>
 </table>

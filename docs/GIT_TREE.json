@@ -1,7 +1,7 @@
 {
   "branch": "main",
   "basis": "git ls-files --cached --others --exclude-standard; без .git, игнорируемых зависимостей, runtime и локальных секретов",
-  "pathset_sha256": "098d4e6ca4b45b97c4428df995a2bcb754a9920aa499f650b149507bd83495d9",
+  "pathset_sha256": "0a4c31bee0ee40fa5f7df5175de5e0bb02af1eb6e6e1f963585f7c670bc347fe",
   "files": [
     ".editorconfig",
     ".env.example",
@@ -81,6 +81,7 @@
     "docs/ROUTES.md",
     "docs/SCREENSHOTS.md",
     "docs/SHA256SUMS.txt",
+    "docs/TECHNOLOGIES.md",
     "docs/UI_MAP.md",
     "docs/assets/menu/01-mobile.svg",
     "docs/assets/menu/01.svg",
@@ -119,6 +120,8 @@
     "docs/assets/readme-server-architecture.svg",
     "docs/assets/readme-structure.svg",
     "docs/assets/readme-technologies.svg",
+    "docs/assets/technologies-mobile.svg",
+    "docs/assets/technologies.svg",
     "docs/assets/technology-logos/LICENSE",
     "docs/assets/technology-logos/SOURCE.json",
     "docs/assets/technology-logos/apache.svg",
@@ -253,7 +256,7 @@
     "views/requests/list.php",
     "views/requests/view.php"
   ],
-  "file_count": 249,
+  "file_count": 252,
   "directory_count": 52,
   "directories": [
     ".github",
@@ -397,12 +400,12 @@
     },
     {
       "path": "docs",
-      "direct_files": 18,
+      "direct_files": 19,
       "direct_subdirectories": 1
     },
     {
       "path": "docs/assets",
-      "direct_files": 5,
+      "direct_files": 7,
       "direct_subdirectories": 3
     },
     {

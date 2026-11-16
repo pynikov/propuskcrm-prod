@@ -2,7 +2,7 @@
   "version": "1.4.2",
   "branch": "main",
   "scope": "Все отслеживаемые файлы выпуска; рабочие данные, секреты и резервные копии исключены. Корень учтён отдельно.",
-  "files_count": 249,
+  "files_count": 252,
   "directories_count": 52,
   "directory_counts": "Прямые количества файлов и подкаталогов.",
   "files": [
@@ -84,6 +84,7 @@
     "docs/ROUTES.md",
     "docs/SCREENSHOTS.md",
     "docs/SHA256SUMS.txt",
+    "docs/TECHNOLOGIES.md",
     "docs/UI_MAP.md",
     "docs/assets/menu/01-mobile.svg",
     "docs/assets/menu/01.svg",
@@ -122,6 +123,8 @@
     "docs/assets/readme-server-architecture.svg",
     "docs/assets/readme-structure.svg",
     "docs/assets/readme-technologies.svg",
+    "docs/assets/technologies-mobile.svg",
+    "docs/assets/technologies.svg",
     "docs/assets/technology-logos/LICENSE",
     "docs/assets/technology-logos/SOURCE.json",
     "docs/assets/technology-logos/apache.svg",
@@ -344,12 +347,12 @@
     },
     {
       "directory": "docs",
-      "direct_files": 18,
+      "direct_files": 19,
       "direct_subdirectories": 1
     },
     {
       "directory": "docs/assets",
-      "direct_files": 5,
+      "direct_files": 7,
       "direct_subdirectories": 3
     },
     {

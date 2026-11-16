@@ -48,16 +48,16 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="330">Направление</th>
-<th align="left" width="670">Что делает пользователь</th>
+<th width="330" align="left">Направление</th>
+<th width="670" align="left">Что делает пользователь</th>
 </tr></thead>
 <tbody>
-<tr><td>Несколько компаний</td><td>Одна установка и один домен; каждая компания ведёт свои площадки, сотрудников, заявки и пропуска.</td></tr>
-<tr><td>Заявки на визит</td><td>Разовые и многоразовые посещения; люди, транспорт и комбинированный доступ; принимающий сотрудник, здание, помещение и цель визита.</td></tr>
-<tr><td>Согласование</td><td>Черновик, отправка, возврат на доработку, отклонение, согласование и выпуск пропуска с историей решений.</td></tr>
-<tr><td>Контрольно-пропускной пункт</td><td>Проверка сроков и состава пропуска, индивидуальный или групповой вход и выход, въезд и выезд транспорта.</td></tr>
-<tr><td>Документы и вложения</td><td>Данные документов посетителей и закрытые PDF/JPEG/PNG, которые скачиваются после проверки доступа.</td></tr>
-<tr><td>Журналы и уведомления</td><td>Поиск и фильтры, серверные страницы списков, выгрузка по разрешению роли, аудит и уведомления внутри CRM.</td></tr>
+<tr><td align="left" valign="top" width="33%">Неско&shy;лько компаний</td><td align="left" valign="top" width="67%">Одна устано&shy;вка и один домен; каждая компания ведёт свои площадки, сотру&shy;дников, заявки и пропуска.</td></tr>
+<tr><td align="left" valign="top" width="33%">Заявки на визит</td><td align="left" valign="top" width="67%">Разовые и много&shy;разовые посеще&shy;ния; люди, тра&shy;нспорт и комби&shy;нирова&shy;нный доступ; прини&shy;мающий сотру&shy;дник, здание, помеще&shy;ние и цель визита.</td></tr>
+<tr><td align="left" valign="top" width="33%">Согла&shy;сование</td><td align="left" valign="top" width="67%">Черновик, отправка, возврат на дорабо&shy;тку, откло&shy;нение, согла&shy;сование и выпуск пропуска с историей решений.</td></tr>
+<tr><td align="left" valign="top" width="33%">Контро&shy;льно-пропу&shy;скной пункт</td><td align="left" valign="top" width="67%">Проверка сроков и состава пропуска, индиви&shy;дуа&shy;льный или группо&shy;вой вход и выход, въезд и выезд тра&shy;нспорта.</td></tr>
+<tr><td align="left" valign="top" width="33%">Докуме&shy;нты и вложения</td><td align="left" valign="top" width="67%">Данные докуме&shy;нтов посети&shy;телей и закрытые PDF/JPEG/PNG, которые скачи&shy;ваются после проверки доступа.</td></tr>
+<tr><td align="left" valign="top" width="33%">Журналы и уведо&shy;мления</td><td align="left" valign="top" width="67%">Поиск и фильтры, серве&shy;рные страницы списков, выгрузка по разре&shy;шению роли, аудит и уведо&shy;мления внутри CRM.</td></tr>
 </tbody>
 </table>
 
@@ -66,17 +66,17 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="260">Роль</th>
-<th align="left" width="170">Код</th>
-<th align="left" width="570">Рабочее пространство</th>
+<th width="250" align="left">Роль</th>
+<th width="250" align="left">Код</th>
+<th width="500" align="left">Рабочее пространство</th>
 </tr></thead>
 <tbody>
-<tr><td>Администратор платформы</td><td><code>global_admin</code></td><td>Создаёт компании с их администраторами, управляет пользователями платформы, смотрит общий аудит и журнал ошибок.</td></tr>
-<tr><td>Администратор компании</td><td><code>company_admin</code></td><td>Настраивает свою компанию: сотрудников, площадки, КПП, здания, помещения и цели визита; работает с заявками, согласованием, пропусками и журналами в пределах выданных прав.</td></tr>
-<tr><td>Инициатор</td><td><code>initiator</code></td><td>Оформляет собственные заявки, прикладывает документы, отправляет на согласование, исправляет замечания и следит за результатом.</td></tr>
-<tr><td>Согласующий</td><td><code>approver</code></td><td>Проверяет заявки своей компании, согласовывает, отклоняет с причиной или возвращает на доработку.</td></tr>
-<tr><td>Охранник</td><td><code>guard</code></td><td>Проверяет пропуска и фиксирует проходы людей и проезды транспорта только на назначенных КПП.</td></tr>
-<tr><td>Старший охраны</td><td><code>senior_guard</code></td><td>Контролирует доступные КПП компании, просматривает пропуска и журналы и выполняет разрешённые операции охраны.</td></tr>
+<tr><td align="left" valign="top" width="25%">Админи&shy;стратор платфо&shy;рмы</td><td align="left" valign="top" width="25%"><code>global_admin</code></td><td align="left" valign="top" width="50%">Создаёт компании с их админи&shy;страто&shy;рами, упра&shy;вляет пользо&shy;вате&shy;лями платфо&shy;рмы, смотрит общий аудит и журнал ошибок.</td></tr>
+<tr><td align="left" valign="top" width="25%">Админи&shy;стратор компании</td><td align="left" valign="top" width="25%"><code>company_admin</code></td><td align="left" valign="top" width="50%">Настраивает свою компанию: сотру&shy;дников, площадки, КПП, здания, помеще&shy;ния и цели визита; работает с заявками, согла&shy;сова&shy;нием, пропу&shy;сками и журна&shy;лами в пределах выданных прав.</td></tr>
+<tr><td align="left" valign="top" width="25%">Инициа&shy;тор</td><td align="left" valign="top" width="25%"><code>initiator</code></td><td align="left" valign="top" width="50%">Офо&shy;рмляет собственные заявки, прикла&shy;дывает докуме&shy;нты, отпра&shy;вляет на согла&shy;сование, испра&shy;вляет замеча&shy;ния и следит за резу&shy;льтатом.</td></tr>
+<tr><td align="left" valign="top" width="25%">Согла&shy;сующий</td><td align="left" valign="top" width="25%"><code>approver</code></td><td align="left" valign="top" width="50%">Прове&shy;ряет заявки своей компании, согла&shy;совы&shy;вает, откло&shy;няет с причиной или возвра&shy;щает на дорабо&shy;тку.</td></tr>
+<tr><td align="left" valign="top" width="25%">Охранник</td><td align="left" valign="top" width="25%"><code>guard</code></td><td align="left" valign="top" width="50%">Прове&shy;ряет пропуска и фикси&shy;рует проходы людей и проезды тра&shy;нспорта только на назна&shy;ченных КПП.</td></tr>
+<tr><td align="left" valign="top" width="25%">Старший охраны</td><td align="left" valign="top" width="25%"><code>senior_guard</code></td><td align="left" valign="top" width="50%">Контро&shy;лирует досту&shy;пные КПП компании, просма&shy;тривает пропуска и журналы и выпо&shy;лняет разре&shy;шённые операции охраны.</td></tr>
 </tbody>
 </table>
 
@@ -110,17 +110,17 @@
 <th align="left" width="230">Вход</th>
 </tr></thead>
 <tbody>
-<tr><td>Платформа</td><td>Администратор платформы</td><td><code>global@demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Альфа</td><td>Администратор компании</td><td><code>company-admin@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Альфа</td><td>Инициатор</td><td><code>initiator@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Альфа</td><td>Согласующий</td><td><code>approver@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Альфа</td><td>Охранник</td><td><code>guard@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Альфа</td><td>Старший охраны</td><td><code>senior-guard@alpha.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Бета</td><td>Администратор компании</td><td><code>company-admin@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Бета</td><td>Инициатор</td><td><code>initiator@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Бета</td><td>Согласующий</td><td><code>approver@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Бета</td><td>Охранник</td><td><code>guard@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
-<tr><td>Бета</td><td>Старший охраны</td><td><code>senior-guard@beta.demo.invalid</code></td><td>Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Платфо&shy;рма</td><td align="left" valign="top">Админи&shy;стратор платфо&shy;рмы</td><td align="left" valign="top"><code>global@demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Альфа</td><td align="left" valign="top">Админи&shy;стратор компании</td><td align="left" valign="top"><code>company-admin@alpha.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Альфа</td><td align="left" valign="top">Инициа&shy;тор</td><td align="left" valign="top"><code>initiator@alpha.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Альфа</td><td align="left" valign="top">Согла&shy;сующий</td><td align="left" valign="top"><code>approver@alpha.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Альфа</td><td align="left" valign="top">Охранник</td><td align="left" valign="top"><code>guard@alpha.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Альфа</td><td align="left" valign="top">Старший охраны</td><td align="left" valign="top"><code>senior-guard@alpha.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Бета</td><td align="left" valign="top">Админи&shy;стратор компании</td><td align="left" valign="top"><code>company-admin@beta.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Бета</td><td align="left" valign="top">Инициа&shy;тор</td><td align="left" valign="top"><code>initiator@beta.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Бета</td><td align="left" valign="top">Согла&shy;сующий</td><td align="left" valign="top"><code>approver@beta.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Бета</td><td align="left" valign="top">Охранник</td><td align="left" valign="top"><code>guard@beta.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
+<tr><td align="left" valign="top">Бета</td><td align="left" valign="top">Старший охраны</td><td align="left" valign="top"><code>senior-guard@beta.demo.invalid</code></td><td align="left" valign="top">Кнопка выбора роли</td></tr>
 </tbody>
 </table>
 
@@ -172,13 +172,13 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="330">Вариант</th>
-<th align="left" width="670">Что выбирает пользователь</th>
+<th width="330" align="left">Вариант</th>
+<th width="670" align="left">Что выбирает пользователь</th>
 </tr></thead>
 <tbody>
-<tr><td>Автоматический выбор</td><td>По умолчанию. Мастер сначала проверяет внешнюю папку; при ограничениях хостинга сам выбирает защищённую папку сайта и проверяет HTTP-защиту.</td></tr>
-<tr><td>В защищённой папке сайта</td><td>Вариант для ограниченного хостинга. Мастер проверяет по HTTP, что приватные файлы недоступны; при неуспехе не продолжает установку.</td></tr>
-<tr><td>Внешний путь вручную</td><td>Дополнительная настройка для администратора, которому известен разрешённый абсолютный путь.</td></tr>
+<tr><td align="left" valign="top" width="33%">Автома&shy;тиче&shy;ский выбор</td><td align="left" valign="top" width="67%">По умолча&shy;нию. Мастер сначала прове&shy;ряет внешнюю папку; при ограни&shy;чениях хостинга сам выбирает защищё&shy;нную папку сайта и прове&shy;ряет HTTP-защиту.</td></tr>
+<tr><td align="left" valign="top" width="33%">В защищё&shy;нной папке сайта</td><td align="left" valign="top" width="67%">Вариант для ограни&shy;ченного хостинга. Мастер прове&shy;ряет по HTTP, что прива&shy;тные файлы недо&shy;ступны; при неуспехе не продо&shy;лжает устано&shy;вку.</td></tr>
+<tr><td align="left" valign="top" width="33%">Внешний путь вручную</td><td align="left" valign="top" width="67%">Допо&shy;лните&shy;льная настройка для админи&shy;стра&shy;тора, которому известен разре&shy;шённый абсолю&shy;тный путь.</td></tr>
 </tbody>
 </table>
 
@@ -189,17 +189,17 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="330">Требование</th>
-<th align="left" width="670">Что проверяется мастером</th>
+<th width="330" align="left">Требование</th>
+<th width="670" align="left">Что проверяется мастером</th>
 </tr></thead>
 <tbody>
-<tr><td>PHP 8.3+</td><td>Версия, сессии, случайные данные, bcrypt, буферизация вывода и необходимые функции.</td></tr>
-<tr><td>Расширения PHP</td><td>PDO, pdo_mysql, mbstring, fileinfo, OpenSSL, DOM, JSON, session, filter, hash, ctype.</td></tr>
-<tr><td>MySQL 8.0+</td><td>Доступ к пустой базе, InnoDB, utf8mb4, создание таблиц и внешних ключей, чтение и изменение данных.</td></tr>
-<tr><td>Лимиты</td><td>Рекомендуемые upload_max_filesize=10M, post_max_size=12M, max_input_vars=10000; фактические значения и доступность временных папок проверяются.</td></tr>
-<tr><td>Буферизация</td><td>output_buffering=Off допустим, если работает программный ob_start.</td></tr>
-<tr><td>Папки</td><td>Запись конфигурации, сессий, временных файлов и приватных вложений.</td></tr>
-<tr><td>Веб-сервер</td><td>Nginx/PHP-FPM либо Apache с обработчиком PHP, правилами маршрутизации и запретом служебных папок.</td></tr>
+<tr><td align="left" valign="top" width="33%">PHP 8.3+</td><td align="left" valign="top" width="67%">Версия, сессии, слу&shy;чайные данные, bcrypt, буфери&shy;зация вывода и необхо&shy;димые функции.</td></tr>
+<tr><td align="left" valign="top" width="33%">Расши&shy;рения PHP</td><td align="left" valign="top" width="67%">PDO, pdo_mysql, mbstring, fileinfo, OpenSSL, DOM, JSON, session, filter, hash, ctype.</td></tr>
+<tr><td align="left" valign="top" width="33%">MySQL 8.0+</td><td align="left" valign="top" width="67%">Доступ к пустой базе, InnoDB, utf8mb4, создание таблиц и внешних ключей, чтение и измене&shy;ние данных.</td></tr>
+<tr><td align="left" valign="top" width="33%">Лимиты</td><td align="left" valign="top" width="67%">Рекоме&shy;ндуемые upload_max_filesize=10M, post_max_size=12M, max_input_vars=10000; факти&shy;ческие значения и досту&shy;пность време&shy;нных папок прове&shy;ряются.</td></tr>
+<tr><td align="left" valign="top" width="33%">Буфери&shy;зация</td><td align="left" valign="top" width="67%">output_buffering=Off допустим, если работает програ&shy;ммный ob_start.</td></tr>
+<tr><td align="left" valign="top" width="33%">Папки</td><td align="left" valign="top" width="67%">Запись конфи&shy;гурации, сессий, време&shy;нных файлов и прива&shy;тных вложений.</td></tr>
+<tr><td align="left" valign="top" width="33%">Веб-сервер</td><td align="left" valign="top" width="67%">Nginx/PHP-FPM либо Apache с обрабо&shy;тчиком PHP, прави&shy;лами маршру&shy;тизации и запретом служе&shy;бных папок.</td></tr>
 </tbody>
 </table>
 
@@ -330,6 +330,8 @@
 
 ## 🧭 Архитектура
 
+Платформа связывает кабинет инициатора, согласование и рабочее место КПП с единым хранилищем заявок.
+
 <p align="center"><a href="docs/assets/readme-platform-architecture.svg"><img src="docs/assets/readme-platform-architecture.svg" width="1000" alt="Архитектура платформы Пропуск.CRM:  роли, кабинеты, деловые операции и данные компаний"></a></p>
 
 <details>
@@ -337,16 +339,16 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="330">Компонент</th>
-<th align="left" width="670">Назначение</th>
+<th width="330" align="left">Компонент</th>
+<th width="670" align="left">Назначение</th>
 </tr></thead>
 <tbody>
-<tr><td>Роли</td><td>Разграничивают платформу, компанию, инициирование, согласование и охрану.</td></tr>
-<tr><td>Кабинеты браузера</td><td>Дают формы, карточки, таблицы, фильтры и уведомления.</td></tr>
-<tr><td>Заявки и решения</td><td>Сохраняют участников визита и историю согласования.</td></tr>
-<tr><td>Пропуска и КПП</td><td>Определяют условия допуска и фактические события людей и машин.</td></tr>
-<tr><td>Авторизация</td><td>Проверяет сессию, разрешение, компанию, владельца и назначенный КПП.</td></tr>
-<tr><td>Данные и файлы</td><td>Хранят сведения в MySQL, а вложения — в закрытом хранилище.</td></tr>
+<tr><td align="left" valign="top" width="33%">Роли</td><td align="left" valign="top" width="67%">Разгра&shy;ничи&shy;вают платфо&shy;рму, компанию, иниции&shy;рование, согла&shy;сование и охрану.</td></tr>
+<tr><td align="left" valign="top" width="33%">Кабинеты браузера</td><td align="left" valign="top" width="67%">Дают формы, карточки, таблицы, фильтры и уведо&shy;мления.</td></tr>
+<tr><td align="left" valign="top" width="33%">Заявки и решения</td><td align="left" valign="top" width="67%">Сохра&shy;няют уча&shy;стников визита и историю согла&shy;сования.</td></tr>
+<tr><td align="left" valign="top" width="33%">Пропуска и КПП</td><td align="left" valign="top" width="67%">Опреде&shy;ляют условия допуска и факти&shy;ческие события людей и машин.</td></tr>
+<tr><td align="left" valign="top" width="33%">Автори&shy;зация</td><td align="left" valign="top" width="67%">Прове&shy;ряет сессию, разре&shy;шение, компанию, владе&shy;льца и назна&shy;ченный КПП.</td></tr>
+<tr><td align="left" valign="top" width="33%">Данные и файлы</td><td align="left" valign="top" width="67%">Хранят сведения в MySQL, а вложения — в закрытом храни&shy;лище.</td></tr>
 </tbody>
 </table>
 
@@ -359,19 +361,19 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="330">Поток</th>
-<th align="left" width="670">Результат</th>
+<th width="330" align="left">Поток</th>
+<th width="670" align="left">Результат</th>
 </tr></thead>
 <tbody>
-<tr><td>Браузер→веб-сервер</td><td>HTTPS доставляет страницы, формы и разрешённые файлы.</td></tr>
-<tr><td>Веб-сервер→PHP</td><td>Маршрутизация передаёт прикладные запросы обработчику PHP, закрывает служебные папки.</td></tr>
-<tr><td>Роутер→сессия</td><td>Определяется пользователь и проверяются права до деловых операций.</td></tr>
-<tr><td>Контроллеры→MySQL</td><td>Подготовленные запросы и транзакции сохраняют решения и события.</td></tr>
-<tr><td>Форма→приватные вложения</td><td>MIME, размер, квота и доступ проверяются перед сохранением.</td></tr>
-<tr><td>Карточка→скачивание</td><td>Контроллер повторно проверяет доступ и выдаёт разрешённый файл.</td></tr>
-<tr><td>Заявка→уведомления</td><td>Участники получают внутренние сообщения с доступными ссылками.</td></tr>
-<tr><td>Расписание→housekeeping</td><td>Почасовая задача синхронизирует истечение, напоминания и очистку бесхозных файлов.</td></tr>
-<tr><td>Ошибки→приватный журнал</td><td>Диагностика хранится отдельно; значения аргументов функций в стек не записываются.</td></tr>
+<tr><td align="left" valign="top" width="33%">Браузер→веб-сервер</td><td align="left" valign="top" width="67%">HTTPS доста&shy;вляет страницы, формы и разре&shy;шённые файлы.</td></tr>
+<tr><td align="left" valign="top" width="33%">Веб-сервер→PHP</td><td align="left" valign="top" width="67%">Маршру&shy;тизация передаёт прикла&shy;дные запросы обрабо&shy;тчику PHP, закры&shy;вает служе&shy;бные папки.</td></tr>
+<tr><td align="left" valign="top" width="33%">Роутер→сессия</td><td align="left" valign="top" width="67%">Опреде&shy;ляется пользо&shy;ватель и прове&shy;ряются права до деловых операций.</td></tr>
+<tr><td align="left" valign="top" width="33%">Контро&shy;ллеры→MySQL</td><td align="left" valign="top" width="67%">Подго&shy;товле&shy;нные запросы и транза&shy;кции сохра&shy;няют решения и события.</td></tr>
+<tr><td align="left" valign="top" width="33%">Форма→прива&shy;тные вложения</td><td align="left" valign="top" width="67%">MIME, размер, квота и доступ прове&shy;ряются перед сохра&shy;нением.</td></tr>
+<tr><td align="left" valign="top" width="33%">Карточка→скачи&shy;вание</td><td align="left" valign="top" width="67%">Контро&shy;ллер повторно прове&shy;ряет доступ и выдаёт разре&shy;шённый файл.</td></tr>
+<tr><td align="left" valign="top" width="33%">Заявка→уведо&shy;мления</td><td align="left" valign="top" width="67%">Уча&shy;стники получают внутре&shy;нние сообще&shy;ния с досту&shy;пными ссылками.</td></tr>
+<tr><td align="left" valign="top" width="33%">Распи&shy;сание→housekeeping</td><td align="left" valign="top" width="67%">Почасо&shy;вая задача синхро&shy;низи&shy;рует истече&shy;ние, напоми&shy;нания и очистку бесхо&shy;зных файлов.</td></tr>
+<tr><td align="left" valign="top" width="33%">Ошибки→прива&shy;тный журнал</td><td align="left" valign="top" width="67%">Диагно&shy;стика хранится отдельно; значения аргуме&shy;нтов функций в стек не записы&shy;ваются.</td></tr>
 </tbody>
 </table>
 
@@ -388,67 +390,69 @@
 
 ## 📂 Структура проекта
 
-<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 249 файлов, 52 каталога">
+Маршрутизатор передаёт запросы в модули, а представления формируют экраны соответствующей роли.
 
-**249 файлов · 52 каталога.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
+<img src="docs/assets/readme-structure.svg" width="1000" alt="Структура проекта: 252 файла, 52 каталога">
+
+**252 файла · 52 каталога.** Прямые количества относятся только к непосредственным файлам и подкаталогам строки; корень учтён отдельно.
 
 <details>
 <summary><strong>📂 Все каталоги и корень · строк: 53</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="650">Каталог</th><th align="left" width="175">Файлов напрямую</th><th align="left" width="175">Подкаталогов напрямую</th></tr></thead><tbody>
-<tr><td><a href="."><code>.</code></a></td><td>19</td><td>15</td></tr>
-<tr><td><a href=".github"><code>.github</code></a></td><td>0</td><td>1</td></tr>
-<tr><td><a href=".github/workflows"><code>.github/workflows</code></a></td><td>3</td><td>0</td></tr>
-<tr><td><a href="assets"><code>assets</code></a></td><td>0</td><td>5</td></tr>
-<tr><td><a href="assets/css"><code>assets/css</code></a></td><td>3</td><td>0</td></tr>
-<tr><td><a href="assets/icons"><code>assets/icons</code></a></td><td>4</td><td>0</td></tr>
-<tr><td><a href="assets/images"><code>assets/images</code></a></td><td>2</td><td>0</td></tr>
-<tr><td><a href="assets/js"><code>assets/js</code></a></td><td>6</td><td>0</td></tr>
-<tr><td><a href="assets/vendor"><code>assets/vendor</code></a></td><td>0</td><td>2</td></tr>
-<tr><td><a href="assets/vendor/bootstrap"><code>assets/vendor/bootstrap</code></a></td><td>4</td><td>0</td></tr>
-<tr><td><a href="assets/vendor/bootstrap-icons"><code>assets/vendor/bootstrap-icons</code></a></td><td>2</td><td>1</td></tr>
-<tr><td><a href="assets/vendor/bootstrap-icons/fonts"><code>assets/vendor/bootstrap-icons/fonts</code></a></td><td>2</td><td>0</td></tr>
-<tr><td><a href="bin"><code>bin</code></a></td><td>4</td><td>0</td></tr>
-<tr><td><a href="config"><code>config</code></a></td><td>3</td><td>0</td></tr>
-<tr><td><a href="core"><code>core</code></a></td><td>11</td><td>0</td></tr>
-<tr><td><a href="database"><code>database</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="deploy"><code>deploy</code></a></td><td>2</td><td>0</td></tr>
-<tr><td><a href="docs"><code>docs</code></a></td><td>18</td><td>1</td></tr>
-<tr><td><a href="docs/assets"><code>docs/assets</code></a></td><td>5</td><td>3</td></tr>
-<tr><td><a href="docs/assets/menu"><code>docs/assets/menu</code></a></td><td>32</td><td>0</td></tr>
-<tr><td><a href="docs/assets/technology-logos"><code>docs/assets/technology-logos</code></a></td><td>16</td><td>0</td></tr>
-<tr><td><a href="docs/assets/wdsr"><code>docs/assets/wdsr</code></a></td><td>9</td><td>0</td></tr>
-<tr><td><a href="migrations"><code>migrations</code></a></td><td>2</td><td>0</td></tr>
-<tr><td><a href="modules"><code>modules</code></a></td><td>0</td><td>10</td></tr>
-<tr><td><a href="modules/admin"><code>modules/admin</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="modules/approvals"><code>modules/approvals</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="modules/auth"><code>modules/auth</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="modules/errors"><code>modules/errors</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="modules/files"><code>modules/files</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="modules/journals"><code>modules/journals</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="modules/kpp"><code>modules/kpp</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="modules/notifications"><code>modules/notifications</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="modules/passes"><code>modules/passes</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="modules/requests"><code>modules/requests</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="resources"><code>resources</code></a></td><td>3</td><td>0</td></tr>
-<tr><td><a href="screenshots"><code>screenshots</code></a></td><td>0</td><td>2</td></tr>
-<tr><td><a href="screenshots/1.4.1"><code>screenshots/1.4.1</code></a></td><td>35</td><td>0</td></tr>
-<tr><td><a href="screenshots/1.4.2"><code>screenshots/1.4.2</code></a></td><td>6</td><td>0</td></tr>
-<tr><td><a href="tests"><code>tests</code></a></td><td>7</td><td>0</td></tr>
-<tr><td><a href="tools"><code>tools</code></a></td><td>3</td><td>0</td></tr>
-<tr><td><a href="views"><code>views</code></a></td><td>0</td><td>12</td></tr>
-<tr><td><a href="views/admin"><code>views/admin</code></a></td><td>8</td><td>0</td></tr>
-<tr><td><a href="views/approvals"><code>views/approvals</code></a></td><td>2</td><td>0</td></tr>
-<tr><td><a href="views/auth"><code>views/auth</code></a></td><td>2</td><td>0</td></tr>
-<tr><td><a href="views/dashboard"><code>views/dashboard</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="views/errors"><code>views/errors</code></a></td><td>3</td><td>0</td></tr>
-<tr><td><a href="views/install"><code>views/install</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="views/journals"><code>views/journals</code></a></td><td>4</td><td>0</td></tr>
-<tr><td><a href="views/kpp"><code>views/kpp</code></a></td><td>2</td><td>0</td></tr>
-<tr><td><a href="views/layout"><code>views/layout</code></a></td><td>4</td><td>0</td></tr>
-<tr><td><a href="views/notifications"><code>views/notifications</code></a></td><td>1</td><td>0</td></tr>
-<tr><td><a href="views/passes"><code>views/passes</code></a></td><td>2</td><td>0</td></tr>
-<tr><td><a href="views/requests"><code>views/requests</code></a></td><td>7</td><td>0</td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Каталог</th><th width="250" align="left">Файлы</th><th width="500" align="left">Подкаталоги</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%"><a href="."><code>.</code></a></td><td align="right" valign="top" width="25%">19</td><td align="right" valign="top" width="50%">15</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href=".github"><code>.github</code></a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">1</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href=".github/workflows"><code>.github/workflows</code></a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="assets"><code>assets</code></a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">5</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="assets/css"><code>assets/css</code></a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="assets/icons"><code>assets/icons</code></a></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="assets/images"><code>assets/images</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="assets/js"><code>assets/js</code></a></td><td align="right" valign="top" width="25%">6</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="assets/vendor"><code>assets/vendor</code></a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">2</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="assets/vendor/bootstrap"><code>bootstrap</code></a></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="assets/vendor/bootstrap-icons"><code>bootstrap-icons</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">1</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="assets/vendor/bootstrap-icons/fonts"><code>fonts</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="bin"><code>bin</code></a></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="config"><code>config</code></a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="core"><code>core</code></a></td><td align="right" valign="top" width="25%">11</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="database"><code>database</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="deploy"><code>deploy</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs"><code>docs</code></a></td><td align="right" valign="top" width="25%">19</td><td align="right" valign="top" width="50%">1</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets"><code>docs/assets</code></a></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">3</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets/menu"><code>docs/assets/menu</code></a></td><td align="right" valign="top" width="25%">32</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets/technology-logos"><code>technology-logos</code></a></td><td align="right" valign="top" width="25%">16</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="docs/assets/wdsr"><code>docs/assets/wdsr</code></a></td><td align="right" valign="top" width="25%">9</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="migrations"><code>migrations</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules"><code>modules</code></a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">10</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/admin"><code>modules/admin</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/approvals"><code>modules/approvals</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/auth"><code>modules/auth</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/errors"><code>modules/errors</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/files"><code>modules/files</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/journals"><code>modules/journals</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/kpp"><code>modules/kpp</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/notifications"><code>notifications</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/passes"><code>modules/passes</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="modules/requests"><code>modules/requests</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="resources"><code>resources</code></a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots"><code>screenshots</code></a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">2</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/1.4.1"><code>screenshots/1.4.1</code></a></td><td align="right" valign="top" width="25%">35</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="screenshots/1.4.2"><code>screenshots/1.4.2</code></a></td><td align="right" valign="top" width="25%">6</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="tests"><code>tests</code></a></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="tools"><code>tools</code></a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views"><code>views</code></a></td><td align="right" valign="top" width="25%">0</td><td align="right" valign="top" width="50%">12</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/admin"><code>views/admin</code></a></td><td align="right" valign="top" width="25%">8</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/approvals"><code>views/approvals</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/auth"><code>views/auth</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/dashboard"><code>views/dashboard</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/errors"><code>views/errors</code></a></td><td align="right" valign="top" width="25%">3</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/install"><code>views/install</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/journals"><code>views/journals</code></a></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/kpp"><code>views/kpp</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/layout"><code>views/layout</code></a></td><td align="right" valign="top" width="25%">4</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/notifications"><code>views/notifications</code></a></td><td align="right" valign="top" width="25%">1</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/passes"><code>views/passes</code></a></td><td align="right" valign="top" width="25%">2</td><td align="right" valign="top" width="50%">0</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="views/requests"><code>views/requests</code></a></td><td align="right" valign="top" width="25%">7</td><td align="right" valign="top" width="50%">0</td></tr>
 </tbody></table>
 
 </details>
@@ -471,16 +475,16 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Страница</th>
-<th align="left" width="450">Назначение</th>
-<th align="left" width="300">Файл</th>
+<th width="250" align="left">Страница</th>
+<th width="250" align="left">Назначение</th>
+<th width="500" align="left">Файл</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/login</code></td><td>Вход по email ипаролю; публичная демонстрация показывает готовые кабинеты.</td><td><a href="views/auth/login.php">views/auth/login.php</a></td></tr>
-<tr><td><code>/help.html</code></td><td>Руководство по ролям, визитам, согласованию и КПП.</td><td><a href="help.html">help.html</a></td></tr>
-<tr><td><code>/INSTALL.html</code></td><td>Инструкция, поставляемая вместе с файлами системы.</td><td><a href="INSTALL.html">INSTALL.html</a></td></tr>
-<tr><td><code>/install.php</code></td><td>Мастер новой установки после подтверждения владельца; после успеха удаляется или блокируется.</td><td><a href="install.php">install.php</a></td></tr>
-<tr><td><code>/403</code> /404</td><td>Служебные экраны отказа доступа или отсутствующей страницы.</td><td><a href="views/errors/403.php">views/errors/403.php</a> / <a href="views/errors/404.php">views/errors/404.php</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/login</code></td><td align="left" valign="top" width="25%">Вход по email ипаролю; публи&shy;чная демо&shy;нстра&shy;ция показы&shy;вает готовые кабинеты.</td><td align="left" valign="top" width="50%"><a href="views/auth/login.php"><code>login.php</code></a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/help.html</code></td><td align="left" valign="top" width="25%">Руково&shy;дство по ролям, визитам, согла&shy;сованию и КПП.</td><td align="left" valign="top" width="50%"><a href="help.html">help.html</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/INSTALL.html</code></td><td align="left" valign="top" width="25%">Инстру&shy;кция, поста&shy;вляемая вместе с файлами системы.</td><td align="left" valign="top" width="50%"><a href="INSTALL.html">INSTALL.html</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/install.php</code></td><td align="left" valign="top" width="25%">Мастер новой устано&shy;вки после подтве&shy;рждения владе&shy;льца; после успеха удаляе&shy;тся или блоки&shy;руется.</td><td align="left" valign="top" width="50%"><a href="install.php">install.php</a></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/403</code> /404</td><td align="left" valign="top" width="25%">Служе&shy;бные экраны отказа доступа или отсу&shy;тствую&shy;щей страницы.</td><td align="left" valign="top" width="50%"><a href="views/errors/403.php"><code>403.php</code></a> / <a href="views/errors/404.php"><code>404.php</code></a></td></tr>
 </tbody>
 </table>
 
@@ -505,21 +509,21 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="230">Функция</th>
-<th align="left" width="520">Что делает пользователь</th>
-<th align="left" width="250">Адрес</th>
+<th width="250" align="left">Функция</th>
+<th width="250" align="left">Что делает пользователь</th>
+<th width="500" align="left">Адрес</th>
 </tr></thead>
 <tbody>
-<tr><td>Реестр</td><td>Поиск, статусы, период, площадка, инициатор и согласующий позволяют найти нужный визит.</td><td><code>/requests</code></td></tr>
-<tr><td>Создание</td><td>Площадка, КПП, здание, помещение, цель, даты, время и принимающий сотрудник.</td><td><code>/requests/create</code></td></tr>
-<tr><td>Посетители</td><td>Несколько участников: тип посетителя, ФИО, организация, должность, контакты и документы.</td><td><code>/requests/create</code></td></tr>
-<tr><td>Транспорт</td><td>Марка, модель, номер, цвет, водитель из состава участников, прицеп, груз и примечание.</td><td><code>/requests/create</code></td></tr>
-<tr><td>Черновики</td><td>Сохранение без отправки, редактирование, копирование и дальнейшая подача.</td><td><code>/requests/edit</code></td></tr>
-<tr><td>Доработка</td><td>Замечание согласующего, исправление и повторная отправка.</td><td><code>/requests/edit</code></td></tr>
-<tr><td>Карточка</td><td>Состав визита, вложения, комментарии и история переходов статуса.</td><td><code>/requests/view</code></td></tr>
-<tr><td>Копирование</td><td>Форма нового визита на основе доступной заявки; дальнейшее сохранение создаёт отдельную заявку.</td><td><code>/requests/copy</code></td></tr>
-<tr><td>Отзыв и отмена</td><td>Возврат ожидающей заявки в черновик или отмена по правилам статуса.</td><td><code>/requests/recall</code></td></tr>
-<tr><td>Удаление</td><td>Отдельное право и проверка состояния, одного разрешения на просмотр недостаточно.</td><td><code>/requests/delete</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Реестр</td><td align="left" valign="top" width="25%">Поиск, статусы, период, площадка, инициа&shy;тор и согла&shy;сующий позво&shy;ляют найти нужный визит.</td><td align="left" valign="top" width="50%"><code>/requests</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Создание</td><td align="left" valign="top" width="25%">Площадка, КПП, здание, помеще&shy;ние, цель, даты, время и прини&shy;мающий сотру&shy;дник.</td><td align="left" valign="top" width="50%"><code>/requests/create</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Посети&shy;тели</td><td align="left" valign="top" width="25%">Неско&shy;лько уча&shy;стников: тип посети&shy;теля, ФИО, органи&shy;зация, должность, контакты и докуме&shy;нты.</td><td align="left" valign="top" width="50%"><code>/requests/create</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Тра&shy;нспорт</td><td align="left" valign="top" width="25%">Марка, модель, номер, цвет, водитель из состава уча&shy;стников, прицеп, груз и приме&shy;чание.</td><td align="left" valign="top" width="50%"><code>/requests/create</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Черно&shy;вики</td><td align="left" valign="top" width="25%">Сохра&shy;нение без отправки, реда&shy;ктиро&shy;вание, копиро&shy;вание и дальнейшая подача.</td><td align="left" valign="top" width="50%"><code>/requests/edit</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Дорабо&shy;тка</td><td align="left" valign="top" width="25%">Замеча&shy;ние согла&shy;сующего, испра&shy;вление и повто&shy;рная отправка.</td><td align="left" valign="top" width="50%"><code>/requests/edit</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Карточка</td><td align="left" valign="top" width="25%">Состав визита, вложения, комме&shy;нтарии и история перехо&shy;дов статуса.</td><td align="left" valign="top" width="50%"><code>/requests/view</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Копиро&shy;вание</td><td align="left" valign="top" width="25%">Форма нового визита на основе досту&shy;пной заявки; дальнейшее сохра&shy;нение создаёт отде&shy;льную заявку.</td><td align="left" valign="top" width="50%"><code>/requests/copy</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Отзыв и отмена</td><td align="left" valign="top" width="25%">Возврат ожидаю&shy;щей заявки в черновик или отмена по правилам статуса.</td><td align="left" valign="top" width="50%"><code>/requests/recall</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Удаление</td><td align="left" valign="top" width="25%">Отде&shy;льное право и проверка состоя&shy;ния, одного разре&shy;шения на просмотр недо&shy;стато&shy;чно.</td><td align="left" valign="top" width="50%"><code>/requests/delete</code></td></tr>
 </tbody>
 </table>
 
@@ -530,16 +534,16 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="230">Функция</th>
-<th align="left" width="520">Что делает пользователь</th>
-<th align="left" width="250">Адрес</th>
+<th width="250" align="left">Функция</th>
+<th width="250" align="left">Что делает пользователь</th>
+<th width="500" align="left">Адрес</th>
 </tr></thead>
 <tbody>
-<tr><td>Очередь</td><td>Поиск, фильтры и список заявок компании, доступных согласующему.</td><td><code>/approvals</code></td></tr>
-<tr><td>Проверка материалов</td><td>Посетители, документы, автомобили, принимающий сотрудник и условия визита.</td><td><code>/approvals/view</code></td></tr>
-<tr><td>Согласовать</td><td>Решение и выпуск пропуска в транзакции.</td><td><code>/approvals/approve</code></td></tr>
-<tr><td>Отклонить</td><td>Отказ с обязательной причиной.</td><td><code>/approvals/reject</code></td></tr>
-<tr><td>На доработку</td><td>Возврат с замечанием для инициатора.</td><td><code>/approvals/revise</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Очередь</td><td align="left" valign="top" width="25%">Поиск, фильтры и список заявок компании, досту&shy;пных согла&shy;сующему.</td><td align="left" valign="top" width="50%"><code>/approvals</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Проверка мате&shy;риалов</td><td align="left" valign="top" width="25%">Посети&shy;тели, докуме&shy;нты, автомо&shy;били, прини&shy;мающий сотру&shy;дник и условия визита.</td><td align="left" valign="top" width="50%"><code>/approvals/view</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Согла&shy;совать</td><td align="left" valign="top" width="25%">Решение и выпуск пропуска в транза&shy;кции.</td><td align="left" valign="top" width="50%"><code>/approvals/approve</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Откло&shy;нить</td><td align="left" valign="top" width="25%">Отказ с обяза&shy;тельной причиной.</td><td align="left" valign="top" width="50%"><code>/approvals/reject</code></td></tr>
+<tr><td align="left" valign="top" width="25%">На дорабо&shy;тку</td><td align="left" valign="top" width="25%">Возврат с замеча&shy;нием для инициа&shy;тора.</td><td align="left" valign="top" width="50%"><code>/approvals/revise</code></td></tr>
 </tbody>
 </table>
 
@@ -550,16 +554,16 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="230">Функция</th>
-<th align="left" width="520">Что делает пользователь</th>
-<th align="left" width="250">Адрес</th>
+<th width="250" align="left">Функция</th>
+<th width="250" align="left">Что делает пользователь</th>
+<th width="500" align="left">Адрес</th>
 </tr></thead>
 <tbody>
-<tr><td>Реестр</td><td>Поиск, фильтры статусов и общий счётчик доступных пропусков.</td><td><code>/passes</code></td></tr>
-<tr><td>Карточка</td><td>Срок, тип доступа, посетители и транспорт, история фактических событий.</td><td><code>/passes/view</code></td></tr>
-<tr><td>Аннулирование</td><td>Отзыв действующего допуска с основанием при наличии разрешения.</td><td><code>/passes/revoke</code></td></tr>
-<tr><td>Истечение</td><td>Сроки контролируются приложением и фоновой задачей.</td><td><code>/passes</code></td></tr>
-<tr><td>Разовый визит</td><td>Использование допуска учитывает выход всех участников и транспорта.</td><td><code>/passes/view</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Реестр</td><td align="left" valign="top" width="25%">Поиск, фильтры статусов и общий счётчик досту&shy;пных пропу&shy;сков.</td><td align="left" valign="top" width="50%"><code>/passes</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Карточка</td><td align="left" valign="top" width="25%">Срок, тип доступа, посети&shy;тели и тра&shy;нспорт, история факти&shy;ческих событий.</td><td align="left" valign="top" width="50%"><code>/passes/view</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Аннули&shy;рование</td><td align="left" valign="top" width="25%">Отзыв действующего допуска с основа&shy;нием при наличии разре&shy;шения.</td><td align="left" valign="top" width="50%"><code>/passes/revoke</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Истече&shy;ние</td><td align="left" valign="top" width="25%">Сроки контро&shy;лирую&shy;тся прило&shy;жением и фоновой задачей.</td><td align="left" valign="top" width="50%"><code>/passes</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Разовый визит</td><td align="left" valign="top" width="25%">Испо&shy;льзова&shy;ние допуска учиты&shy;вает выход всех уча&shy;стников и тра&shy;нспорта.</td><td align="left" valign="top" width="50%"><code>/passes/view</code></td></tr>
 </tbody>
 </table>
 
@@ -570,17 +574,17 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="230">Функция</th>
-<th align="left" width="520">Что делает пользователь</th>
-<th align="left" width="250">Адрес</th>
+<th width="250" align="left">Функция</th>
+<th width="250" align="left">Что делает пользователь</th>
+<th width="500" align="left">Адрес</th>
 </tr></thead>
 <tbody>
-<tr><td>Выбор поста</td><td>Показываются только назначенные охраннику КПП.</td><td><code>/kpp</code></td></tr>
-<tr><td>Поиск</td><td>Проверка номера пропуска, посетителя и транспорта в доступном контуре.</td><td><code>/kpp</code></td></tr>
-<tr><td>Проверка визита</td><td>Состав, сроки, ограничения, документы и вложения после выпуска пропуска.</td><td><code>/kpp/view</code></td></tr>
-<tr><td>Индивидуальная отметка</td><td>Вход или выход человека, въезд или выезд машины.</td><td><code>/kpp/event</code></td></tr>
-<tr><td>Групповая отметка</td><td>Вход или выход состава пропуска без двойной записи одного события.</td><td><code>/kpp/group-event</code></td></tr>
-<tr><td>Обновление списка</td><td>Актуализация рабочего списка КПП без смены компании или расширения прав.</td><td><code>/kpp</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Выбор поста</td><td align="left" valign="top" width="25%">Показы&shy;ваются только назна&shy;ченные охра&shy;ннику КПП.</td><td align="left" valign="top" width="50%"><code>/kpp</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Поиск</td><td align="left" valign="top" width="25%">Проверка номера пропуска, посети&shy;теля и тра&shy;нспорта в досту&shy;пном контуре.</td><td align="left" valign="top" width="50%"><code>/kpp</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Проверка визита</td><td align="left" valign="top" width="25%">Состав, сроки, ограни&shy;чения, докуме&shy;нты и вложения после выпуска пропуска.</td><td align="left" valign="top" width="50%"><code>/kpp/view</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Индиви&shy;дуа&shy;льная отметка</td><td align="left" valign="top" width="25%">Вход или выход человека, въезд или выезд машины.</td><td align="left" valign="top" width="50%"><code>/kpp/event</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Группо&shy;вая отметка</td><td align="left" valign="top" width="25%">Вход или выход состава пропуска без двойной записи одного события.</td><td align="left" valign="top" width="50%"><code>/kpp/group-event</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Обно&shy;вление списка</td><td align="left" valign="top" width="25%">Актуа&shy;лизация рабочего списка КПП без смены компании или расши&shy;рения прав.</td><td align="left" valign="top" width="50%"><code>/kpp</code></td></tr>
 </tbody>
 </table>
 
@@ -591,16 +595,16 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="230">Функция</th>
-<th align="left" width="520">Что делает пользователь</th>
-<th align="left" width="250">Адрес</th>
+<th width="250" align="left">Функция</th>
+<th width="250" align="left">Что делает пользователь</th>
+<th width="500" align="left">Адрес</th>
 </tr></thead>
 <tbody>
-<tr><td>Файлы</td><td>PDF, JPEG и PNG, не более 10 файлов и 50 МБ на заявку; один файл до 10 МБ с поправкой на лимит хостинга.</td><td><code>/files/upload</code></td></tr>
-<tr><td>Скачивание</td><td>Выдача через авторизованный контроллер; публичной ссылки на приватную папку нет.</td><td><code>/files/download</code></td></tr>
-<tr><td>Удаление вложения</td><td>Только в разрешённом состоянии заявки с проверкой прав.</td><td><code>/files/delete</code></td></tr>
-<tr><td>Уведомления</td><td>Новые заявки, решения, доработка и напоминания об окончании пропуска.</td><td><code>/notifications</code></td></tr>
-<tr><td>Прочитано</td><td>Пользователь отмечает только собственные сообщения.</td><td><code>/notifications/read</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Файлы</td><td align="left" valign="top" width="25%">PDF, JPEG и PNG, не более 10 файлов и 50 МБ на заявку; один файл до 10 МБ с попра&shy;вкой на лимит хостинга.</td><td align="left" valign="top" width="50%"><code>/files/upload</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Скачи&shy;вание</td><td align="left" valign="top" width="25%">Выдача через автори&shy;зова&shy;нный контро&shy;ллер; публи&shy;чной ссылки на прива&shy;тную папку нет.</td><td align="left" valign="top" width="50%"><code>/files/download</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Удаление вложения</td><td align="left" valign="top" width="25%">Только в разре&shy;шённом состоя&shy;нии заявки с прове&shy;ркой прав.</td><td align="left" valign="top" width="50%"><code>/files/delete</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Уведо&shy;мления</td><td align="left" valign="top" width="25%">Новые заявки, решения, дорабо&shy;тка и напоми&shy;нания об оконча&shy;нии пропуска.</td><td align="left" valign="top" width="50%"><code>/notifications</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Прочи&shy;тано</td><td align="left" valign="top" width="25%">Пользо&shy;ватель отмечает только собственные сообще&shy;ния.</td><td align="left" valign="top" width="50%"><code>/notifications/read</code></td></tr>
 </tbody>
 </table>
 
@@ -611,16 +615,16 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="230">Функция</th>
-<th align="left" width="520">Что делает пользователь</th>
-<th align="left" width="250">Адрес</th>
+<th width="250" align="left">Функция</th>
+<th width="250" align="left">Что делает пользователь</th>
+<th width="500" align="left">Адрес</th>
 </tr></thead>
 <tbody>
-<tr><td>Заявки</td><td>Данные визитов, статусы, инициаторы и согласующие.</td><td><code>/journals/requests</code></td></tr>
-<tr><td>Посещения</td><td>Люди, документы, время, входы и выходы, КПП и охранник.</td><td><code>/journals/visits</code></td></tr>
-<tr><td>Транспорт</td><td>Автомобили, водители, прицепы, груз, въезды и выезды.</td><td><code>/journals/transport</code></td></tr>
-<tr><td>Аудит</td><td>Действия пользователей с проверкой административного права.</td><td><code>/journals/audit</code></td></tr>
-<tr><td>CSV и печать</td><td>Отдельное разрешение journal.print; выгрузка учитывает всю выборку фильтров.</td><td><code>/journals/requests</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Заявки</td><td align="left" valign="top" width="25%">Данные визитов, статусы, инициа&shy;торы и согла&shy;сующие.</td><td align="left" valign="top" width="50%"><code>/journals/requests</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Посеще&shy;ния</td><td align="left" valign="top" width="25%">Люди, докуме&shy;нты, время, входы и выходы, КПП и охранник.</td><td align="left" valign="top" width="50%"><code>/journals/visits</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Тра&shy;нспорт</td><td align="left" valign="top" width="25%">Автомо&shy;били, водители, прицепы, груз, въезды и выезды.</td><td align="left" valign="top" width="50%"><code>/journals/transport</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Аудит</td><td align="left" valign="top" width="25%">Действия пользо&shy;вателей с прове&shy;ркой админи&shy;страти&shy;вного права.</td><td align="left" valign="top" width="50%"><code>/journals/audit</code></td></tr>
+<tr><td align="left" valign="top" width="25%">CSV и печать</td><td align="left" valign="top" width="25%">Отде&shy;льное разре&shy;шение journal.print; выгрузка учиты&shy;вает всю выборку фильтров.</td><td align="left" valign="top" width="50%"><code>/journals/requests</code></td></tr>
 </tbody>
 </table>
 
@@ -645,24 +649,24 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="230">Инструмент</th>
-<th align="left" width="520">Назначение</th>
-<th align="left" width="250">Адрес</th>
+<th width="250" align="left">Инструмент</th>
+<th width="250" align="left">Назначение</th>
+<th width="500" align="left">Адрес</th>
 </tr></thead>
 <tbody>
-<tr><td>Компании</td><td>Создание и изменение реквизитов, активности, ролей компании и её первого администратора.</td><td><code>/admin/companies</code></td></tr>
-<tr><td>Пользователи</td><td>Реестр, поиск и фильтры учётных записей доступной компании или платформы.</td><td><code>/admin/users</code></td></tr>
-<tr><td>Новый сотрудник</td><td>Создание учётной записи, назначение роли, площадок и КПП.</td><td><code>/admin/users/create</code></td></tr>
-<tr><td>Карточка сотрудника</td><td>Изменение имени, контактов, роли, назначений и пароля по правам администратора.</td><td><code>/admin/users/edit</code></td></tr>
-<tr><td>Блокировка</td><td>Включение и отключение пользователя; прежняя сессия после изменения прав отзывается.</td><td><code>/admin/users/toggle</code></td></tr>
-<tr><td>Роли и разрешения</td><td>Просмотр матрицы существующих ролей; выбор роли в карточке пользователя.</td><td><code>/admin/roles</code></td></tr>
-<tr><td>Площадки</td><td>Создание и изменение филиалов, адресов и контактов.</td><td><code>/admin/branches</code></td></tr>
-<tr><td>КПП</td><td>Создание и изменение постов, типа прохода и площадки.</td><td><code>/admin/checkpoints</code></td></tr>
-<tr><td>Здания</td><td>Привязка здания к площадке, активность и название.</td><td><code>/admin/buildings</code></td></tr>
-<tr><td>Помещения</td><td>Отдельный список и форма комнат в зданиях.</td><td><code>/admin/rooms/save</code></td></tr>
-<tr><td>Цели визита</td><td>Справочник для выбора в заявках.</td><td><code>/admin/purposes</code></td></tr>
-<tr><td>Аудит</td><td>Действия в контуре доступа пользователя.</td><td><code>/journals/audit</code></td></tr>
-<tr><td>Журнал ошибок</td><td>Просмотр диагностики и очистка администратором платформы; в публичном демо показываются примеры.</td><td><code>/journals/errors</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Компании</td><td align="left" valign="top" width="25%">Создание и измене&shy;ние рекви&shy;зитов, акти&shy;вности, ролей компании и её первого админи&shy;стра&shy;тора.</td><td align="left" valign="top" width="50%"><code>/admin/companies</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Пользо&shy;ватели</td><td align="left" valign="top" width="25%">Реестр, поиск и фильтры учётных записей досту&shy;пной компании или платфо&shy;рмы.</td><td align="left" valign="top" width="50%"><code>/admin/users</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Новый сотру&shy;дник</td><td align="left" valign="top" width="25%">Создание учётной записи, назна&shy;чение роли, площадок и КПП.</td><td align="left" valign="top" width="50%"><code>/admin/users/create</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Карточка сотру&shy;дника</td><td align="left" valign="top" width="25%">Измене&shy;ние имени, конта&shy;ктов, роли, назна&shy;чений и пароля по правам админи&shy;стра&shy;тора.</td><td align="left" valign="top" width="50%"><code>/admin/users/edit</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Блоки&shy;ровка</td><td align="left" valign="top" width="25%">Включе&shy;ние и отклю&shy;чение пользо&shy;вателя; прежняя сессия после измене&shy;ния прав отзы&shy;вается.</td><td align="left" valign="top" width="50%"><code>/admin/users/toggle</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Роли и разре&shy;шения</td><td align="left" valign="top" width="25%">Просмотр матрицы суще&shy;ствую&shy;щих ролей; выбор роли в карточке пользо&shy;вателя.</td><td align="left" valign="top" width="50%"><code>/admin/roles</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Площадки</td><td align="left" valign="top" width="25%">Создание и измене&shy;ние филиалов, адресов и конта&shy;ктов.</td><td align="left" valign="top" width="50%"><code>/admin/branches</code></td></tr>
+<tr><td align="left" valign="top" width="25%">КПП</td><td align="left" valign="top" width="25%">Создание и измене&shy;ние постов, типа прохода и площадки.</td><td align="left" valign="top" width="50%"><code>/admin/checkpoints</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Здания</td><td align="left" valign="top" width="25%">Привязка здания к площадке, акти&shy;вность и название.</td><td align="left" valign="top" width="50%"><code>/admin/buildings</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Помеще&shy;ния</td><td align="left" valign="top" width="25%">Отде&shy;льный список и форма комнат в зданиях.</td><td align="left" valign="top" width="50%"><code>/admin/rooms/save</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Цели визита</td><td align="left" valign="top" width="25%">Справо&shy;чник для выбора в заявках.</td><td align="left" valign="top" width="50%"><code>/admin/purposes</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Аудит</td><td align="left" valign="top" width="25%">Действия в контуре доступа пользо&shy;вателя.</td><td align="left" valign="top" width="50%"><code>/journals/audit</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Журнал ошибок</td><td align="left" valign="top" width="25%">Просмотр диагно&shy;стики и очистка админи&shy;страто&shy;ром платфо&shy;рмы; в публи&shy;чном демо показы&shy;ваются примеры.</td><td align="left" valign="top" width="50%"><code>/journals/errors</code></td></tr>
 </tbody>
 </table>
 
@@ -673,18 +677,18 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="400">Метод и адрес</th>
-<th align="left" width="600">Результат</th>
+<th width="330" align="left">Метод и адрес</th>
+<th width="670" align="left">Результат</th>
 </tr></thead>
 <tbody>
-<tr><td><code>POST /admin/users/save</code></td><td>Создаёт или изменяет пользователя, роль и назначения на площадки и КПП.</td></tr>
-<tr><td><code>POST /admin/users/toggle</code></td><td>Включает или блокирует пользователя с проверкой административных ограничений.</td></tr>
-<tr><td><code>POST /admin/branches/save</code></td><td>Сохраняет площадку текущей компании.</td></tr>
-<tr><td><code>POST /admin/checkpoints/save</code></td><td>Сохраняет КПП с проверкой компании и площадки.</td></tr>
-<tr><td><code>POST /admin/buildings/save</code></td><td>Сохраняет здание в разрешённой площадке.</td></tr>
-<tr><td><code>POST /admin/rooms/save</code></td><td>Сохраняет помещение в разрешённом здании.</td></tr>
-<tr><td><code>POST /admin/purposes/save</code></td><td>Сохраняет цель визита.</td></tr>
-<tr><td><code>POST /admin/companies/save</code></td><td>Создаёт или изменяет компанию; при создании формирует её роли и администратора.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>POST /admin/users/save</code></td><td align="left" valign="top" width="67%">Создаёт или изменяет пользо&shy;вателя, роль и назна&shy;чения на площадки и КПП.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>POST /admin/users/toggle</code></td><td align="left" valign="top" width="67%">Включает или блоки&shy;рует пользо&shy;вателя с прове&shy;ркой админи&shy;страти&shy;вных ограни&shy;чений.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>POST /admin/branches/save</code></td><td align="left" valign="top" width="67%">Сохра&shy;няет площадку текущей компании.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>POST /admin/checkpoints/save</code></td><td align="left" valign="top" width="67%">Сохра&shy;няет КПП с прове&shy;ркой компании и площадки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>POST /admin/buildings/save</code></td><td align="left" valign="top" width="67%">Сохра&shy;няет здание в разре&shy;шённой площадке.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>POST /admin/rooms/save</code></td><td align="left" valign="top" width="67%">Сохра&shy;няет помеще&shy;ние в разре&shy;шённом здании.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>POST /admin/purposes/save</code></td><td align="left" valign="top" width="67%">Сохра&shy;няет цель визита.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>POST /admin/companies/save</code></td><td align="left" valign="top" width="67%">Создаёт или изменяет компанию; при создании форми&shy;рует её роли и админи&shy;стра&shy;тора.</td></tr>
 </tbody>
 </table>
 
@@ -700,25 +704,27 @@
 
 ## 🔧 Компоненты
 
+Обработчики ведут заявку от создания до решения на КПП и сохраняют действия участников в журнале.
+
 <table width="100%">
 <thead><tr>
-<th align="left" width="330">Компонент</th>
-<th align="left" width="670">Назначение</th>
+<th width="330" align="left">Компонент</th>
+<th width="670" align="left">Назначение</th>
 </tr></thead>
 <tbody>
-<tr><td><code>index.php</code></td><td>Маршрутизация запросов, загрузка конфигурации, защита сессии и демонстрационного режима.</td></tr>
-<tr><td><code>core/Auth.php</code></td><td>Вход, права, ограничение контуров и срок сессии.</td></tr>
-<tr><td><code>core/Branding.php</code></td><td>Название текущей компании и контекст оформления кабинета.</td></tr>
-<tr><td><code>core/DB.php</code></td><td>Подготовленные SQL-запросы и транзакции.</td></tr>
-<tr><td><code>core/helpers.php</code></td><td>Формы, проверки, пагинация, статусы, события и уведомления.</td></tr>
-<tr><td><code>core/Installer.php / core/InstallDemo.php</code></td><td>Мастер новой установки и генератор обычных вымышленных примеров.</td></tr>
-<tr><td><code>core/Storage.php / core/attachments.php</code></td><td>Приватное хранилище, HTTP-проверка защиты, лимиты и выдача вложений.</td></tr>
-<tr><td><code>core/Demo.php</code></td><td>Отдельный публичный режим просмотра с серверным запретом изменений.</td></tr>
-<tr><td><code>core/Attribution.php</code></td><td>Локальная проверка подписанных сведений разработчика.</td></tr>
-<tr><td><code>core/error_handler.php</code></td><td>Приватная диагностика PHP и ограниченный приём клиентских ошибок.</td></tr>
-<tr><td><code>config/</code></td><td>Безопасная загрузка внешних настроек, проверки путей и окружения.</td></tr>
-<tr><td><code>modules/ / views/</code></td><td>Контроллеры и представления реализованных разделов.</td></tr>
-<tr><td><code>database/ / migrations/</code></td><td>Чистая схема новой установки и отдельные существующие миграции.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>index.php</code></td><td align="left" valign="top" width="67%">Маршру&shy;тизация запросов, загрузка конфи&shy;гурации, защита сессии и демо&shy;нстра&shy;цио&shy;нного режима.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>core/Auth.php</code></td><td align="left" valign="top" width="67%">Вход, права, ограни&shy;чение контуров и срок сессии.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>core/Branding.php</code></td><td align="left" valign="top" width="67%">Название текущей компании и контекст офо&shy;рмления кабинета.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>core/DB.php</code></td><td align="left" valign="top" width="67%">Подго&shy;товле&shy;нные SQL-запросы и транза&shy;кции.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>core/helpers.php</code></td><td align="left" valign="top" width="67%">Формы, проверки, пагина&shy;ция, статусы, события и уведо&shy;мления.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>core/Installer.php / core/InstallDemo.php</code></td><td align="left" valign="top" width="67%">Мастер новой устано&shy;вки и генера&shy;тор обычных вымы&shy;шленных примеров.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>core/Storage.php / core/attachments.php</code></td><td align="left" valign="top" width="67%">Прива&shy;тное храни&shy;лище, HTTP-проверка защиты, лимиты и выдача вложений.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>core/Demo.php</code></td><td align="left" valign="top" width="67%">Отде&shy;льный публи&shy;чный режим просмо&shy;тра с серве&shy;рным запретом измене&shy;ний.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>core/Attribution.php</code></td><td align="left" valign="top" width="67%">Лока&shy;льная проверка подпи&shy;санных сведений разра&shy;ботчика.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>core/error_handler.php</code></td><td align="left" valign="top" width="67%">Прива&shy;тная диагно&shy;стика PHP и ограни&shy;ченный приём клие&shy;нтских ошибок.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>config/</code></td><td align="left" valign="top" width="67%">Безопа&shy;сная загрузка внешних настроек, проверки путей и окруже&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>modules/ / views/</code></td><td align="left" valign="top" width="67%">Контро&shy;ллеры и пре&shy;дста&shy;вления реали&shy;зова&shy;нных разделов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>database/ / migrations/</code></td><td align="left" valign="top" width="67%">Чистая схема новой устано&shy;вки и отде&shy;льные суще&shy;ствую&shy;щие миграции.</td></tr>
 </tbody>
 </table>
 
@@ -727,16 +733,16 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="400">Сценарий</th>
-<th align="left" width="600">Назначение</th>
+<th width="330" align="left">Сценарий</th>
+<th width="670" align="left">Назначение</th>
 </tr></thead>
 <tbody>
-<tr><td><a href="assets/js/demo-mode.js">assets/js/demo-mode.js</a></td><td>Выбор публичного кабинета и подсказки режима просмотра.</td></tr>
-<tr><td><a href="assets/js/error-capture.js">assets/js/error-capture.js</a></td><td>Ограниченная передача клиентских ошибок в защищённый обработчик.</td></tr>
-<tr><td><a href="assets/js/help.js">assets/js/help.js</a></td><td>Поиск по руководству и навигация между его разделами.</td></tr>
-<tr><td><a href="assets/js/installer.js">assets/js/installer.js</a></td><td>Переключатели пароля и хранилища, защита повторной отправки установки.</td></tr>
-<tr><td><a href="assets/js/kpp-refresh.js">assets/js/kpp-refresh.js</a></td><td>Обновление списка рабочего места КПП.</td></tr>
-<tr><td><a href="assets/js/table-controls.js">assets/js/table-controls.js</a></td><td>Переходы при выборе числа записей на странице.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="assets/js/demo-mode.js"><code>demo-mode.js</code></a></td><td align="left" valign="top" width="67%">Выбор публи&shy;чного кабинета и подска&shy;зки режима просмо&shy;тра.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="assets/js/error-capture.js"><code>error-capture.js</code></a></td><td align="left" valign="top" width="67%">Ограни&shy;ченная передача клие&shy;нтских ошибок в защищё&shy;нный обрабо&shy;тчик.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="assets/js/help.js">assets/js/help.js</a></td><td align="left" valign="top" width="67%">Поиск по руково&shy;дству и навига&shy;ция между его разде&shy;лами.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="assets/js/installer.js"><code>installer.js</code></a></td><td align="left" valign="top" width="67%">Пере&shy;ключа&shy;тели пароля и храни&shy;лища, защита повто&shy;рной отправки устано&shy;вки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="assets/js/kpp-refresh.js"><code>kpp-refresh.js</code></a></td><td align="left" valign="top" width="67%">Обно&shy;вление списка рабочего места КПП.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="assets/js/table-controls.js"><code>table-controls.js</code></a></td><td align="left" valign="top" width="67%">Переходы при выборе числа записей на странице.</td></tr>
 </tbody>
 </table>
 
@@ -749,15 +755,15 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="260">Скрипт</th>
-<th align="left" width="300">Кто и как запускает</th>
-<th align="left" width="440">Вход и результат</th>
+<th width="250" align="left">Скрипт</th>
+<th width="250" align="left">Кто и как запускает</th>
+<th width="500" align="left">Вход и результат</th>
 </tr></thead>
 <tbody>
-<tr><td><a href="bin/install.php">bin/install.php</a></td><td>Администратор через PHP CLI</td><td>Проверяет пустую БД и настройки, принимает данные первого администратора, устанавливает схему.</td></tr>
-<tr><td><a href="bin/check.php">bin/check.php</a></td><td>Администратор при установке и обслуживании</td><td>Проверяет PHP, хранилище и доступ к базе без вывода паролей.</td></tr>
-<tr><td><a href="bin/seed-demo.php">bin/seed-demo.php</a></td><td>Оператор отдельной публичной демонстрации</td><td>Требует явного имени пустой demo-БД и подтверждения; создаёт вымышленный набор, не накладывает его поверх рабочих данных.</td></tr>
-<tr><td><a href="bin/housekeeping.php">bin/housekeeping.php</a></td><td>Расписание хостинга либо администратор</td><td>Сроки пропусков, идемпотентные напоминания и очистка старых бесхозных вложений; есть dry-run.</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="bin/install.php">bin/install.php</a></td><td align="left" valign="top" width="25%">Админи&shy;стратор через PHP CLI</td><td align="left" valign="top" width="50%">Прове&shy;ряет пустую БД и настройки, прини&shy;мает данные первого админи&shy;стра&shy;тора, устана&shy;вливает схему.</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="bin/check.php">bin/check.php</a></td><td align="left" valign="top" width="25%">Админи&shy;стратор при устано&shy;вке и обслу&shy;живании</td><td align="left" valign="top" width="50%">Прове&shy;ряет PHP, храни&shy;лище и доступ к базе без вывода паролей.</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="bin/seed-demo.php">bin/seed-demo.php</a></td><td align="left" valign="top" width="25%">Оператор отде&shy;льной публи&shy;чной демо&shy;нстра&shy;ции</td><td align="left" valign="top" width="50%">Требует явного имени пустой demo-БД и подтве&shy;рждения; создаёт вымы&shy;шленный набор, не накла&shy;дывает его поверх рабочих данных.</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="bin/housekeeping.php"><code>housekeeping.php</code></a></td><td align="left" valign="top" width="25%">Распи&shy;сание хостинга либо админи&shy;стратор</td><td align="left" valign="top" width="50%">Сроки пропу&shy;сков, идемпо&shy;тентные напоми&shy;нания и очистка старых бесхо&shy;зных вложений; есть dry-run.</td></tr>
 </tbody>
 </table>
 
@@ -774,7 +780,7 @@
 <th align="left" width="390">Назначение</th>
 </tr></thead>
 <tbody>
-<tr><td>Каждый час в 00 минут</td><td><code>0 * * * *</code></td><td><code>php /путь/к/сайту/bin/housekeeping.php</code></td><td>Синхронизация истечения, напоминания за 0–3 дня и очистка бесхозных файлов старше 24 часов.</td></tr>
+<tr><td align="left" valign="top">Каждый час в 00 минут</td><td align="left" valign="top"><code>0 * * * *</code></td><td align="left" valign="top"><code>php /путь/к/сайту/bin/housekeeping.php</code></td><td align="left" valign="top">Синхро&shy;низация истече&shy;ния, напоми&shy;нания за 0–3 дня и очистка бесхо&shy;зных файлов старше 24 часов.</td></tr>
 </tbody>
 </table>
 
@@ -788,42 +794,42 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="460">Результат</th>
-<th align="left" width="290">Контроллер</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Результат</th>
+<th width="500" align="left">Контроллер</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/</code></td><td>Открывает стартовую страницу с учётом авторизации пользователя.</td><td><a href="modules/auth/authController.php">modules/auth/authController.php</a> → <code>dashboard</code></td></tr>
-<tr><td><code>/login</code></td><td>Показывает форму входа; в публичной демонстрации — выбор компании и кабинета.</td><td><a href="modules/auth/authController.php">modules/auth/authController.php</a> → <code>login_form</code></td></tr>
-<tr><td><code>/403</code></td><td>Показывает страницу отказа в доступе.</td><td><a href="modules/auth/authController.php">modules/auth/authController.php</a> → <code>forbidden</code></td></tr>
-<tr><td><code>/dashboard</code></td><td>Показывает показатели и доступные действия текущей роли.</td><td><a href="modules/auth/authController.php">modules/auth/authController.php</a> → <code>dashboard</code></td></tr>
-<tr><td><code>/requests</code></td><td>Показывает доступные заявки с поиском, статусами и страницами.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/requests/create</code></td><td>Открывает форму новой заявки с посетителями, документами и транспортом.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>create_form</code></td></tr>
-<tr><td><code>/requests/edit</code></td><td>Открывает разрешённую для изменения заявку.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>edit_form</code></td></tr>
-<tr><td><code>/requests/view</code></td><td>Показывает карточку, участников, машины, вложения, комментарии и историю.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>view</code></td></tr>
-<tr><td><code>/requests/copy</code></td><td>Открывает новую форму на основе доступной заявки; копия сохраняется отдельным действием.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>copy</code></td></tr>
-<tr><td><code>/approvals</code></td><td>Показывает очередь заявок для согласования и фильтры.</td><td><a href="modules/approvals/approvalsController.php">modules/approvals/approvalsController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/approvals/view</code></td><td>Показывает материалы заявки и доступные решения согласующего.</td><td><a href="modules/approvals/approvalsController.php">modules/approvals/approvalsController.php</a> → <code>view</code></td></tr>
-<tr><td><code>/passes</code></td><td>Показывает реестр пропусков, поиск и фильтры состояний.</td><td><a href="modules/passes/passesController.php">modules/passes/passesController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/passes/view</code></td><td>Показывает состав пропуска, условия и историю проходов.</td><td><a href="modules/passes/passesController.php">modules/passes/passesController.php</a> → <code>view</code></td></tr>
-<tr><td><code>/kpp</code></td><td>Показывает рабочее место доступного КПП, посетителей и автомобили.</td><td><a href="modules/kpp/kppController.php">modules/kpp/kppController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/kpp/view</code></td><td>Показывает пропуск охране и индивидуальные или групповые действия.</td><td><a href="modules/kpp/kppController.php">modules/kpp/kppController.php</a> → <code>view</code></td></tr>
-<tr><td><code>/journals/requests</code></td><td>Показывает журнал заявок; разрешённый CSV учитывает фильтры и права.</td><td><a href="modules/journals/journalsController.php">modules/journals/journalsController.php</a> → <code>requests</code></td></tr>
-<tr><td><code>/journals/visits</code></td><td>Показывает события входа и выхода людей.</td><td><a href="modules/journals/journalsController.php">modules/journals/journalsController.php</a> → <code>visits</code></td></tr>
-<tr><td><code>/journals/transport</code></td><td>Показывает события въезда и выезда автомобилей.</td><td><a href="modules/journals/journalsController.php">modules/journals/journalsController.php</a> → <code>transport</code></td></tr>
-<tr><td><code>/journals/audit</code></td><td>Показывает аудит действий в разрешённом контуре.</td><td><a href="modules/journals/journalsController.php">modules/journals/journalsController.php</a> → <code>audit</code></td></tr>
-<tr><td><code>/journals/errors</code></td><td>Показывает журнал ошибок администратору платформы; публичное демо использует примеры.</td><td><a href="modules/errors/errorsController.php">modules/errors/errorsController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/notifications</code></td><td>Показывает уведомления текущего пользователя и доступные переходы.</td><td><a href="modules/notifications/notificationsController.php">modules/notifications/notificationsController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/files/download</code></td><td>Выдаёт разрешённое вложение после проверки пользователя, компании и заявки.</td><td><a href="modules/files/filesController.php">modules/files/filesController.php</a> → <code>download</code></td></tr>
-<tr><td><code>/admin/users</code></td><td>Показывает пользователей платформы либо текущей компании.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>users</code></td></tr>
-<tr><td><code>/admin/users/create</code></td><td>Открывает создание пользователя с ролью и назначениями.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>user_create_form</code></td></tr>
-<tr><td><code>/admin/users/edit</code></td><td>Открывает изменение пользователя, роли, активности и назначений.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>user_edit_form</code></td></tr>
-<tr><td><code>/admin/roles</code></td><td>Показывает роли и матрицу разрешений; назначение роли выполняется в карточке пользователя.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>roles</code></td></tr>
-<tr><td><code>/admin/branches</code></td><td>Показывает площадки и формы их создания и изменения.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>branches</code></td></tr>
-<tr><td><code>/admin/checkpoints</code></td><td>Показывает КПП, тип доступа и привязку к площадке.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>checkpoints</code></td></tr>
-<tr><td><code>/admin/buildings</code></td><td>Показывает здания и помещения с отдельными страницами списков.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>buildings</code></td></tr>
-<tr><td><code>/admin/purposes</code></td><td>Показывает цели визита и формы редактирования справочника.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>purposes</code></td></tr>
-<tr><td><code>/admin/companies</code></td><td>Показывает компании и формы управления для администратора платформы.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>companies</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/</code></td><td align="left" valign="top" width="25%">Откры&shy;вает старто&shy;вую страницу с учётом автори&shy;зации пользо&shy;вателя.</td><td align="left" valign="top" width="50%"><a href="modules/auth/authController.php"><code>authController.php</code></a> → <code>dashboard</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/login</code></td><td align="left" valign="top" width="25%">Показы&shy;вает форму входа; в публи&shy;чной демо&shy;нстра&shy;ции — выбор компании и кабинета.</td><td align="left" valign="top" width="50%"><a href="modules/auth/authController.php"><code>authController.php</code></a> → <code>login_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/403</code></td><td align="left" valign="top" width="25%">Показы&shy;вает страницу отказа в доступе.</td><td align="left" valign="top" width="50%"><a href="modules/auth/authController.php"><code>authController.php</code></a> → <code>forbidden</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/dashboard</code></td><td align="left" valign="top" width="25%">Показы&shy;вает показа&shy;тели и досту&shy;пные действия текущей роли.</td><td align="left" valign="top" width="50%"><a href="modules/auth/authController.php"><code>authController.php</code></a> → <code>dashboard</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests</code></td><td align="left" valign="top" width="25%">Показы&shy;вает досту&shy;пные заявки с поиском, стату&shy;сами и страни&shy;цами.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/create</code></td><td align="left" valign="top" width="25%">Откры&shy;вает форму новой заявки с посети&shy;телями, докуме&shy;нтами и тра&shy;нспо&shy;ртом.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>create_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/edit</code></td><td align="left" valign="top" width="25%">Откры&shy;вает разре&shy;шённую для измене&shy;ния заявку.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>edit_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/view</code></td><td align="left" valign="top" width="25%">Показы&shy;вает карточку, уча&shy;стников, машины, вложения, комме&shy;нтарии и историю.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>view</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/copy</code></td><td align="left" valign="top" width="25%">Откры&shy;вает новую форму на основе досту&shy;пной заявки; копия сохра&shy;няется отде&shy;льным действием.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>copy</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/approvals</code></td><td align="left" valign="top" width="25%">Показы&shy;вает очередь заявок для согла&shy;сования и фильтры.</td><td align="left" valign="top" width="50%"><a href="modules/approvals/approvalsController.php"><code>approvalsController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/approvals/view</code></td><td align="left" valign="top" width="25%">Показы&shy;вает мате&shy;риалы заявки и досту&shy;пные решения согла&shy;сующего.</td><td align="left" valign="top" width="50%"><a href="modules/approvals/approvalsController.php"><code>approvalsController.php</code></a> → <code>view</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/passes</code></td><td align="left" valign="top" width="25%">Показы&shy;вает реестр пропу&shy;сков, поиск и фильтры состоя&shy;ний.</td><td align="left" valign="top" width="50%"><a href="modules/passes/passesController.php"><code>passesController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/passes/view</code></td><td align="left" valign="top" width="25%">Показы&shy;вает состав пропуска, условия и историю проходов.</td><td align="left" valign="top" width="50%"><a href="modules/passes/passesController.php"><code>passesController.php</code></a> → <code>view</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/kpp</code></td><td align="left" valign="top" width="25%">Показы&shy;вает рабочее место досту&shy;пного КПП, посети&shy;телей и автомо&shy;били.</td><td align="left" valign="top" width="50%"><a href="modules/kpp/kppController.php"><code>kppController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/kpp/view</code></td><td align="left" valign="top" width="25%">Показы&shy;вает пропуск охране и индиви&shy;дуа&shy;льные или группо&shy;вые действия.</td><td align="left" valign="top" width="50%"><a href="modules/kpp/kppController.php"><code>kppController.php</code></a> → <code>view</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/requests</code></td><td align="left" valign="top" width="25%">Показы&shy;вает журнал заявок; разре&shy;шённый CSV учиты&shy;вает фильтры и права.</td><td align="left" valign="top" width="50%"><a href="modules/journals/journalsController.php"><code>journalsController.php</code></a> → <code>requests</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/visits</code></td><td align="left" valign="top" width="25%">Показы&shy;вает события входа и выхода людей.</td><td align="left" valign="top" width="50%"><a href="modules/journals/journalsController.php"><code>journalsController.php</code></a> → <code>visits</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/transport</code></td><td align="left" valign="top" width="25%">Показы&shy;вает события въезда и выезда автомо&shy;билей.</td><td align="left" valign="top" width="50%"><a href="modules/journals/journalsController.php"><code>journalsController.php</code></a> → <code>transport</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/audit</code></td><td align="left" valign="top" width="25%">Показы&shy;вает аудит действий в разре&shy;шённом контуре.</td><td align="left" valign="top" width="50%"><a href="modules/journals/journalsController.php"><code>journalsController.php</code></a> → <code>audit</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/errors</code></td><td align="left" valign="top" width="25%">Показы&shy;вает журнал ошибок админи&shy;стра&shy;тору платфо&shy;рмы; публи&shy;чное демо испо&shy;льзует примеры.</td><td align="left" valign="top" width="50%"><a href="modules/errors/errorsController.php"><code>errorsController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/notifications</code></td><td align="left" valign="top" width="25%">Показы&shy;вает уведо&shy;мления текущего пользо&shy;вателя и досту&shy;пные переходы.</td><td align="left" valign="top" width="50%"><a href="modules/notifications/notificationsController.php"><code>notificationsController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/files/download</code></td><td align="left" valign="top" width="25%">Выдаёт разре&shy;шённое вложение после проверки пользо&shy;вателя, компании и заявки.</td><td align="left" valign="top" width="50%"><a href="modules/files/filesController.php"><code>filesController.php</code></a> → <code>download</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/users</code></td><td align="left" valign="top" width="25%">Показы&shy;вает пользо&shy;вателей платфо&shy;рмы либо текущей компании.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>users</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/users/create</code></td><td align="left" valign="top" width="25%">Откры&shy;вает создание пользо&shy;вателя с ролью и назна&shy;чениями.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>user_create_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/users/edit</code></td><td align="left" valign="top" width="25%">Откры&shy;вает измене&shy;ние пользо&shy;вателя, роли, акти&shy;вности и назна&shy;чений.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>user_edit_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/roles</code></td><td align="left" valign="top" width="25%">Показы&shy;вает роли и матрицу разре&shy;шений; назна&shy;чение роли выпо&shy;лняется в карточке пользо&shy;вателя.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>roles</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/branches</code></td><td align="left" valign="top" width="25%">Показы&shy;вает площадки и формы их создания и измене&shy;ния.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>branches</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/checkpoints</code></td><td align="left" valign="top" width="25%">Показы&shy;вает КПП, тип доступа и привязку к площадке.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>checkpoints</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/buildings</code></td><td align="left" valign="top" width="25%">Показы&shy;вает здания и помеще&shy;ния с отде&shy;льными страни&shy;цами списков.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>buildings</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/purposes</code></td><td align="left" valign="top" width="25%">Показы&shy;вает цели визита и формы реда&shy;ктиро&shy;вания справо&shy;чника.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>purposes</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/companies</code></td><td align="left" valign="top" width="25%">Показы&shy;вает компании и формы упра&shy;вления для админи&shy;стра&shy;тора платфо&shy;рмы.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>companies</code></td></tr>
 </tbody>
 </table>
 
@@ -834,38 +840,38 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="460">Результат</th>
-<th align="left" width="290">Контроллер</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Результат</th>
+<th width="500" align="left">Контроллер</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/login</code></td><td>Проверяет email и пароль, лимиты входа и создаёт сессию.</td><td><a href="modules/auth/authController.php">modules/auth/authController.php</a> → <code>login</code></td></tr>
-<tr><td><code>/logout</code></td><td>Завершает текущую сессию.</td><td><a href="modules/auth/authController.php">modules/auth/authController.php</a> → <code>logout</code></td></tr>
-<tr><td><code>/requests/create</code></td><td>Сохраняет новую заявку как черновик либо отправляет на согласование.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>create</code></td></tr>
-<tr><td><code>/requests/edit</code></td><td>Сохраняет разрешённые изменения и повторную подачу после доработки.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>edit</code></td></tr>
-<tr><td><code>/requests/submit</code></td><td>Отправляет черновик на согласование.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>submit</code></td></tr>
-<tr><td><code>/requests/cancel</code></td><td>Отменяет доступную заявку по правилам её состояния.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>cancel</code></td></tr>
-<tr><td><code>/requests/recall</code></td><td>Возвращает ожидающую согласования заявку в черновик.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>recall</code></td></tr>
-<tr><td><code>/requests/delete</code></td><td>Удаляет заявку при отдельном разрешении и допустимом состоянии.</td><td><a href="modules/requests/requestsController.php">modules/requests/requestsController.php</a> → <code>delete</code></td></tr>
-<tr><td><code>/approvals/approve</code></td><td>Согласовывает заявку и выпускает пропуск в транзакции.</td><td><a href="modules/approvals/approvalsController.php">modules/approvals/approvalsController.php</a> → <code>approve</code></td></tr>
-<tr><td><code>/approvals/reject</code></td><td>Отклоняет заявку с причиной.</td><td><a href="modules/approvals/approvalsController.php">modules/approvals/approvalsController.php</a> → <code>reject</code></td></tr>
-<tr><td><code>/approvals/revise</code></td><td>Возвращает заявку на доработку с замечанием.</td><td><a href="modules/approvals/approvalsController.php">modules/approvals/approvalsController.php</a> → <code>revise</code></td></tr>
-<tr><td><code>/passes/revoke</code></td><td>Аннулирует пропуск с указанием причины.</td><td><a href="modules/passes/passesController.php">modules/passes/passesController.php</a> → <code>revoke</code></td></tr>
-<tr><td><code>/kpp/event</code></td><td>Записывает индивидуальный проход или проезд с проверкой КПП и текущего состояния.</td><td><a href="modules/kpp/kppController.php">modules/kpp/kppController.php</a> → <code>event</code></td></tr>
-<tr><td><code>/kpp/group-event</code></td><td>Записывает вход или выход группы по пропуску без повторного учёта события.</td><td><a href="modules/kpp/kppController.php">modules/kpp/kppController.php</a> → <code>group_event</code></td></tr>
-<tr><td><code>/admin/users/save</code></td><td>Создаёт или изменяет пользователя, роль и назначения на площадки и КПП.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>user_save</code></td></tr>
-<tr><td><code>/admin/users/toggle</code></td><td>Включает или блокирует пользователя с проверкой административных ограничений.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>user_toggle</code></td></tr>
-<tr><td><code>/admin/branches/save</code></td><td>Сохраняет площадку текущей компании.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>branch_save</code></td></tr>
-<tr><td><code>/admin/checkpoints/save</code></td><td>Сохраняет КПП с проверкой компании и площадки.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>checkpoint_save</code></td></tr>
-<tr><td><code>/admin/buildings/save</code></td><td>Сохраняет здание в разрешённой площадке.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>building_save</code></td></tr>
-<tr><td><code>/admin/rooms/save</code></td><td>Сохраняет помещение в разрешённом здании.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>room_save</code></td></tr>
-<tr><td><code>/admin/purposes/save</code></td><td>Сохраняет цель визита.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>purpose_save</code></td></tr>
-<tr><td><code>/admin/companies/save</code></td><td>Создаёт или изменяет компанию; при создании формирует её роли и администратора.</td><td><a href="modules/admin/adminController.php">modules/admin/adminController.php</a> → <code>company_save</code></td></tr>
-<tr><td><code>/notifications/read</code></td><td>Отмечает прочитанными уведомления текущего пользователя.</td><td><a href="modules/notifications/notificationsController.php">modules/notifications/notificationsController.php</a> → <code>mark_read</code></td></tr>
-<tr><td><code>/files/upload</code></td><td>Проверяет содержимое PDF/JPEG/PNG, лимиты и сохраняет вложение в закрытой папке.</td><td><a href="modules/files/filesController.php">modules/files/filesController.php</a> → <code>upload</code></td></tr>
-<tr><td><code>/files/delete</code></td><td>Удаляет разрешённое вложение с согласованным изменением метаданных и файла.</td><td><a href="modules/files/filesController.php">modules/files/filesController.php</a> → <code>delete</code></td></tr>
-<tr><td><code>/errors/client</code></td><td>Принимает ограниченные CSRF-защищённые сообщения клиентских ошибок.</td><td><a href="modules/errors/errorsController.php">modules/errors/errorsController.php</a> → <code>client</code></td></tr>
-<tr><td><code>/journals/errors/clear</code></td><td>Очищает журнал ошибок только администратору платформы в рабочем режиме.</td><td><a href="modules/errors/errorsController.php">modules/errors/errorsController.php</a> → <code>clear</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/login</code></td><td align="left" valign="top" width="25%">Прове&shy;ряет email и пароль, лимиты входа и создаёт сессию.</td><td align="left" valign="top" width="50%"><a href="modules/auth/authController.php"><code>authController.php</code></a> → <code>login</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/logout</code></td><td align="left" valign="top" width="25%">Заве&shy;ршает текущую сессию.</td><td align="left" valign="top" width="50%"><a href="modules/auth/authController.php"><code>authController.php</code></a> → <code>logout</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/create</code></td><td align="left" valign="top" width="25%">Сохра&shy;няет новую заявку как черновик либо отпра&shy;вляет на согла&shy;сование.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>create</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/edit</code></td><td align="left" valign="top" width="25%">Сохра&shy;няет разре&shy;шённые измене&shy;ния и повто&shy;рную подачу после дорабо&shy;тки.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>edit</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/submit</code></td><td align="left" valign="top" width="25%">Отпра&shy;вляет черновик на согла&shy;сование.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>submit</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/cancel</code></td><td align="left" valign="top" width="25%">Отменяет досту&shy;пную заявку по правилам её состоя&shy;ния.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>cancel</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/recall</code></td><td align="left" valign="top" width="25%">Возвра&shy;щает ожидаю&shy;щую согла&shy;сования заявку в черновик.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>recall</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/delete</code></td><td align="left" valign="top" width="25%">Удаляет заявку при отде&shy;льном разре&shy;шении и допу&shy;стимом состоя&shy;нии.</td><td align="left" valign="top" width="50%"><a href="modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>delete</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/approvals/approve</code></td><td align="left" valign="top" width="25%">Согла&shy;совы&shy;вает заявку и выпу&shy;скает пропуск в транза&shy;кции.</td><td align="left" valign="top" width="50%"><a href="modules/approvals/approvalsController.php"><code>approvalsController.php</code></a> → <code>approve</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/approvals/reject</code></td><td align="left" valign="top" width="25%">Откло&shy;няет заявку с причиной.</td><td align="left" valign="top" width="50%"><a href="modules/approvals/approvalsController.php"><code>approvalsController.php</code></a> → <code>reject</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/approvals/revise</code></td><td align="left" valign="top" width="25%">Возвра&shy;щает заявку на дорабо&shy;тку с замеча&shy;нием.</td><td align="left" valign="top" width="50%"><a href="modules/approvals/approvalsController.php"><code>approvalsController.php</code></a> → <code>revise</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/passes/revoke</code></td><td align="left" valign="top" width="25%">Аннули&shy;рует пропуск с указа&shy;нием причины.</td><td align="left" valign="top" width="50%"><a href="modules/passes/passesController.php"><code>passesController.php</code></a> → <code>revoke</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/kpp/event</code></td><td align="left" valign="top" width="25%">Записы&shy;вает индиви&shy;дуа&shy;льный проход или проезд с прове&shy;ркой КПП и текущего состоя&shy;ния.</td><td align="left" valign="top" width="50%"><a href="modules/kpp/kppController.php"><code>kppController.php</code></a> → <code>event</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/kpp/group-event</code></td><td align="left" valign="top" width="25%">Записы&shy;вает вход или выход группы по пропуску без повто&shy;рного учёта события.</td><td align="left" valign="top" width="50%"><a href="modules/kpp/kppController.php"><code>kppController.php</code></a> → <code>group_event</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/users/save</code></td><td align="left" valign="top" width="25%">Создаёт или изменяет пользо&shy;вателя, роль и назна&shy;чения на площадки и КПП.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>user_save</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/users/toggle</code></td><td align="left" valign="top" width="25%">Включает или блоки&shy;рует пользо&shy;вателя с прове&shy;ркой админи&shy;страти&shy;вных ограни&shy;чений.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>user_toggle</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/branches/save</code></td><td align="left" valign="top" width="25%">Сохра&shy;няет площадку текущей компании.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>branch_save</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/checkpoints/save</code></td><td align="left" valign="top" width="25%">Сохра&shy;няет КПП с прове&shy;ркой компании и площадки.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>checkpoint_save</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/buildings/save</code></td><td align="left" valign="top" width="25%">Сохра&shy;няет здание в разре&shy;шённой площадке.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>building_save</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/rooms/save</code></td><td align="left" valign="top" width="25%">Сохра&shy;няет помеще&shy;ние в разре&shy;шённом здании.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>room_save</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/purposes/save</code></td><td align="left" valign="top" width="25%">Сохра&shy;няет цель визита.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>purpose_save</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/companies/save</code></td><td align="left" valign="top" width="25%">Создаёт или изменяет компанию; при создании форми&shy;рует её роли и админи&shy;стра&shy;тора.</td><td align="left" valign="top" width="50%"><a href="modules/admin/adminController.php"><code>adminController.php</code></a> → <code>company_save</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/notifications/read</code></td><td align="left" valign="top" width="25%">Отмечает прочи&shy;танными уведо&shy;мления текущего пользо&shy;вателя.</td><td align="left" valign="top" width="50%"><a href="modules/notifications/notificationsController.php"><code>notificationsController.php</code></a> → <code>mark_read</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/files/upload</code></td><td align="left" valign="top" width="25%">Прове&shy;ряет соде&shy;ржимое PDF/JPEG/PNG, лимиты и сохра&shy;няет вложение в закрытой папке.</td><td align="left" valign="top" width="50%"><a href="modules/files/filesController.php"><code>filesController.php</code></a> → <code>upload</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/files/delete</code></td><td align="left" valign="top" width="25%">Удаляет разре&shy;шённое вложение с согла&shy;сова&shy;нным измене&shy;нием метада&shy;нных и файла.</td><td align="left" valign="top" width="50%"><a href="modules/files/filesController.php"><code>filesController.php</code></a> → <code>delete</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/errors/client</code></td><td align="left" valign="top" width="25%">Прини&shy;мает ограни&shy;ченные CSRF-защищё&shy;нные сообще&shy;ния клие&shy;нтских ошибок.</td><td align="left" valign="top" width="50%"><a href="modules/errors/errorsController.php"><code>errorsController.php</code></a> → <code>client</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/errors/clear</code></td><td align="left" valign="top" width="25%">Очищает журнал ошибок только админи&shy;стра&shy;тору платфо&shy;рмы в рабочем режиме.</td><td align="left" valign="top" width="50%"><a href="modules/errors/errorsController.php"><code>errorsController.php</code></a> → <code>clear</code></td></tr>
 </tbody>
 </table>
 
@@ -876,16 +882,16 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="330">Группа</th>
-<th align="left" width="670">Размещение и назначение</th>
+<th width="330" align="left">Группа</th>
+<th width="670" align="left">Размещение и назначение</th>
 </tr></thead>
 <tbody>
-<tr><td>Пример внешних настроек</td><td><a href=".env.example">.env.example</a> — шаблон без рабочих секретов.</td></tr>
-<tr><td>Настройки установленной системы</td><td>Внешний .env или защищённый environment.php, созданный мастером; в Git не публикуется.</td></tr>
-<tr><td>Вложения</td><td>Закрытая папка attachments в приватном хранилище, метаданные в MySQL.</td></tr>
-<tr><td>Сессии и временные данные</td><td>Приватные каталоги системы; не часть репозитория.</td></tr>
-<tr><td>Логи и аудит</td><td>Аудит в БД, закрытые диагностические логи в хранилище; публичное демо не открывает телеметрию.</td></tr>
-<tr><td>Резервные копии</td><td>Оператор сохраняет БД, настройки и вложения по собственной политике и проверяет восстановление.</td></tr>
+<tr><td align="left" valign="top" width="33%">Пример внешних настроек</td><td align="left" valign="top" width="67%"><a href=".env.example">.env.example</a> — шаблон без рабочих секретов.</td></tr>
+<tr><td align="left" valign="top" width="33%">Настройки устано&shy;вленной системы</td><td align="left" valign="top" width="67%">Внешний .env или защищё&shy;нный environment.php, созда&shy;нный мастером; в Git не публи&shy;куется.</td></tr>
+<tr><td align="left" valign="top" width="33%">Вложения</td><td align="left" valign="top" width="67%">Закрытая папка attachments в прива&shy;тном храни&shy;лище, метада&shy;нные в MySQL.</td></tr>
+<tr><td align="left" valign="top" width="33%">Сессии и време&shy;нные данные</td><td align="left" valign="top" width="67%">Прива&shy;тные каталоги системы; не часть репози&shy;тория.</td></tr>
+<tr><td align="left" valign="top" width="33%">Логи и аудит</td><td align="left" valign="top" width="67%">Аудит в БД, закрытые диагно&shy;стиче&shy;ские логи в храни&shy;лище; публи&shy;чное демо не откры&shy;вает телеме&shy;трию.</td></tr>
+<tr><td align="left" valign="top" width="33%">Резе&shy;рвные копии</td><td align="left" valign="top" width="67%">Оператор сохра&shy;няет БД, настройки и вложения по собственной политике и прове&shy;ряет восста&shy;новле&shy;ние.</td></tr>
 </tbody>
 </table>
 
@@ -901,63 +907,39 @@
 
 ## 🧰 Технологии
 
-<p align="center"><a href="docs/assets/readme-technologies.svg"><img src="docs/assets/readme-technologies.svg" width="1000" alt="14 локальных логотипов технологий Пропуск.CRM"></a></p>
+PHP обрабатывает заявки и решения сотрудников КПП. Bootstrap оформляет формы, а MySQL хранит записи при выборе серверного хранилища.
 
-Панель показывает основные технологии, а в полной таблице перечислены также обязательные расширения и вложенные зависимости. Composer и Node.js для обычной веб-установки не нужны: браузерные библиотеки уже включены в поставку.
+<p align="center"><picture>
+  <source media="(max-width:600px)" srcset="docs/assets/technologies-mobile.svg">
+  <img src="docs/assets/technologies.svg" width="1028" alt="Технологии проекта">
+</picture></p>
 
 <details>
-<summary><strong>🧰 Технологии, версии и применение · 19 записей</strong></summary>
+<summary>Технология / Применение</summary>
 
 <table width="100%">
-<thead><tr>
-<th align="left" width="260">Технология</th>
-<th align="left" width="260">Версия или статус</th>
-<th align="left" width="480">Применение</th>
-</tr></thead>
+<thead><tr><th width="330" align="left">Технология</th><th width="670" align="left">Применение</th></tr></thead>
 <tbody>
-<tr><td>PHP</td><td><code>8.3+</code></td><td>Серверное приложение, сессии, проверки, загрузка и выдача файлов.</td></tr>
-<tr><td>MySQL /InnoDB</td><td><code>8.0+ /utf8mb4</code></td><td>Таблицы, связи, подготовленные запросы, транзакции и блокировки.</td></tr>
-<tr><td>PDO MySQL</td><td><code>Расширение PHP</code></td><td>Подключение к MySQL, параметризованные запросы.</td></tr>
-<tr><td>mbstring</td><td><code>Расширение PHP</code></td><td>UTF-8, ФИО и текстовые границы.</td></tr>
-<tr><td>fileinfo</td><td><code>Расширение PHP</code></td><td>Проверка MIME содержимого PDF/JPEG/PNG.</td></tr>
-<tr><td>OpenSSL /DOM</td><td><code>Расширения PHP</code></td><td>Подпись атрибуции и проверка HTML-ответа.</td></tr>
-<tr><td>session, JSON, filter, hash, ctype</td><td><code>Расширения PHP</code></td><td>Сессии, форматы, валидация, хеширование.</td></tr>
-<tr><td>JavaScript</td><td><code>Браузерный код без сборки</code></td><td>Формы заявок, таблицы, пост охраны, мастер и руководство.</td></tr>
-<tr><td>HTML5 /CSS3</td><td><code>Формы и стили</code></td><td>Адаптивный интерфейс кабинетов и входа.</td></tr>
-<tr><td>Bootstrap</td><td><code>5.3.2</code></td><td>Локальная библиотека интерфейса.</td></tr>
-<tr><td>Bootstrap Icons</td><td><code>1.11.3</code></td><td>Локальные иконки и шрифты.</td></tr>
-<tr><td>Popper</td><td><code>2.11.8, в Bootstrap bundle</code></td><td>Позиционирование выпадающих элементов.</td></tr>
-<tr><td>Nginx</td><td><code>Пример конфигурации в deploy/</code></td><td>HTTPS, маршруты и доступ к служебным папкам.</td></tr>
-<tr><td>Apache</td><td><code>Совместимый хостинг PHP</code></td><td>Rewrite и .htaccess, в том числе проверяемое внутреннее хранилище.</td></tr>
-<tr><td>Linux</td><td><code>Серверная операционная система</code></td><td>Файловые права, PHP-FPM и расписание хостинга.</td></tr>
-<tr><td>Python3</td><td><code>Проверки исходников и документации</code></td><td>Сверка схем, маршрутов, атрибуции и документации; для web-установки не нужен.</td></tr>
-<tr><td>Node.js</td><td><code>Проверка JavaScript в CI</code></td><td>Синтаксис браузерных скриптов; для web-установки не нужен.</td></tr>
-<tr><td>Git /GitHub</td><td><code>Исходники и релизы</code></td><td>Версии, файлы поставки и документация.</td></tr>
-<tr><td>GitHub Actions</td><td><code>Source checks /Documentation consistency</code></td><td>Проверки опубликованного коммита.</td></tr>
+<tr><td align="left" valign="top" width="33%">PHP</td><td align="left" valign="top" width="67%">Обраба&shy;тывает HTTP-запросы и форми&shy;рует страницы прило&shy;жения.</td></tr>
+<tr><td align="left" valign="top" width="33%">JavaScript</td><td align="left" valign="top" width="67%">Упра&shy;вляет интера&shy;кти&shy;вными элеме&shy;нтами в браузере.</td></tr>
+<tr><td align="left" valign="top" width="33%">Python</td><td align="left" valign="top" width="67%">Запу&shy;скает сценарии проверки и обрабо&shy;тки данных проекта.</td></tr>
+<tr><td align="left" valign="top" width="33%">HTML5</td><td align="left" valign="top" width="67%">Задаёт стру&shy;ктуру страниц и полей форм.</td></tr>
+<tr><td align="left" valign="top" width="33%">CSS3</td><td align="left" valign="top" width="67%">Офо&shy;рмляет страницы и адапти&shy;рует инте&shy;рфейс к ширине экрана.</td></tr>
+<tr><td align="left" valign="top" width="33%">Bootstrap</td><td align="left" valign="top" width="67%">Предо&shy;ста&shy;вляет стили элеме&shy;нтов инте&shy;рфейса и браузе&shy;рные компо&shy;ненты.</td></tr>
+<tr><td align="left" valign="top" width="33%">MySQL</td><td align="left" valign="top" width="67%">Хранит связа&shy;нные записи и выпо&shy;лняет SQL-запросы прило&shy;жения.</td></tr>
+<tr><td align="left" valign="top" width="33%">Linux</td><td align="left" valign="top" width="67%">Предо&shy;ста&shy;вляет среду выпо&shy;лнения PHP и серве&shy;рных задач.</td></tr>
+<tr><td align="left" valign="top" width="33%">Nginx</td><td align="left" valign="top" width="67%">Прини&shy;мает HTTP-запросы и обслу&shy;живает стати&shy;ческие ресурсы.</td></tr>
+<tr><td align="left" valign="top" width="33%">Apache</td><td align="left" valign="top" width="67%">Приме&shy;няет правила веб-сервера при разме&shy;щении прило&shy;жения в Apache.</td></tr>
+<tr><td align="left" valign="top" width="33%">Git</td><td align="left" valign="top" width="67%">Хранит исходный код и историю измене&shy;ний.</td></tr>
+<tr><td align="left" valign="top" width="33%">GitHub</td><td align="left" valign="top" width="67%">Публи&shy;кует исхо&shy;дники и руково&shy;дства проекта.</td></tr>
+<tr><td align="left" valign="top" width="33%">GitHub Actions</td><td align="left" valign="top" width="67%">Запу&shy;скает проверки исхо&shy;дников и докуме&shy;нтации.</td></tr>
+<tr><td align="left" valign="top" width="33%">Node.js</td><td align="left" valign="top" width="67%">Выпо&shy;лняет инстру&shy;менты разра&shy;ботки и проверки браузе&shy;рного инте&shy;рфейса.</td></tr>
 </tbody>
 </table>
 
-</details>
-
-<details>
-<summary><strong>📚 Поставляемые библиотеки · 3 зависимости</strong></summary>
-
-<table width="100%">
-<thead><tr>
-<th align="left" width="250">Библиотека</th>
-<th align="left" width="450">Версия</th>
-<th align="left" width="300">Размещение</th>
-</tr></thead>
-<tbody>
-<tr><td>Bootstrap</td><td>5.3.2</td><td><a href="assets/vendor/bootstrap/bootstrap.min.css">assets/vendor/bootstrap/bootstrap.min.css</a> / <a href="assets/vendor/bootstrap/bootstrap.bundle.min.js">assets/vendor/bootstrap/bootstrap.bundle.min.js</a></td></tr>
-<tr><td>Bootstrap Icons</td><td>1.11.3</td><td><a href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">assets/vendor/bootstrap-icons/bootstrap-icons.min.css</a></td></tr>
-<tr><td>Popper</td><td>2.11.8</td><td>Включён в Bootstrap bundle; лицензия в<a href="assets/vendor/bootstrap/POPPER-LICENSE">assets/vendor/bootstrap/POPPER-LICENSE</a></td></tr>
-</tbody>
-</table>
+[Версии и зависимости](docs/TECHNOLOGIES.md).
 
 </details>
-
-Логотипы — [Devicon](https://github.com/devicons/devicon/tree/54cfe13ac10eaa1ef817a343ab0a9437eb3c2e08), MIT. [Исходные SVG, лицензия и ссылки](docs/assets/technology-logos). Все изображения панели локальные; она читабельна в светлой и тёмной теме. [Уведомления сторонних компонентов](THIRD_PARTY_NOTICES.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
@@ -969,6 +951,8 @@
 
 ## 💾 Данные и хранение
 
+Компания, сотрудники, заявки на визит и решения КПП связаны идентификаторами. Схема ниже показывает эти связи.
+
 <p align="center"><a href="docs/assets/readme-er.svg"><img src="docs/assets/readme-er.svg" width="1000" alt="Основные связи Пропуск.CRM: 12 из 27 таблиц, полная схема в каталоге БД"></a></p>
 
 Обзор показывает ключевые деловые связи. Полная чистая схема содержит **27 таблиц, 224 столбца и 54 внешних ключа**. Физические связи и полиморфные ссылки уведомлений не объединяются в несуществующие ключи SQL.
@@ -978,38 +962,38 @@
 
 <table width="100%">
 <thead><tr>
-<th align="left" width="280">Таблица</th>
-<th align="left" width="110">Столбцов</th>
-<th align="left" width="610">Назначение</th>
+<th width="250" align="left">Таблица</th>
+<th width="250" align="left">Столбцов</th>
+<th width="500" align="left">Назначение</th>
 </tr></thead>
 <tbody>
-<tr><td><code>companies</code></td><td>11</td><td>Компании, реквизиты, активность и настройки организаций.</td></tr>
-<tr><td><code>permissions</code></td><td>4</td><td>Справочник разрешений на действия и разделы CRM.</td></tr>
-<tr><td><code>auth_login_throttle</code></td><td>5</td><td>Серверные лимиты попыток входа в рабочей установке.</td></tr>
-<tr><td><code>branches</code></td><td>7</td><td>Площадки и филиалы компании с контактами и признаком активности.</td></tr>
-<tr><td><code>roles</code></td><td>5</td><td>Системные шаблоны и роли, принадлежащие отдельным компаниям.</td></tr>
-<tr><td><code>system_settings</code></td><td>4</td><td>Параметры платформы и компаний, состояние установки и маркеры учебного набора.</td></tr>
-<tr><td><code>visit_purposes</code></td><td>4</td><td>Справочник целей визита.</td></tr>
-<tr><td><code>buildings</code></td><td>5</td><td>Здания, относящиеся к компании и площадке.</td></tr>
-<tr><td><code>checkpoints</code></td><td>7</td><td>Пешеходные, автомобильные и комбинированные контрольно-пропускные пункты.</td></tr>
-<tr><td><code>role_permissions</code></td><td>2</td><td>Связь ролей с разрешениями.</td></tr>
-<tr><td><code>users</code></td><td>15</td><td>Пользователи, защищённые хеши паролей, роль, компания и данные сотрудника.</td></tr>
-<tr><td><code>audit_log</code></td><td>12</td><td>Аудит действий с пользователем, компанией и связанным объектом.</td></tr>
-<tr><td><code>notifications</code></td><td>10</td><td>Внутренние уведомления пользователей о заявках и пропусках.</td></tr>
-<tr><td><code>rooms</code></td><td>5</td><td>Помещения внутри зданий.</td></tr>
-<tr><td><code>user_branch_access</code></td><td>2</td><td>Назначения пользователей на доступные площадки.</td></tr>
-<tr><td><code>user_checkpoint_access</code></td><td>2</td><td>Назначения сотрудников охраны на доступные КПП.</td></tr>
-<tr><td><code>pass_requests</code></td><td>30</td><td>Заявки на визит, принимающий сотрудник, места назначения, сроки и решения.</td></tr>
-<tr><td><code>pass_request_comments</code></td><td>5</td><td>Комментарии к заявкам.</td></tr>
-<tr><td><code>pass_request_files</code></td><td>9</td><td>Метаданные защищённых вложений заявки и имена файлов в приватном хранилище.</td></tr>
-<tr><td><code>pass_request_history</code></td><td>8</td><td>История переходов заявки между статусами и комментарии решений.</td></tr>
-<tr><td><code>pass_request_visitors</code></td><td>22</td><td>Участники заявки, их организации, контакты и документы.</td></tr>
-<tr><td><code>passes</code></td><td>18</td><td>Выпущенные пропуска, условия допуска, срок и состояние.</td></tr>
-<tr><td><code>pass_request_vehicles</code></td><td>12</td><td>Автомобили заявки, водитель, прицеп, груз и примечания.</td></tr>
-<tr><td><code>pass_visitors</code></td><td>2</td><td>Состав посетителей, включённых в выпущенный пропуск.</td></tr>
-<tr><td><code>pass_expiry_reminders</code></td><td>4</td><td>Учёт уже созданных напоминаний об окончании пропусков.</td></tr>
-<tr><td><code>pass_events</code></td><td>12</td><td>Входы, выходы, въезды и выезды с указанием КПП и сотрудника охраны.</td></tr>
-<tr><td><code>pass_vehicles</code></td><td>2</td><td>Состав транспорта, включённого в выпущенный пропуск.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>companies</code></td><td align="right" valign="top" width="25%">11</td><td align="left" valign="top" width="50%">Компании, рекви&shy;зиты, акти&shy;вность и настройки органи&shy;заций.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>permissions</code></td><td align="right" valign="top" width="25%">4</td><td align="left" valign="top" width="50%">Справо&shy;чник разре&shy;шений на действия и разделы CRM.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>auth_login_throttle</code></td><td align="right" valign="top" width="25%">5</td><td align="left" valign="top" width="50%">Серве&shy;рные лимиты попыток входа в рабочей устано&shy;вке.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>branches</code></td><td align="right" valign="top" width="25%">7</td><td align="left" valign="top" width="50%">Площадки и филиалы компании с конта&shy;ктами и призна&shy;ком акти&shy;вности.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>roles</code></td><td align="right" valign="top" width="25%">5</td><td align="left" valign="top" width="50%">Систе&shy;мные шаблоны и роли, прина&shy;длежа&shy;щие отде&shy;льным компа&shy;ниям.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>system_settings</code></td><td align="right" valign="top" width="25%">4</td><td align="left" valign="top" width="50%">Параме&shy;тры платфо&shy;рмы и компаний, состоя&shy;ние устано&shy;вки и маркеры учебного набора.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>visit_purposes</code></td><td align="right" valign="top" width="25%">4</td><td align="left" valign="top" width="50%">Справо&shy;чник целей визита.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>buildings</code></td><td align="right" valign="top" width="25%">5</td><td align="left" valign="top" width="50%">Здания, относя&shy;щиеся к компании и площадке.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>checkpoints</code></td><td align="right" valign="top" width="25%">7</td><td align="left" valign="top" width="50%">Пешехо&shy;дные, автомо&shy;бильные и комби&shy;нирова&shy;нные контро&shy;льно-пропу&shy;скные пункты.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>role_permissions</code></td><td align="right" valign="top" width="25%">2</td><td align="left" valign="top" width="50%">Связь ролей с разре&shy;шениями.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>users</code></td><td align="right" valign="top" width="25%">15</td><td align="left" valign="top" width="50%">Пользо&shy;ватели, защищё&shy;нные хеши паролей, роль, компания и данные сотру&shy;дника.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>audit_log</code></td><td align="right" valign="top" width="25%">12</td><td align="left" valign="top" width="50%">Аудит действий с пользо&shy;вателем, компа&shy;нией и связа&shy;нным объектом.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>notifications</code></td><td align="right" valign="top" width="25%">10</td><td align="left" valign="top" width="50%">Внутре&shy;нние уведо&shy;мления пользо&shy;вателей о заявках и пропу&shy;сках.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>rooms</code></td><td align="right" valign="top" width="25%">5</td><td align="left" valign="top" width="50%">Помеще&shy;ния внутри зданий.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>user_branch_access</code></td><td align="right" valign="top" width="25%">2</td><td align="left" valign="top" width="50%">Назна&shy;чения пользо&shy;вателей на досту&shy;пные площадки.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>user_checkpoint_access</code></td><td align="right" valign="top" width="25%">2</td><td align="left" valign="top" width="50%">Назна&shy;чения сотру&shy;дников охраны на досту&shy;пные КПП.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_requests</code></td><td align="right" valign="top" width="25%">30</td><td align="left" valign="top" width="50%">Заявки на визит, прини&shy;мающий сотру&shy;дник, места назна&shy;чения, сроки и решения.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_request_comments</code></td><td align="right" valign="top" width="25%">5</td><td align="left" valign="top" width="50%">Комме&shy;нтарии к заявкам.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_request_files</code></td><td align="right" valign="top" width="25%">9</td><td align="left" valign="top" width="50%">Метада&shy;нные защищё&shy;нных вложений заявки и имена файлов в прива&shy;тном храни&shy;лище.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_request_history</code></td><td align="right" valign="top" width="25%">8</td><td align="left" valign="top" width="50%">История перехо&shy;дов заявки между стату&shy;сами и комме&shy;нтарии решений.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_request_visitors</code></td><td align="right" valign="top" width="25%">22</td><td align="left" valign="top" width="50%">Уча&shy;стники заявки, их органи&shy;зации, контакты и докуме&shy;нты.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>passes</code></td><td align="right" valign="top" width="25%">18</td><td align="left" valign="top" width="50%">Выпуще&shy;нные пропуска, условия допуска, срок и состоя&shy;ние.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_request_vehicles</code></td><td align="right" valign="top" width="25%">12</td><td align="left" valign="top" width="50%">Автомо&shy;били заявки, водитель, прицеп, груз и приме&shy;чания.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_visitors</code></td><td align="right" valign="top" width="25%">2</td><td align="left" valign="top" width="50%">Состав посети&shy;телей, включё&shy;нных в выпуще&shy;нный пропуск.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_expiry_reminders</code></td><td align="right" valign="top" width="25%">4</td><td align="left" valign="top" width="50%">Учёт уже созда&shy;нных напоми&shy;наний об оконча&shy;нии пропу&shy;сков.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_events</code></td><td align="right" valign="top" width="25%">12</td><td align="left" valign="top" width="50%">Входы, выходы, въезды и выезды с указа&shy;нием КПП и сотру&shy;дника охраны.</td></tr>
+<tr><td align="left" valign="top" width="25%"><code>pass_vehicles</code></td><td align="right" valign="top" width="25%">2</td><td align="left" valign="top" width="50%">Состав тра&shy;нспорта, включё&shy;нного в выпуще&shy;нный пропуск.</td></tr>
 </tbody>
 </table>
 
@@ -1122,6 +1106,8 @@
 <a id="docs"></a>
 
 ## 📚 Документация
+
+Выберите руководство для настройки, работы с сайтом или сопровождения исходников.
 
 [Оглавление руководств](docs/INDEX.md) · [Руководство по работе с CRM](https://propuskcrm.wdsr.ru/help.html)
 

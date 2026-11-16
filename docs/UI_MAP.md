@@ -7,201 +7,201 @@
 ## Вход и дашборд
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/</code></td><td>Открывает стартовую страницу с учётом авторизации пользователя.</td><td><a href="../modules/auth/authController.php">../modules/auth/authController.php</a> → <code>dashboard</code></td></tr>
-<tr><td><code>/login</code></td><td>Показывает форму входа; в публичной демонстрации — выбор компании и кабинета.</td><td><a href="../modules/auth/authController.php">../modules/auth/authController.php</a> → <code>login_form</code></td></tr>
-<tr><td><code>/403</code></td><td>Показывает страницу отказа в доступе.</td><td><a href="../modules/auth/authController.php">../modules/auth/authController.php</a> → <code>forbidden</code></td></tr>
-<tr><td><code>/dashboard</code></td><td>Показывает показатели и доступные действия текущей роли.</td><td><a href="../modules/auth/authController.php">../modules/auth/authController.php</a> → <code>dashboard</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/</code></td><td align="left" valign="top" width="25%">Откры&shy;вает старто&shy;вую страницу с учётом автори&shy;зации пользо&shy;вателя.</td><td align="left" valign="top" width="50%"><a href="../modules/auth/authController.php"><code>authController.php</code></a> → <code>dashboard</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/login</code></td><td align="left" valign="top" width="25%">Показы&shy;вает форму входа; в публи&shy;чной демо&shy;нстра&shy;ции — выбор компании и кабинета.</td><td align="left" valign="top" width="50%"><a href="../modules/auth/authController.php"><code>authController.php</code></a> → <code>login_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/403</code></td><td align="left" valign="top" width="25%">Показы&shy;вает страницу отказа в доступе.</td><td align="left" valign="top" width="50%"><a href="../modules/auth/authController.php"><code>authController.php</code></a> → <code>forbidden</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/dashboard</code></td><td align="left" valign="top" width="25%">Показы&shy;вает показа&shy;тели и досту&shy;пные действия текущей роли.</td><td align="left" valign="top" width="50%"><a href="../modules/auth/authController.php"><code>authController.php</code></a> → <code>dashboard</code></td></tr>
 </tbody>
 </table>
 
 ## Заявки
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/requests</code></td><td>Показывает доступные заявки с поиском, статусами и страницами.</td><td><a href="../modules/requests/requestsController.php">../modules/requests/requestsController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/requests/create</code></td><td>Открывает форму новой заявки с посетителями, документами и транспортом.</td><td><a href="../modules/requests/requestsController.php">../modules/requests/requestsController.php</a> → <code>create_form</code></td></tr>
-<tr><td><code>/requests/edit</code></td><td>Открывает разрешённую для изменения заявку.</td><td><a href="../modules/requests/requestsController.php">../modules/requests/requestsController.php</a> → <code>edit_form</code></td></tr>
-<tr><td><code>/requests/view</code></td><td>Показывает карточку, участников, машины, вложения, комментарии и историю.</td><td><a href="../modules/requests/requestsController.php">../modules/requests/requestsController.php</a> → <code>view</code></td></tr>
-<tr><td><code>/requests/copy</code></td><td>Открывает новую форму на основе доступной заявки; копия сохраняется отдельным действием.</td><td><a href="../modules/requests/requestsController.php">../modules/requests/requestsController.php</a> → <code>copy</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests</code></td><td align="left" valign="top" width="25%">Показы&shy;вает досту&shy;пные заявки с поиском, стату&shy;сами и страни&shy;цами.</td><td align="left" valign="top" width="50%"><a href="../modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/create</code></td><td align="left" valign="top" width="25%">Откры&shy;вает форму новой заявки с посети&shy;телями, докуме&shy;нтами и тра&shy;нспо&shy;ртом.</td><td align="left" valign="top" width="50%"><a href="../modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>create_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/edit</code></td><td align="left" valign="top" width="25%">Откры&shy;вает разре&shy;шённую для измене&shy;ния заявку.</td><td align="left" valign="top" width="50%"><a href="../modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>edit_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/view</code></td><td align="left" valign="top" width="25%">Показы&shy;вает карточку, уча&shy;стников, машины, вложения, комме&shy;нтарии и историю.</td><td align="left" valign="top" width="50%"><a href="../modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>view</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/requests/copy</code></td><td align="left" valign="top" width="25%">Откры&shy;вает новую форму на основе досту&shy;пной заявки; копия сохра&shy;няется отде&shy;льным действием.</td><td align="left" valign="top" width="50%"><a href="../modules/requests/requestsController.php"><code>requestsController.php</code></a> → <code>copy</code></td></tr>
 </tbody>
 </table>
 
 ## Согласование
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/approvals</code></td><td>Показывает очередь заявок для согласования и фильтры.</td><td><a href="../modules/approvals/approvalsController.php">../modules/approvals/approvalsController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/approvals/view</code></td><td>Показывает материалы заявки и доступные решения согласующего.</td><td><a href="../modules/approvals/approvalsController.php">../modules/approvals/approvalsController.php</a> → <code>view</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/approvals</code></td><td align="left" valign="top" width="25%">Показы&shy;вает очередь заявок для согла&shy;сования и фильтры.</td><td align="left" valign="top" width="50%"><a href="../modules/approvals/approvalsController.php"><code>approvalsController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/approvals/view</code></td><td align="left" valign="top" width="25%">Показы&shy;вает мате&shy;риалы заявки и досту&shy;пные решения согла&shy;сующего.</td><td align="left" valign="top" width="50%"><a href="../modules/approvals/approvalsController.php"><code>approvalsController.php</code></a> → <code>view</code></td></tr>
 </tbody>
 </table>
 
 ## Пропуска
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/passes</code></td><td>Показывает реестр пропусков, поиск и фильтры состояний.</td><td><a href="../modules/passes/passesController.php">../modules/passes/passesController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/passes/view</code></td><td>Показывает состав пропуска, условия и историю проходов.</td><td><a href="../modules/passes/passesController.php">../modules/passes/passesController.php</a> → <code>view</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/passes</code></td><td align="left" valign="top" width="25%">Показы&shy;вает реестр пропу&shy;сков, поиск и фильтры состоя&shy;ний.</td><td align="left" valign="top" width="50%"><a href="../modules/passes/passesController.php"><code>passesController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/passes/view</code></td><td align="left" valign="top" width="25%">Показы&shy;вает состав пропуска, условия и историю проходов.</td><td align="left" valign="top" width="50%"><a href="../modules/passes/passesController.php"><code>passesController.php</code></a> → <code>view</code></td></tr>
 </tbody>
 </table>
 
 ## Работа КПП
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/kpp</code></td><td>Показывает рабочее место доступного КПП, посетителей и автомобили.</td><td><a href="../modules/kpp/kppController.php">../modules/kpp/kppController.php</a> → <code>index</code></td></tr>
-<tr><td><code>/kpp/view</code></td><td>Показывает пропуск охране и индивидуальные или групповые действия.</td><td><a href="../modules/kpp/kppController.php">../modules/kpp/kppController.php</a> → <code>view</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/kpp</code></td><td align="left" valign="top" width="25%">Показы&shy;вает рабочее место досту&shy;пного КПП, посети&shy;телей и автомо&shy;били.</td><td align="left" valign="top" width="50%"><a href="../modules/kpp/kppController.php"><code>kppController.php</code></a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/kpp/view</code></td><td align="left" valign="top" width="25%">Показы&shy;вает пропуск охране и индиви&shy;дуа&shy;льные или группо&shy;вые действия.</td><td align="left" valign="top" width="50%"><a href="../modules/kpp/kppController.php"><code>kppController.php</code></a> → <code>view</code></td></tr>
 </tbody>
 </table>
 
 ## Журналы
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/journals/requests</code></td><td>Показывает журнал заявок; разрешённый CSV учитывает фильтры и права.</td><td><a href="../modules/journals/journalsController.php">../modules/journals/journalsController.php</a> → <code>requests</code></td></tr>
-<tr><td><code>/journals/visits</code></td><td>Показывает события входа и выхода людей.</td><td><a href="../modules/journals/journalsController.php">../modules/journals/journalsController.php</a> → <code>visits</code></td></tr>
-<tr><td><code>/journals/transport</code></td><td>Показывает события въезда и выезда автомобилей.</td><td><a href="../modules/journals/journalsController.php">../modules/journals/journalsController.php</a> → <code>transport</code></td></tr>
-<tr><td><code>/journals/audit</code></td><td>Показывает аудит действий в разрешённом контуре.</td><td><a href="../modules/journals/journalsController.php">../modules/journals/journalsController.php</a> → <code>audit</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/requests</code></td><td align="left" valign="top" width="25%">Показы&shy;вает журнал заявок; разре&shy;шённый CSV учиты&shy;вает фильтры и права.</td><td align="left" valign="top" width="50%"><a href="../modules/journals/journalsController.php"><code>journalsController.php</code></a> → <code>requests</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/visits</code></td><td align="left" valign="top" width="25%">Показы&shy;вает события входа и выхода людей.</td><td align="left" valign="top" width="50%"><a href="../modules/journals/journalsController.php"><code>journalsController.php</code></a> → <code>visits</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/transport</code></td><td align="left" valign="top" width="25%">Показы&shy;вает события въезда и выезда автомо&shy;билей.</td><td align="left" valign="top" width="50%"><a href="../modules/journals/journalsController.php"><code>journalsController.php</code></a> → <code>transport</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/audit</code></td><td align="left" valign="top" width="25%">Показы&shy;вает аудит действий в разре&shy;шённом контуре.</td><td align="left" valign="top" width="50%"><a href="../modules/journals/journalsController.php"><code>journalsController.php</code></a> → <code>audit</code></td></tr>
 </tbody>
 </table>
 
 ## Журнал ошибок
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/journals/errors</code></td><td>Показывает журнал ошибок администратору платформы; публичное демо использует примеры.</td><td><a href="../modules/errors/errorsController.php">../modules/errors/errorsController.php</a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/journals/errors</code></td><td align="left" valign="top" width="25%">Показы&shy;вает журнал ошибок админи&shy;стра&shy;тору платфо&shy;рмы; публи&shy;чное демо испо&shy;льзует примеры.</td><td align="left" valign="top" width="50%"><a href="../modules/errors/errorsController.php"><code>errorsController.php</code></a> → <code>index</code></td></tr>
 </tbody>
 </table>
 
 ## Уведомления
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/notifications</code></td><td>Показывает уведомления текущего пользователя и доступные переходы.</td><td><a href="../modules/notifications/notificationsController.php">../modules/notifications/notificationsController.php</a> → <code>index</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/notifications</code></td><td align="left" valign="top" width="25%">Показы&shy;вает уведо&shy;мления текущего пользо&shy;вателя и досту&shy;пные переходы.</td><td align="left" valign="top" width="50%"><a href="../modules/notifications/notificationsController.php"><code>notificationsController.php</code></a> → <code>index</code></td></tr>
 </tbody>
 </table>
 
 ## Получение вложений
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/files/download</code></td><td>Выдаёт разрешённое вложение после проверки пользователя, компании и заявки.</td><td><a href="../modules/files/filesController.php">../modules/files/filesController.php</a> → <code>download</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/files/download</code></td><td align="left" valign="top" width="25%">Выдаёт разре&shy;шённое вложение после проверки пользо&shy;вателя, компании и заявки.</td><td align="left" valign="top" width="50%"><a href="../modules/files/filesController.php"><code>filesController.php</code></a> → <code>download</code></td></tr>
 </tbody>
 </table>
 
 ## Администрирование
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Адрес</th>
-<th align="left" width="450">Действие пользователя</th>
-<th align="left" width="300">Обработчик</th>
+<th width="250" align="left">Адрес</th>
+<th width="250" align="left">Действие пользователя</th>
+<th width="500" align="left">Обработчик</th>
 </tr></thead>
 <tbody>
-<tr><td><code>/admin/users</code></td><td>Показывает пользователей платформы либо текущей компании.</td><td><a href="../modules/admin/adminController.php">../modules/admin/adminController.php</a> → <code>users</code></td></tr>
-<tr><td><code>/admin/users/create</code></td><td>Открывает создание пользователя с ролью и назначениями.</td><td><a href="../modules/admin/adminController.php">../modules/admin/adminController.php</a> → <code>user_create_form</code></td></tr>
-<tr><td><code>/admin/users/edit</code></td><td>Открывает изменение пользователя, роли, активности и назначений.</td><td><a href="../modules/admin/adminController.php">../modules/admin/adminController.php</a> → <code>user_edit_form</code></td></tr>
-<tr><td><code>/admin/roles</code></td><td>Показывает роли и матрицу разрешений; назначение роли выполняется в карточке пользователя.</td><td><a href="../modules/admin/adminController.php">../modules/admin/adminController.php</a> → <code>roles</code></td></tr>
-<tr><td><code>/admin/branches</code></td><td>Показывает площадки и формы их создания и изменения.</td><td><a href="../modules/admin/adminController.php">../modules/admin/adminController.php</a> → <code>branches</code></td></tr>
-<tr><td><code>/admin/checkpoints</code></td><td>Показывает КПП, тип доступа и привязку к площадке.</td><td><a href="../modules/admin/adminController.php">../modules/admin/adminController.php</a> → <code>checkpoints</code></td></tr>
-<tr><td><code>/admin/buildings</code></td><td>Показывает здания и помещения с отдельными страницами списков.</td><td><a href="../modules/admin/adminController.php">../modules/admin/adminController.php</a> → <code>buildings</code></td></tr>
-<tr><td><code>/admin/purposes</code></td><td>Показывает цели визита и формы редактирования справочника.</td><td><a href="../modules/admin/adminController.php">../modules/admin/adminController.php</a> → <code>purposes</code></td></tr>
-<tr><td><code>/admin/companies</code></td><td>Показывает компании и формы управления для администратора платформы.</td><td><a href="../modules/admin/adminController.php">../modules/admin/adminController.php</a> → <code>companies</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/users</code></td><td align="left" valign="top" width="25%">Показы&shy;вает пользо&shy;вателей платфо&shy;рмы либо текущей компании.</td><td align="left" valign="top" width="50%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a> → <code>users</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/users/create</code></td><td align="left" valign="top" width="25%">Откры&shy;вает создание пользо&shy;вателя с ролью и назна&shy;чениями.</td><td align="left" valign="top" width="50%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a> → <code>user_create_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/users/edit</code></td><td align="left" valign="top" width="25%">Откры&shy;вает измене&shy;ние пользо&shy;вателя, роли, акти&shy;вности и назна&shy;чений.</td><td align="left" valign="top" width="50%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a> → <code>user_edit_form</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/roles</code></td><td align="left" valign="top" width="25%">Показы&shy;вает роли и матрицу разре&shy;шений; назна&shy;чение роли выпо&shy;лняется в карточке пользо&shy;вателя.</td><td align="left" valign="top" width="50%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a> → <code>roles</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/branches</code></td><td align="left" valign="top" width="25%">Показы&shy;вает площадки и формы их создания и измене&shy;ния.</td><td align="left" valign="top" width="50%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a> → <code>branches</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/checkpoints</code></td><td align="left" valign="top" width="25%">Показы&shy;вает КПП, тип доступа и привязку к площадке.</td><td align="left" valign="top" width="50%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a> → <code>checkpoints</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/buildings</code></td><td align="left" valign="top" width="25%">Показы&shy;вает здания и помеще&shy;ния с отде&shy;льными страни&shy;цами списков.</td><td align="left" valign="top" width="50%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a> → <code>buildings</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/purposes</code></td><td align="left" valign="top" width="25%">Показы&shy;вает цели визита и формы реда&shy;ктиро&shy;вания справо&shy;чника.</td><td align="left" valign="top" width="50%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a> → <code>purposes</code></td></tr>
+<tr><td align="left" valign="top" width="25%"><code>/admin/companies</code></td><td align="left" valign="top" width="25%">Показы&shy;вает компании и формы упра&shy;вления для админи&shy;стра&shy;тора платфо&shy;рмы.</td><td align="left" valign="top" width="50%"><a href="../modules/admin/adminController.php"><code>adminController.php</code></a> → <code>companies</code></td></tr>
 </tbody>
 </table>
 
 ## Установка и руководства
 <table width="100%">
 <thead><tr>
-<th align="left" width="250">Файл</th>
-<th align="left" width="450">Кому нужен</th>
-<th align="left" width="300">Назначение</th>
+<th width="250" align="left">Файл</th>
+<th width="250" align="left">Кому нужен</th>
+<th width="500" align="left">Назначение</th>
 </tr></thead>
 <tbody>
-<tr><td><a href="../install.php">../install.php</a></td><td>Владелец новой установки</td><td>Подтверждение владельца, проверка хостинга, БД, администратора, выбор наполнения, завершение.</td></tr>
-<tr><td><a href="../help.html">../help.html</a></td><td>Пользователь или администратор</td><td>Руководство по ролям, заявкам, согласованию, КПП и настройке компании.</td></tr>
-<tr><td><a href="../INSTALL.html">../INSTALL.html</a></td><td>Владелец новой установки</td><td>Офлайн-инструкция, включённая в архив для хостинга.</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../install.php">../install.php</a></td><td align="left" valign="top" width="25%">Владелец новой устано&shy;вки</td><td align="left" valign="top" width="50%">Подтве&shy;рждение владе&shy;льца, проверка хостинга, БД, админи&shy;стра&shy;тора, выбор напо&shy;лнения, заве&shy;ршение.</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../help.html">../help.html</a></td><td align="left" valign="top" width="25%">Пользо&shy;ватель или админи&shy;стратор</td><td align="left" valign="top" width="50%">Руково&shy;дство по ролям, заявкам, согла&shy;сованию, КПП и настройке компании.</td></tr>
+<tr><td align="left" valign="top" width="25%"><a href="../INSTALL.html">../INSTALL.html</a></td><td align="left" valign="top" width="25%">Владелец новой устано&shy;вки</td><td align="left" valign="top" width="50%">Офлайн-инстру&shy;кция, включё&shy;нная в архив для хостинга.</td></tr>
 </tbody>
 </table>
 
 ## Все представления
 <table width="100%">
 <thead><tr>
-<th align="left" width="580">Представление</th>
-<th align="left" width="420">Контекст</th>
+<th width="330" align="left">Представление</th>
+<th width="670" align="left">Контекст</th>
 </tr></thead>
 <tbody>
-<tr><td><a href="../views/admin/branches.php">../views/admin/branches.php</a></td><td>Список площадок компании, добавление и изменение их реквизитов и активности.</td></tr>
-<tr><td><a href="../views/admin/buildings.php">../views/admin/buildings.php</a></td><td>Здания и помещения площадок: списки, создание и изменение доступных объектов.</td></tr>
-<tr><td><a href="../views/admin/checkpoints.php">../views/admin/checkpoints.php</a></td><td>Список КПП, привязка к площадке и настройка действующих пунктов контроля.</td></tr>
-<tr><td><a href="../views/admin/companies.php">../views/admin/companies.php</a></td><td>Компании платформы, их реквизиты и создание компании с первым администратором.</td></tr>
-<tr><td><a href="../views/admin/purposes.php">../views/admin/purposes.php</a></td><td>Справочник целей визита компании: список и формы изменения.</td></tr>
-<tr><td><a href="../views/admin/roles.php">../views/admin/roles.php</a></td><td>Роли компании, разрешения действий и права выгрузки журналов.</td></tr>
-<tr><td><a href="../views/admin/user_form.php">../views/admin/user_form.php</a></td><td>Создание и изменение сотрудника, роли, площадок и доступных КПП.</td></tr>
-<tr><td><a href="../views/admin/users.php">../views/admin/users.php</a></td><td>Список сотрудников с фильтрами и переходами к управлению доступом.</td></tr>
-<tr><td><a href="../views/approvals/list.php">../views/approvals/list.php</a></td><td>Очередь доступных заявок на согласование с поиском и фильтрами.</td></tr>
-<tr><td><a href="../views/approvals/view.php">../views/approvals/view.php</a></td><td>Материалы выбранной заявки и доступные решения согласующего.</td></tr>
-<tr><td><a href="../views/auth/_demo_accounts.php">../views/auth/_demo_accounts.php</a></td><td>Выбор компании и готовой роли публичной демонстрации.</td></tr>
-<tr><td><a href="../views/auth/login.php">../views/auth/login.php</a></td><td>Форма входа с email и паролем; в демонстрации — выбор учебного кабинета.</td></tr>
-<tr><td><a href="../views/dashboard/index.php">../views/dashboard/index.php</a></td><td>Главная текущей роли: показатели, доступные действия и последние события.</td></tr>
-<tr><td><a href="../views/errors/403.php">../views/errors/403.php</a></td><td>Сообщение об отсутствии прав на запрошенное действие или раздел.</td></tr>
-<tr><td><a href="../views/errors/404.php">../views/errors/404.php</a></td><td>Сообщение о несуществующей странице и доступный переход обратно.</td></tr>
-<tr><td><a href="../views/errors/journal.php">../views/errors/journal.php</a></td><td>Журнал ошибок для разрешённого администратора, поиск и просмотр записей.</td></tr>
-<tr><td><a href="../views/install/wizard.php">../views/install/wizard.php</a></td><td>Формы браузерного мастера: требования, БД, хранение, администратор и завершение.</td></tr>
-<tr><td><a href="../views/journals/audit.php">../views/journals/audit.php</a></td><td>Журнал административных действий, авторов и изменений в доступном контуре.</td></tr>
-<tr><td><a href="../views/journals/requests.php">../views/journals/requests.php</a></td><td>Журнал заявок: сроки, участники, состояния и разрешённая выгрузка.</td></tr>
-<tr><td><a href="../views/journals/transport.php">../views/journals/transport.php</a></td><td>Журнал въездов и выездов транспорта с КПП и временем события.</td></tr>
-<tr><td><a href="../views/journals/visits.php">../views/journals/visits.php</a></td><td>Журнал входов и выходов посетителей в пределах разрешённых КПП.</td></tr>
-<tr><td><a href="../views/kpp/index.php">../views/kpp/index.php</a></td><td>Рабочее место охраны: доступные КПП, поиск и проверка действующих пропусков.</td></tr>
-<tr><td><a href="../views/kpp/view.php">../views/kpp/view.php</a></td><td>Проверка конкретного пропуска, людей и транспорта; разрешённые отметки прохода.</td></tr>
-<tr><td><a href="../views/layout/_demo_notice.php">../views/layout/_demo_notice.php</a></td><td>Общее предупреждение о вымышленных данных и режиме просмотра.</td></tr>
-<tr><td><a href="../views/layout/footer.php">../views/layout/footer.php</a></td><td>Общий подвал страницы, сведения разработчика и подключение браузерных ресурсов.</td></tr>
-<tr><td><a href="../views/layout/header.php">../views/layout/header.php</a></td><td>Общая HTML-шапка, заголовок страницы, стили и сведения текущего пользователя.</td></tr>
-<tr><td><a href="../views/layout/nav.php">../views/layout/nav.php</a></td><td>Меню доступных разделов в соответствии с ролью и разрешениями пользователя.</td></tr>
-<tr><td><a href="../views/notifications/index.php">../views/notifications/index.php</a></td><td>Список уведомлений текущего пользователя и состояние прочтения.</td></tr>
-<tr><td><a href="../views/passes/list.php">../views/passes/list.php</a></td><td>Реестр доступных пропусков с поиском, фильтрами и состояниями допуска.</td></tr>
-<tr><td><a href="../views/passes/view.php">../views/passes/view.php</a></td><td>Карточка пропуска: срок, посетители, транспорт и история проходов.</td></tr>
-<tr><td><a href="../views/requests/_attachments.php">../views/requests/_attachments.php</a></td><td>Текущие вложения заявки и доступные операции с файлами.</td></tr>
-<tr><td><a href="../views/requests/_host_employee_form.php">../views/requests/_host_employee_form.php</a></td><td>Поле выбора принимающего сотрудника и связанные сведения.</td></tr>
-<tr><td><a href="../views/requests/_visitors_form.php">../views/requests/_visitors_form.php</a></td><td>Формы посетителей, документов, автомобилей, водителя и прицепа.</td></tr>
-<tr><td><a href="../views/requests/create.php">../views/requests/create.php</a></td><td>Новая заявка: сроки, площадка, участники, транспорт и документы.</td></tr>
-<tr><td><a href="../views/requests/edit.php">../views/requests/edit.php</a></td><td>Форма изменения доступной заявки: сроки, участники, транспорт и документы.</td></tr>
-<tr><td><a href="../views/requests/list.php">../views/requests/list.php</a></td><td>Реестр доступных заявок с поиском, фильтрами, статусами и страницами.</td></tr>
-<tr><td><a href="../views/requests/view.php">../views/requests/view.php</a></td><td>Карточка заявки с участниками, документами, комментариями и историей решений.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/branches.php"><code>branches.php</code></a></td><td align="left" valign="top" width="67%">Список площадок компании, доба&shy;вление и измене&shy;ние их рекви&shy;зитов и акти&shy;вности.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/buildings.php"><code>buildings.php</code></a></td><td align="left" valign="top" width="67%">Здания и помеще&shy;ния площадок: списки, создание и измене&shy;ние досту&shy;пных объектов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/checkpoints.php"><code>checkpoints.php</code></a></td><td align="left" valign="top" width="67%">Список КПП, привязка к площадке и настройка действующих пунктов контроля.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/companies.php"><code>companies.php</code></a></td><td align="left" valign="top" width="67%">Компании платфо&shy;рмы, их рекви&shy;зиты и создание компании с первым админи&shy;страто&shy;ром.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/purposes.php"><code>purposes.php</code></a></td><td align="left" valign="top" width="67%">Справо&shy;чник целей визита компании: список и формы измене&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/roles.php"><code>roles.php</code></a></td><td align="left" valign="top" width="67%">Роли компании, разре&shy;шения действий и права выгрузки журналов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/user_form.php"><code>user_form.php</code></a></td><td align="left" valign="top" width="67%">Создание и измене&shy;ние сотру&shy;дника, роли, площадок и досту&shy;пных КПП.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/admin/users.php"><code>users.php</code></a></td><td align="left" valign="top" width="67%">Список сотру&shy;дников с фильтрами и перехо&shy;дами к упра&shy;влению доступом.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/approvals/list.php"><code>list.php</code></a></td><td align="left" valign="top" width="67%">Очередь досту&shy;пных заявок на согла&shy;сование с поиском и фильтрами.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/approvals/view.php"><code>view.php</code></a></td><td align="left" valign="top" width="67%">Мате&shy;риалы выбра&shy;нной заявки и досту&shy;пные решения согла&shy;сующего.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/auth/_demo_accounts.php"><code>_demo_accounts.php</code></a></td><td align="left" valign="top" width="67%">Выбор компании и готовой роли публи&shy;чной демо&shy;нстра&shy;ции.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/auth/login.php"><code>login.php</code></a></td><td align="left" valign="top" width="67%">Форма входа с email и паролем; в демо&shy;нстра&shy;ции — выбор учебного кабинета.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/dashboard/index.php"><code>index.php</code></a></td><td align="left" valign="top" width="67%">Главная текущей роли: показа&shy;тели, досту&shy;пные действия и после&shy;дние события.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/errors/403.php"><code>403.php</code></a></td><td align="left" valign="top" width="67%">Сообще&shy;ние об отсу&shy;тствии прав на запро&shy;шенное действие или раздел.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/errors/404.php"><code>404.php</code></a></td><td align="left" valign="top" width="67%">Сообще&shy;ние о несуще&shy;ствую&shy;щей странице и досту&shy;пный переход обратно.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/errors/journal.php"><code>journal.php</code></a></td><td align="left" valign="top" width="67%">Журнал ошибок для разре&shy;шённого админи&shy;стра&shy;тора, поиск и просмотр записей.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/install/wizard.php"><code>wizard.php</code></a></td><td align="left" valign="top" width="67%">Формы браузе&shy;рного мастера: требо&shy;вания, БД, хранение, админи&shy;стратор и заве&shy;ршение.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/journals/audit.php"><code>audit.php</code></a></td><td align="left" valign="top" width="67%">Журнал админи&shy;страти&shy;вных действий, авторов и измене&shy;ний в досту&shy;пном контуре.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/journals/requests.php"><code>requests.php</code></a></td><td align="left" valign="top" width="67%">Журнал заявок: сроки, уча&shy;стники, состоя&shy;ния и разре&shy;шённая выгрузка.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/journals/transport.php"><code>transport.php</code></a></td><td align="left" valign="top" width="67%">Журнал въездов и выездов тра&shy;нспорта с КПП и временем события.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/journals/visits.php"><code>visits.php</code></a></td><td align="left" valign="top" width="67%">Журнал входов и выходов посети&shy;телей в пределах разре&shy;шённых КПП.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/kpp/index.php"><code>index.php</code></a></td><td align="left" valign="top" width="67%">Рабочее место охраны: досту&shy;пные КПП, поиск и проверка действующих пропу&shy;сков.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/kpp/view.php"><code>view.php</code></a></td><td align="left" valign="top" width="67%">Проверка конкре&shy;тного пропуска, людей и тра&shy;нспорта; разре&shy;шённые отметки прохода.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/layout/_demo_notice.php"><code>_demo_notice.php</code></a></td><td align="left" valign="top" width="67%">Общее преду&shy;прежде&shy;ние о вымы&shy;шленных данных и режиме просмо&shy;тра.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/layout/footer.php"><code>footer.php</code></a></td><td align="left" valign="top" width="67%">Общий подвал страницы, сведения разра&shy;ботчика и подклю&shy;чение браузе&shy;рных ресурсов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/layout/header.php"><code>header.php</code></a></td><td align="left" valign="top" width="67%">Общая HTML-шапка, заголо&shy;вок страницы, стили и сведения текущего пользо&shy;вателя.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/layout/nav.php"><code>nav.php</code></a></td><td align="left" valign="top" width="67%">Меню досту&shy;пных разделов в соотве&shy;тствии с ролью и разре&shy;шениями пользо&shy;вателя.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/notifications/index.php"><code>index.php</code></a></td><td align="left" valign="top" width="67%">Список уведо&shy;млений текущего пользо&shy;вателя и состоя&shy;ние прочте&shy;ния.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/passes/list.php"><code>list.php</code></a></td><td align="left" valign="top" width="67%">Реестр досту&shy;пных пропу&shy;сков с поиском, фильтрами и состоя&shy;ниями допуска.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/passes/view.php"><code>view.php</code></a></td><td align="left" valign="top" width="67%">Карточка пропуска: срок, посети&shy;тели, тра&shy;нспорт и история проходов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/_attachments.php"><code>_attachments.php</code></a></td><td align="left" valign="top" width="67%">Текущие вложения заявки и досту&shy;пные операции с файлами.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/_host_employee_form.php"> host employee form.php</a></td><td align="left" valign="top" width="67%">Поле выбора прини&shy;мающего сотру&shy;дника и связа&shy;нные сведения.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/_visitors_form.php"><code>_visitors_form.php</code></a></td><td align="left" valign="top" width="67%">Формы посети&shy;телей, докуме&shy;нтов, автомо&shy;билей, водителя и прицепа.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/create.php"><code>create.php</code></a></td><td align="left" valign="top" width="67%">Новая заявка: сроки, площадка, уча&shy;стники, тра&shy;нспорт и докуме&shy;нты.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/edit.php"><code>edit.php</code></a></td><td align="left" valign="top" width="67%">Форма измене&shy;ния досту&shy;пной заявки: сроки, уча&shy;стники, тра&shy;нспорт и докуме&shy;нты.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/list.php"><code>list.php</code></a></td><td align="left" valign="top" width="67%">Реестр досту&shy;пных заявок с поиском, фильтрами, стату&shy;сами и страни&shy;цами.</td></tr>
+<tr><td align="left" valign="top" width="33%"><a href="../views/requests/view.php"><code>view.php</code></a></td><td align="left" valign="top" width="67%">Карточка заявки с уча&shy;стни&shy;ками, докуме&shy;нтами, комме&shy;нта&shy;риями и историей решений.</td></tr>
 </tbody>
 </table>

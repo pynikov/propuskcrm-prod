@@ -21,7 +21,7 @@ class Page(HTMLParser):
  def handle_endtag(self,tag):
   if tag=='details':self.closed+=1
 def parse(name):
- p=Page();text=(ROOT/name).read_text(encoding='utf-8');p.feed(text)
+ p=Page();text=(ROOT/name).read_text(encoding='utf-8').replace('<wbr>', '');p.feed(text)
  p.refs += [m.group(1) for m in re.finditer(r'(?<!!)\[[^\]\n]+\]\(([^)\s]+)\)',text)]
  return p,text
 def anchors(name):
@@ -71,18 +71,18 @@ for name in docs:
 
 schema=(ROOT/'database/schema.sql').read_text(encoding='utf-8');tables=re.findall(r'CREATE TABLE\s+`?(\w+)`?',schema)
 check('27-tables',len(tables)==27)
-db=(ROOT/'docs/DATABASE.md').read_text(encoding='utf-8')
+db=(ROOT/'docs/DATABASE.md').read_text(encoding='utf-8').replace('<wbr>', '')
 for name in tables:check('table-catalog:'+name,code_name:=(f'<code>{name}</code>' in db and f'💾 {name} ·' in db))
 route_text=(ROOT/'index.php').read_text(encoding='utf-8');part=route_text[route_text.index('$routes = ['):route_text.index('$handler =')]
 routes=re.findall(r"'(/[^']*)'\s*=>\s*\['([^']+)',\s*'([^']+)'\]",part)
 check('58-routes',len(routes)==58)
-catalog=(ROOT/'docs/ROUTES.md').read_text(encoding='utf-8')
+catalog=(ROOT/'docs/ROUTES.md').read_text(encoding='utf-8').replace('<wbr>', '')
 for path,module,action in routes:check('route-catalog:'+path+':'+action,f'<code>{path}</code>' in catalog and f'<code>{action}</code>' in catalog)
 views=list((ROOT/'views').rglob('*.php'));check('37-views',len(views)==37)
-ui=(ROOT/'docs/UI_MAP.md').read_text(encoding='utf-8')
+ui=(ROOT/'docs/UI_MAP.md').read_text(encoding='utf-8').replace('<wbr>', '')
 for p in views:check('view-catalog:'+p.name,p.relative_to(ROOT).as_posix() in ui)
 screens=list((ROOT/'screenshots').rglob('*.jpg'));check('41-screenshots',len(screens)==41)
-screen_doc=(ROOT/'docs/SCREENSHOTS.md').read_text(encoding='utf-8')
+screen_doc=(ROOT/'docs/SCREENSHOTS.md').read_text(encoding='utf-8').replace('<wbr>', '')
 for p in screens:check('screenshot:'+p.name,p.stat().st_size>10000 and p.name in screen_doc and p.read_bytes().startswith(b'\xff\xd8'))
 for p in (ROOT/'docs/assets').rglob('*.svg'):
  try:root=ET.fromstring(p.read_bytes());valid=root.tag.endswith('svg') and bool(root.get('viewBox'))
