@@ -14,19 +14,19 @@
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>assets/images/propuskcrm-identity.png</code></td>
-<td align="left" valign="top" width="67%">Иллю&shy;страция охра&shy;нника у КПП со шла&shy;гбаумом, прозра&shy;чный фон.</td>
+<td align="left" valign="top" width="67%">Иллю&shy;страция охран&shy;ника у КПП со шлаг&shy;баумом, про&shy;зрачный фон.</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>assets/images/propuskcrm-mark.svg</code></td>
-<td align="left" valign="top" width="67%">Знак прило&shy;жения, favicon и небо&shy;льшая эмблема кабине&shy;тов.</td>
+<td align="left" valign="top" width="67%">Знак прило&shy;жения, favicon и неболь&shy;шая эмблема кабине&shy;тов.</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>assets/css/public-brand.css</code></td>
-<td align="left" valign="top" width="67%">Офо&shy;рмление входа и публи&shy;чной демо&shy;нстра&shy;ции.</td>
+<td align="left" valign="top" width="67%">Оформ&shy;ление входа и публич&shy;ной демон&shy;страции.</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>docs/assets/readme-*.svg</code></td>
-<td align="left" valign="top" width="67%">Архите&shy;ктура, стру&shy;ктура, техно&shy;логии и связи данных для докуме&shy;нтации.</td>
+<td align="left" valign="top" width="67%">Архи&shy;тектура, струк&shy;тура, техно&shy;логии и связи данных для доку&shy;мента&shy;ции.</td>
 </tr>
 </tbody>
 </table>

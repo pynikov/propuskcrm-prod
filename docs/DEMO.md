@@ -9,44 +9,19 @@
 На странице входа выберите компанию и рабочее место. Учебные кабинеты открываются кнопкой выбора роли. Пароль создаётся при инициализации и хранится вне исходников, в закрытом хранилище стенда.
 
 <table width="100%">
-<thead>
-<tr>
-<th width="250" align="left">Роль</th>
-<th width="250" align="left">Альфа</th>
-<th width="500" align="left">Бета</th>
-</tr>
-</thead>
+<thead><tr><th width="250" align="left">Компания</th><th width="250" align="left">Роль</th><th width="500" align="left">Учётная запись</th></tr></thead>
 <tbody>
-<tr>
-<td align="left" valign="top" width="25%">Админи&shy;стратор платфо&shy;рмы</td>
-<td align="left" valign="top" width="25%"><code>global@demo.invalid</code> — обе компании</td>
-<td align="left" valign="top" width="50%">Та же учётная запись</td>
-</tr>
-<tr>
-<td align="left" valign="top" width="25%">Админи&shy;стратор компании</td>
-<td align="left" valign="top" width="25%"><code>company-admin@alpha.demo.invalid</code></td>
-<td align="left" valign="top" width="50%"><code>company-admin@beta.demo.invalid</code></td>
-</tr>
-<tr>
-<td align="left" valign="top" width="25%">Инициа&shy;тор</td>
-<td align="left" valign="top" width="25%"><code>initiator@alpha.demo.invalid</code></td>
-<td align="left" valign="top" width="50%"><code>initiator@beta.demo.invalid</code></td>
-</tr>
-<tr>
-<td align="left" valign="top" width="25%">Согла&shy;сующий</td>
-<td align="left" valign="top" width="25%"><code>approver@alpha.demo.invalid</code></td>
-<td align="left" valign="top" width="50%"><code>approver@beta.demo.invalid</code></td>
-</tr>
-<tr>
-<td align="left" valign="top" width="25%">Охранник</td>
-<td align="left" valign="top" width="25%"><code>guard@alpha.demo.invalid</code></td>
-<td align="left" valign="top" width="50%"><code>guard@beta.demo.invalid</code></td>
-</tr>
-<tr>
-<td align="left" valign="top" width="25%">Старший охраны</td>
-<td align="left" valign="top" width="25%"><code>senior-guard@alpha.demo.invalid</code></td>
-<td align="left" valign="top" width="50%"><code>senior-guard@beta.demo.invalid</code></td>
-</tr>
+<tr><td align="left" valign="top" width="25%">Обе</td><td align="left" valign="top" width="25%">Админи&shy;стратор плат&shy;формы</td><td align="left" valign="top" width="50%"><code>global@demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Альфа</td><td align="left" valign="top" width="25%">Админи&shy;стратор компании</td><td align="left" valign="top" width="50%"><code>company-admin@alpha.demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Бета</td><td align="left" valign="top" width="25%">Админи&shy;стратор компании</td><td align="left" valign="top" width="50%"><code>company-admin@beta.demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Альфа</td><td align="left" valign="top" width="25%">Инициа&shy;тор</td><td align="left" valign="top" width="50%"><code>initiator@alpha.demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Бета</td><td align="left" valign="top" width="25%">Инициа&shy;тор</td><td align="left" valign="top" width="50%"><code>initiator@beta.demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Альфа</td><td align="left" valign="top" width="25%">Согла&shy;сующий</td><td align="left" valign="top" width="50%"><code>approver@alpha.demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Бета</td><td align="left" valign="top" width="25%">Согла&shy;сующий</td><td align="left" valign="top" width="50%"><code>approver@beta.demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Альфа</td><td align="left" valign="top" width="25%">Охранник</td><td align="left" valign="top" width="50%"><code>guard@alpha.demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Бета</td><td align="left" valign="top" width="25%">Охранник</td><td align="left" valign="top" width="50%"><code>guard@beta.demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Альфа</td><td align="left" valign="top" width="25%">Старший охраны</td><td align="left" valign="top" width="50%"><code>senior-guard@alpha.demo.invalid</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Бета</td><td align="left" valign="top" width="25%">Старший охраны</td><td align="left" valign="top" width="50%"><code>senior-guard@beta.demo.invalid</code></td></tr>
 </tbody>
 </table>
 

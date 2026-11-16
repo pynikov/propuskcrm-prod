@@ -11,28 +11,28 @@
 </thead>
 <tbody>
 <tr>
-<td align="left" valign="top" width="33%"><a href="INSTALL.md">Устано&shy;вка</a></td>
-<td align="left" valign="top" width="67%">Требо&shy;вания хостинга, мастер, варианты храни&shy;лища, создание админи&shy;стра&shy;тора и запуск фоновой задачи.</td>
+<td align="left" valign="top" width="33%"><a href="INSTALL.md">Уста&shy;новка</a></td>
+<td align="left" valign="top" width="67%">Требо&shy;вания хостинга, мастер, варианты храни&shy;лища, создание админи&shy;страто&shy;ра и запуск фоновой задачи.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><a href="DEMO.md">Демо&shy;нстра&shy;ция и учётные записи</a></td>
-<td align="left" valign="top" width="67%">Публи&shy;чные кабинеты, различие учебной устано&shy;вки и режима просмо&shy;тра, подго&shy;товка отде&shy;льного демо опера&shy;тором.</td>
+<td align="left" valign="top" width="33%"><a href="DEMO.md">Демон&shy;страция и учётные записи</a></td>
+<td align="left" valign="top" width="67%">Публич&shy;ные кабинеты, различие учебной уста&shy;новки и режима про&shy;смотра, подго&shy;товка отдель&shy;ного демо опера&shy;тором.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><a href="https://propuskcrm.wdsr.ru/help.html">Руково&shy;дство по CRM</a></td>
-<td align="left" valign="top" width="67%">Роли, заявки, согла&shy;сование, КПП, журналы, докуме&shy;нты и настройка компании.</td>
+<td align="left" valign="top" width="33%"><a href="https://propuskcrm.wdsr.ru/help.html">Руко&shy;водство по CRM</a></td>
+<td align="left" valign="top" width="67%">Роли, заявки, согла&shy;сование, КПП, журналы, доку&shy;менты и настройка компании.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><a href="SCREENSHOTS.md">Скри&shy;ншоты</a></td>
+<td align="left" valign="top" width="33%"><a href="SCREENSHOTS.md">Скрин&shy;шоты</a></td>
 <td align="left" valign="top" width="67%">41 реальный снимок, роль, дата, состоя&shy;ние и ссылка на оригинал.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><a href="UI_MAP.md">Карта инте&shy;рфейса</a></td>
-<td align="left" valign="top" width="67%">Все GET-страницы, устано&shy;вщик, руково&shy;дства и 37 пре&shy;дста&shy;влений.</td>
+<td align="left" valign="top" width="33%"><a href="UI_MAP.md">Карта интер&shy;фейса</a></td>
+<td align="left" valign="top" width="67%">Все GET-страницы, уста&shy;новщик, руко&shy;водства и 37 пред&shy;ставле&shy;ний.</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><a href="ROUTES.md">HTTP-маршруты</a></td>
-<td align="left" valign="top" width="67%">Все 58 адресов страниц и действий с назна&shy;чением и контро&shy;ллером.</td>
+<td align="left" valign="top" width="67%">Все 58 адресов страниц и действий с назна&shy;чением и кон&shy;тролле&shy;ром.</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><a href="DATABASE.md">База данных</a></td>
@@ -44,43 +44,43 @@
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><a href="RELEASE-1.4.2.md">Выпуск 1.4.2</a></td>
-<td align="left" valign="top" width="67%">Измене&shy;ния устано&shy;вки и требо&shy;вания к хостингу.</td>
+<td align="left" valign="top" width="67%">Измене&shy;ния уста&shy;новки и требо&shy;вания к хостингу.</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><a href="RELEASE-1.4.1.md">Выпуск 1.4.1</a></td>
-<td align="left" valign="top" width="67%">Измене&shy;ния выпуска и требо&shy;вания к устано&shy;вке.</td>
+<td align="left" valign="top" width="67%">Измене&shy;ния выпуска и требо&shy;вания к уста&shy;новке.</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><a href="../CHANGELOG.md">История версий</a></td>
-<td align="left" valign="top" width="67%">Основные измене&shy;ния возмо&shy;жностей по выпускам.</td>
+<td align="left" valign="top" width="67%">Основные измене&shy;ния возмож&shy;ностей по выпускам.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><a href="BRANDING.md">Офо&shy;рмление</a></td>
+<td align="left" valign="top" width="33%"><a href="BRANDING.md">Оформ&shy;ление</a></td>
 <td align="left" valign="top" width="67%">Название, логотипы, имя прило&shy;жения и сведения разра&shy;ботчика.</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><a href="ATTRIBUTION.md">Обяза&shy;тельная атрибу&shy;ция</a></td>
-<td align="left" valign="top" width="67%">Лицензия, лока&shy;льная проверка и восста&shy;новле&shy;ние файлов.</td>
+<td align="left" valign="top" width="67%">Лицензия, локаль&shy;ная проверка и восста&shy;новле&shy;ние файлов.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><a href="../SECURITY.md">Безопа&shy;сность</a></td>
-<td align="left" valign="top" width="67%">Прива&shy;тное храни&shy;лище, настройки доступа и сообще&shy;ние об уязви&shy;мости.</td>
+<td align="left" valign="top" width="33%"><a href="../SECURITY.md">Без&shy;опас&shy;ность</a></td>
+<td align="left" valign="top" width="67%">Приват&shy;ное храни&shy;лище, настройки доступа и сообще&shy;ние об уязви&shy;мости.</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><a href="../LICENSE">Лицензия</a></td>
-<td align="left" valign="top" width="67%">Условия испо&shy;льзова&shy;ния и распро&shy;стране&shy;ния.</td>
+<td align="left" valign="top" width="67%">Условия исполь&shy;зования и распро&shy;стране&shy;ния.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><a href="../THIRD_PARTY_NOTICES.md">Сторо&shy;нние компо&shy;ненты</a></td>
-<td align="left" valign="top" width="67%">Лицензии библио&shy;тек и графи&shy;ческих мате&shy;риалов.</td>
+<td align="left" valign="top" width="33%"><a href="../THIRD_PARTY_NOTICES.md">Сторон&shy;ние компо&shy;ненты</a></td>
+<td align="left" valign="top" width="67%">Лицензии библио&shy;тек и графи&shy;ческих матери&shy;алов.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><a href="DOCUMENT_REGISTER.json">Реестр докуме&shy;нтов</a></td>
-<td align="left" valign="top" width="67%">Названия и контро&shy;льные суммы докуме&shy;нтов и иллю&shy;страций.</td>
+<td align="left" valign="top" width="33%"><a href="DOCUMENT_REGISTER.json">Реестр доку&shy;ментов</a></td>
+<td align="left" valign="top" width="67%">Названия и кон&shy;троль&shy;ные суммы доку&shy;ментов и иллю&shy;страций.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><a href="SHA256SUMS.txt">Контро&shy;льные суммы</a></td>
-<td align="left" valign="top" width="67%">SHA256 докуме&shy;нтации, изобра&shy;жений и реестра.</td>
+<td align="left" valign="top" width="33%"><a href="SHA256SUMS.txt">Кон&shy;троль&shy;ные суммы</a></td>
+<td align="left" valign="top" width="67%">SHA256 доку&shy;мента&shy;ции, изобра&shy;жений и реестра.</td>
 </tr>
 </tbody>
 </table>

@@ -25,7 +25,7 @@
 <td align="left" valign="top">assets/vendor/bootstrap-icons/LICENSE</td>
 </tr>
 <tr>
-<td align="left" valign="top">Popper, включё&shy;нный в Bootstrap bundle</td>
+<td align="left" valign="top">Popper, вклю&shy;чённый в Bootstrap bundle</td>
 <td align="right" valign="top">2.11.8</td>
 <td align="left" valign="top">MIT</td>
 <td align="left" valign="top">assets/vendor/bootstrap/POPPER-LICENSE</td>

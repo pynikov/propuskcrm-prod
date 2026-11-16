@@ -143,26 +143,26 @@
     {
       "path": "docs/BRANDING.md",
       "title": "Оформление Пропуск.CRM",
-      "sha256": "7d7cde264f926ffc18875b9276e93969b1f1245ce50aac098e3243a8d7578fb5",
+      "sha256": "2d5cf82f939596affba605cdca560956907f4014f35d88329f14409124f56012",
       "bytes": 2563
     },
     {
       "path": "docs/DATABASE.md",
       "title": "База данных Пропуск.CRM 1.4.2",
-      "sha256": "ef7b5aa0a04234892608eb895f38d8ce245e287ef3cc358ab6727dc8dee0b18d",
-      "bytes": 79421
+      "sha256": "7df5bec9f125dd1aa61391f92f04b82e50a8f79c1deea13895a158b593a94238",
+      "bytes": 79433
     },
     {
       "path": "docs/DEMO.md",
       "title": "Публичная демонстрация",
-      "sha256": "99cbd63fe7196e3a0b54473bf81ccb2f5e8ff159771d838554a7d96ebfdb8093",
-      "bytes": 8947
+      "sha256": "902704133fd235b3ada5c57b66b7b904707cced1230ffde0a7f7cd905860c982",
+      "bytes": 9869
     },
     {
       "path": "docs/INDEX.md",
       "title": "Документация Пропуск.CRM",
-      "sha256": "a5d34fef29e968f1b6622e6f3ed63e1b53cbce9058ea33748ee58a703fcd2393",
-      "bytes": 6578
+      "sha256": "369abaef53ef44bb9cef8a82e0e5dc2e93d311ca85f84c13bc05aebaa136f1b1",
+      "bytes": 6593
     },
     {
       "path": "docs/INSTALL.md",
@@ -185,20 +185,20 @@
     {
       "path": "docs/ROUTES.md",
       "title": "Все HTTP-маршруты Пропуск.CRM 1.4.2",
-      "sha256": "a03aac131c3ff7f451b3c3f1779b5606b86d85d813abde69f8a93360756c6f2d",
-      "bytes": 27212
+      "sha256": "1f8083b341f483fa7d681ba75983a9d4ea6ac6969492742f9ad8dbba6b76b559",
+      "bytes": 27242
     },
     {
       "path": "docs/SCREENSHOTS.md",
       "title": "Скриншоты Пропуск.CRM",
-      "sha256": "222663d4f0e110b89b78bece6143497bb55d4a2a94f7c86a1a7b686c895875b9",
-      "bytes": 40727
+      "sha256": "ea7d8b2256225149ef33b78508e12ca0d74e243650434637d5d084c3431ee413",
+      "bytes": 40742
     },
     {
       "path": "docs/UI_MAP.md",
       "title": "Карта интерфейса Пропуск.CRM 1.4.2",
-      "sha256": "61dcdeae7141f8c14ef981c3ada61a4907229a3bbb0df90a53f877020bb2f181",
-      "bytes": 29979
+      "sha256": "50828b0b1cdb803ef1ce08318fcc37b7e61ab7d33a64665cf8a47edaf875463f",
+      "bytes": 30044
     },
     {
       "path": "help.html",
@@ -215,8 +215,8 @@
     {
       "path": "README.md",
       "title": "Разделы",
-      "sha256": "0cb5f3e54d6ebc5700b2c6fd96a1e9060e5ffd4fb84ced4d50b6695168c3d83c",
-      "bytes": 132290
+      "sha256": "038185a81bb0e37872b113bfd94a0dfd6efa519d54870d1f30917b1216fa11d3",
+      "bytes": 132400
     },
     {
       "path": "screenshots/1.4.1/00-login.jpg",
@@ -473,7 +473,7 @@
     {
       "path": "THIRD_PARTY_NOTICES.md",
       "title": "Сторонние компоненты",
-      "sha256": "45671296327c674b6937fa81e3ab305829eb3c830c4fc60952c79a6df87e04df",
+      "sha256": "535e58902d8fad2745950a2310327d9b131fcd360b28765e6bd5a04f3dd0fb08",
       "bytes": 2092
     },
     {
