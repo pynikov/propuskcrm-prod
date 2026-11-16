@@ -55,9 +55,9 @@ for name in docs:
  for img in p.images:check('image-alt:'+name+':'+img.get('src',''),bool(img.get('alt','').strip()))
  if name=='README.md':
   check('all-readme-tables-full-width',bool(p.tables) and all(t.get('width')=='100%' for t in p.tables),tables=len(p.tables))
-  check('menu-16-links',len(re.findall(r'<td align="center" width="250">',text))==16)
+  check('menu-links-match-sections',len(re.findall(r'<td align="center" width="25%">',text))==len(re.findall(r'^## ',text,re.M)))
   check('all-sections-have-return-link',len(re.findall(r'^## ',text,re.M))==text.count('href="#sections"'),sections=len(re.findall(r'^## ',text,re.M)))
-  check('thirteen-main-sections',len(re.findall(r'^## ',text,re.M))==13)
+  check('fourteen-main-sections',len(re.findall(r'^## ',text,re.M))==14)
   check('version',"define('APP_VERSION','1.4.2')" in (ROOT/'config/config.php').read_text() and 'Версия 1.4.2' in text)
   for email in ['global@demo.invalid']+[f'{role}@{company}.demo.invalid' for company in ['alpha','beta'] for role in ['company-admin','initiator','approver','guard','senior-guard']]:check('public-demo-account:'+email,email in text)
   check('demo-role-access','Кнопка выбора роли' in text and 'случайные пароли' in text)

@@ -1,32 +1,44 @@
 <p align="center"><img src="assets/images/propuskcrm-identity.png" width="112" alt="Пропуск.CRM — охранник у КПП со шлагбаумом"></p>
-
 <h1 align="center">Пропуск.CRM · PropuskCRM</h1>
+<p align="center">Помогает сотрудникам согласовать визит, а охране — проверить пропуск на КПП.</p>
+<p align="center"><strong>Веб-платформа для нескольких компаний · Версия 1.4.2</strong></p>
+<p align="center"><a href="https://github.com/pynikov/propuskcrm-prod/releases/latest"><strong>📦 Скачать</strong></a> &nbsp;·&nbsp; <a href="https://propuskcrm.wdsr.ru/"><strong>🔑 Демонстрация</strong></a> &nbsp;·&nbsp; <a href="#install"><strong>🛠️ Установка</strong></a> &nbsp;·&nbsp; <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
 
-<p align="center"><strong>Заявки на визит · Согласование · Пропуска · Контроль КПП</strong></p>
-
-<p align="center"><strong>Версия 1.4.2</strong> &nbsp; · &nbsp; Веб-платформа для нескольких компаний</p>
-
-<p align="center"><a href="https://propuskcrm.wdsr.ru/"><strong>🚀 Открыть демонстрацию</strong></a> &nbsp; · &nbsp; <a href="https://github.com/pynikov/propuskcrm-prod/releases/latest"><strong>📦 Скачать установщик</strong></a> &nbsp; · &nbsp; <a href="https://propuskcrm.wdsr.ru/help.html"><strong>📖 Руководство по CRM</strong></a></p>
-
-
-<a name="sections"></a>
+<a id="sections"></a>
 
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td><td align="center" width="250"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="🔑 Демо и пароли"></picture></a></td><td align="center" width="250"><a href="#installation"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🛠️ Установка"></picture></a></td><td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="💻 Основные экраны"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🧭 Архитектура"></picture></a></td><td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="📂 Структура"></picture></a></td><td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🌐 Публичная часть"></picture></a></td><td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="👥 Кабинеты"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🔐 Администрирование"></picture></a></td><td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="🔧 Серверная часть"></picture></a></td><td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🧰 Технологии"></picture></a></td><td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="💾 База данных"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История"></picture></a></td><td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td><td align="center" width="250"><a href="https://github.com/pynikov/propuskcrm-prod/releases/latest"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/15-mobile.svg"><img src="docs/assets/menu/15.svg" width="160" alt="📦 Скачать версию"></picture></a></td><td align="center" width="250"><a href="https://propuskcrm.wdsr.ru/"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/16-mobile.svg"><img src="docs/assets/menu/16.svg" width="160" alt="🚀 Открыть демо"></picture></a></td></tr>
+<tr>
+<td align="center" width="25%"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td>
+<td align="center" width="25%"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="🔑 Демо"></picture></a></td>
+<td align="center" width="25%"><a href="#install"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🛠️ Установка"></picture></a></td>
+<td align="center" width="25%"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="💻 Экраны"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="25%"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="📂 Структура"></picture></a></td>
+<td align="center" width="25%"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="25%"><a href="#accounts"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="👥 Кабинеты"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#admin"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🔐 Управление"></picture></a></td>
+<td align="center" width="25%"><a href="#components"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="🔧 Компоненты"></picture></a></td>
+<td align="center" width="25%"><a href="#stack"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="25%"><a href="#data"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="💾 Данные"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История"></picture></a></td>
+<td align="center" width="25%"><a href="#docs"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td>
+</tr>
 </table>
-
 
 ---
 
+<a id="overview"></a>
+<a id="-описание-приложения"></a>
 
-<a name="overview"></a>
-
-## 📌 Описание приложения
+## 📌 Обзор
 
 **Пропуск.CRM** — система для оформления визитов людей и транспорта, согласования доступа и учёта проходов через контрольно-пропускные пункты. Она подходит организациям с одной или несколькими площадками, а также нескольким независимым компаниям в одной установке.
 
@@ -76,10 +88,10 @@
 
 ---
 
+<a id="demo"></a>
+<a id="-демонстрация-и-доступы"></a>
 
-<a name="demo"></a>
-
-## 🔑 Демонстрация и доступы
+## 🔑 Демонстрация
 
 Откройте [демонстрационную платформу](https://propuskcrm.wdsr.ru/), выберите компанию и кабинет. Для ручного входа используйте таблицу ниже. Все логины и пароли в этой таблице предназначены для отдельного публичного демо.
 
@@ -122,13 +134,13 @@
 
 Для рабочего запуска без примеров оставьте выбор «Чистая система». [Подробности демонстрационного режима](docs/DEMO.md).
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
-
-<a name="installation"></a>
+<a id="install"></a>
+<a id="installation"></a>
+<a id="-установка"></a>
 
 ## 🛠️ Установка
 
@@ -197,13 +209,12 @@
 
 [Подробная инструкция и CLI-вариант](docs/INSTALL.md) · [Руководство по работе](https://propuskcrm.wdsr.ru/help.html) · [Требования безопасности](SECURITY.md).
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
-
-<a name="screens"></a>
+<a id="screens"></a>
+<a id="-основные-экраны"></a>
 
 ## 💻 Основные экраны
 
@@ -310,16 +321,14 @@
 
 </details>
 
-
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
+<a id="architecture"></a>
+<a id="-архитектура-комплекса"></a>
 
-<a name="architecture"></a>
-
-## 🧭 Архитектура комплекса
+## 🧭 Архитектура
 
 <p align="center"><a href="docs/assets/readme-platform-architecture.svg"><img src="docs/assets/readme-platform-architecture.svg" width="1000" alt="Архитектура платформы Пропуск.CRM:  роли, кабинеты, деловые операции и данные компаний"></a></p>
 
@@ -374,8 +383,8 @@
 
 ---
 
-
-<a name="structure"></a>
+<a id="structure"></a>
+<a id="-структура-проекта"></a>
 
 ## 📂 Структура проекта
 
@@ -450,8 +459,8 @@
 
 ---
 
-
-<a name="public"></a>
+<a id="public"></a>
+<a id="-публичная-часть"></a>
 
 ## 🌐 Публичная часть
 
@@ -479,15 +488,15 @@
 
 Сведения разработчика, лицензия и уведомления сторонних компонентов включены в поставку: [LICENSE](LICENSE), [NOTICE](NOTICE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Установщик и открытые руководства не обходят авторизацию рабочих данных.
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
+<a id="accounts"></a>
+<a id="workspaces"></a>
+<a id="-кабинеты-компаний-и-пользователей"></a>
 
-<a name="workspaces"></a>
-
-## 👥 Кабинеты компаний и пользователей
+## 👥 Кабинеты пользователей
 
 Каждый кабинет показывает только доступные ему разделы. Таблицы используют серверные страницы 10, 25, 50 или 100 записей; размер сохраняется в текущей PHP-сессии отдельно для списка. Нумерация продолжается на следующей странице, изменение фильтра сбрасывает страницу на первую.
 
@@ -623,10 +632,11 @@
 
 ---
 
+<a id="admin"></a>
+<a id="administration"></a>
+<a id="-административный-раздел"></a>
 
-<a name="administration"></a>
-
-## 🔐 Административный раздел
+## 🔐 Администрирование
 
 Администратор платформы управляет компаниями; администратор компании работает в контуре своей организации. Пользователи не получают доступ к чужим данным из-за известного им идентификатора или ссылки.
 
@@ -684,10 +694,11 @@
 
 ---
 
+<a id="components"></a>
+<a id="backend"></a>
+<a id="-серверная-часть"></a>
 
-<a name="backend"></a>
-
-## 🔧 Серверная часть
+## 🔧 Компоненты
 
 <table width="100%">
 <thead><tr>
@@ -884,10 +895,11 @@
 
 ---
 
+<a id="stack"></a>
+<a id="technologies"></a>
+<a id="-технологии-разработки"></a>
 
-<a name="technologies"></a>
-
-## 🧰 Технологии разработки
+## 🧰 Технологии
 
 <p align="center"><a href="docs/assets/readme-technologies.svg"><img src="docs/assets/readme-technologies.svg" width="1000" alt="14 локальных логотипов технологий Пропуск.CRM"></a></p>
 
@@ -951,10 +963,11 @@
 
 ---
 
+<a id="data"></a>
+<a id="database"></a>
+<a id="-er-диаграмма-проекта"></a>
 
-<a name="database"></a>
-
-## 💾 ER-диаграмма проекта
+## 💾 Данные и хранение
 
 <p align="center"><a href="docs/assets/readme-er.svg"><img src="docs/assets/readme-er.svg" width="1000" alt="Основные связи Пропуск.CRM: 12 из 27 таблиц, полная схема в каталоге БД"></a></p>
 
@@ -1008,8 +1021,8 @@
 
 ---
 
-
-<a name="history"></a>
+<a id="history"></a>
+<a id="-история-изменений"></a>
 
 ## 🕘 История изменений
 
@@ -1067,7 +1080,7 @@
 
 Программа поставляется по [WDSR Attribution License](LICENSE) с обязательным сохранением видимых сведений разработчика. Использование, изменение деловой логики и установка для разных компаний разрешены на условиях этой лицензии. [Сведения об атрибуции](docs/ATTRIBUTION.md), [безопасность](SECURITY.md) и [индекс документации](docs/INDEX.md).
 
-<p align="right"><a href="#sections">↑ К разделам</a></p>
+
 
 ---
 
@@ -1101,3 +1114,15 @@
 <p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
 
 <!-- wdsr-attribution:end -->
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="docs"></a>
+
+## 📚 Документация
+
+[Оглавление руководств](docs/INDEX.md) · [Руководство по работе с CRM](https://propuskcrm.wdsr.ru/help.html)
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
